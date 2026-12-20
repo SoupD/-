@@ -1,0 +1,45 @@
+name: 更新免费节点订阅
+
+on:
+  schedule:
+    # 每天 UTC 02:17 运行（约北京时间 10:17）。免费节点失效快，可按需改频率，
+    # 但不建议过于频繁，以免触发 GitHub Actions 用量/滥用限制。
+    - cron: "17 2 * * *"
+  workflow_dispatch: {}   # 允许在 Actions 页面手动触发
+
+# 只需要把更新后的订阅文件写回本仓库，使用默认 GITHUB_TOKEN 即可，
+# 不需要自己创建或填写任何 token。
+permissions:
+  contents: write
+
+concurrency:
+  group: update-subscriptions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取节点、测速并生成订阅
+        run: python3 update_nodes.py --max-test 800 --max-keep 200 --timeout 3 --workers 100
+
+      - name: 提交更新（有变化才提交）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add subscriptions/
+          if git diff --cached --quiet; then
+            echo "订阅文件无变化，跳过提交。"
+          else
+            git commit -m "chore: 更新免费节点订阅 $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
