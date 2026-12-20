@@ -1,0 +1,19 @@
+# 公开免费节点订阅源（每行一个 URL，# 开头为注释）
+# 这些源由第三方公开维护，内容随时可能变化或失效；脚本会逐个记录抓取状态，
+# 失效的源只会被跳过并写进 subscriptions/report.json，不会让整次更新失败。
+# 想增删来源，直接改这个文件即可。
+
+# morpheusadam/v2ray-config：每日重建的聚合包，lite 版约 300 个配置
+https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt
+
+# MatinGhanbari/v2ray-configs：高频更新的聚合源，取其分片 sub1（约 200 个）
+https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt
+
+# CNT-Cafe/Public-Configs：每天多次刷新、约 200 个经测试的配置
+https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs
+
+# nostalume/FreeNodes：每 4 小时发布的去重节点目录（明文 URI 列表）
+https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt
+
+# MatinGhanbari 的 hysteria2 分协议源（UDP 协议，脚本单独保留少量、标注未测）
+https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/hysteria2.txt
