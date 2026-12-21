@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-20T13:55:05.248186+00:00",
+  "generated_at_utc": "2026-12-21T09:02:04.479099+00:00",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt",
       "status": 200,
-      "parsed": 300,
-      "unique_new": 300,
+      "parsed": 73,
+      "unique_new": 73,
       "error": null
     },
     {
@@ -25,8 +25,8 @@
     {
       "url": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt",
       "status": 200,
-      "parsed": 180,
-      "unique_new": 104,
+      "parsed": 152,
+      "unique_new": 99,
       "error": null
     },
     {
@@ -38,10 +38,10 @@
     }
   ],
   "totals": {
-    "parsed": 976,
-    "unique_after_dedupe": 768,
-    "tested": 768,
-    "tcp_reachable": 581,
+    "parsed": 721,
+    "unique_after_dedupe": 536,
+    "tested": 536,
+    "tcp_reachable": 344,
     "kept": 200,
     "kept_tcp": 180,
     "kept_udp_untested": 20
@@ -59,401 +59,33 @@
   ],
   "nodes": [
     {
-      "name": "[trojan] 5ms trojan",
-      "protocol": "trojan",
-      "server": "104.20.19.172",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 5ms @Hope_Net-join-us-on-Telegram",
-      "protocol": "vless",
-      "server": "172.67.187.18",
-      "port": 2087,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #2",
-      "protocol": "trojan",
-      "server": "104.20.19.25",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #3",
-      "protocol": "trojan",
-      "server": "104.20.20.213",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #4",
-      "protocol": "trojan",
-      "server": "104.20.20.74",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 5ms @V2ray1_Ng",
-      "protocol": "vless",
-      "server": "66.179.48.46",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 5ms @Hope_Net-join-us-on-Telegram #2",
-      "protocol": "vless",
-      "server": "151.101.0.155",
-      "port": 80,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #5",
-      "protocol": "trojan",
-      "server": "104.20.21.54",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #6",
-      "protocol": "trojan",
-      "server": "104.20.22.19",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 5ms [🇨🇦]t.me/ConfigsHub`",
-      "protocol": "vless",
-      "server": "151.101.64.155",
-      "port": 80,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 5ms [🇺🇸]t.me/ConfigsHub`",
-      "protocol": "vless",
-      "server": "151.101.3.8",
-      "port": 80,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #7",
-      "protocol": "trojan",
-      "server": "108.162.195.135",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping",
+      "name": "[ss] 6ms @Hope_Net-join-us-on-Telegram",
       "protocol": "ss",
-      "server": "151.101.64.155",
-      "port": 80,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+      "server": "104.16.127.23",
+      "port": 2086,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 5ms @Hope_Net-join-us-on-Telegram",
+      "name": "[vless] 6ms US · VLESS · clashmeta · 2E86A570",
+      "protocol": "vless",
+      "server": "185.18.250.2",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[ss] 6ms @Hope_Net-join-us-on-Telegram #2",
       "protocol": "ss",
-      "server": "172.67.187.18",
-      "port": 2087,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #8",
-      "protocol": "trojan",
-      "server": "162.159.135.232",
-      "port": 8443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #9",
-      "protocol": "trojan",
-      "server": "172.64.35.168",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #10",
-      "protocol": "trojan",
-      "server": "172.67.70.84",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #11",
-      "protocol": "trojan",
-      "server": "185.146.173.158",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #12",
-      "protocol": "trojan",
-      "server": "172.67.196.253",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #13",
-      "protocol": "trojan",
-      "server": "172.66.44.150",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #14",
-      "protocol": "trojan",
-      "server": "172.66.47.106",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #15",
-      "protocol": "trojan",
-      "server": "104.16.105.39",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #16",
-      "protocol": "trojan",
-      "server": "104.16.117.208",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #17",
-      "protocol": "trojan",
-      "server": "104.16.150.224",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #18",
-      "protocol": "trojan",
-      "server": "104.16.217.6",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #19",
-      "protocol": "trojan",
-      "server": "104.16.225.24",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #20",
-      "protocol": "trojan",
-      "server": "104.16.60.199",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #21",
-      "protocol": "trojan",
-      "server": "104.17.1.234",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #22",
-      "protocol": "trojan",
-      "server": "104.17.146.191",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #23",
-      "protocol": "trojan",
-      "server": "104.18.108.137",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #24",
-      "protocol": "trojan",
-      "server": "104.18.112.2",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #25",
-      "protocol": "trojan",
-      "server": "104.18.123.217",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 5ms trojan #26",
-      "protocol": "trojan",
-      "server": "104.18.171.44",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan",
-      "protocol": "trojan",
-      "server": "104.20.17.1",
-      "port": 443,
+      "server": "104.21.51.208",
+      "port": 80,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vmess] 6ms telegram 🍀 DailyV2ry",
-      "protocol": "vmess",
-      "server": "172.67.183.220",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #2",
-      "protocol": "trojan",
-      "server": "104.20.17.232",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #3",
-      "protocol": "trojan",
-      "server": "104.20.17.233",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vmess] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
-      "protocol": "vmess",
-      "server": "172.67.179.199",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #4",
-      "protocol": "trojan",
-      "server": "104.20.17.255",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #5",
-      "protocol": "trojan",
-      "server": "104.20.17.3",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #6",
-      "protocol": "trojan",
-      "server": "104.20.17.59",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #7",
-      "protocol": "trojan",
-      "server": "104.20.17.74",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #8",
-      "protocol": "trojan",
-      "server": "104.20.17.76",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms [🇨🇦]t.me/ConfigsHub`",
-      "protocol": "trojan",
-      "server": "104.21.58.135",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #9",
-      "protocol": "trojan",
-      "server": "104.20.18.119",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
-      "protocol": "trojan",
-      "server": "172.67.200.238",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #10",
-      "protocol": "trojan",
-      "server": "104.20.18.121",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #11",
-      "protocol": "trojan",
-      "server": "104.20.18.131",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United",
-      "protocol": "trojan",
-      "server": "141.101.121.163",
-      "port": 2053,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #12",
-      "protocol": "trojan",
-      "server": "104.20.18.135",
+      "name": "[ss] 6ms @Hope_Net-join-us-on-Telegram #3",
+      "protocol": "ss",
+      "server": "172.64.33.212",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
@@ -461,93 +93,21 @@
     {
       "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
       "protocol": "vless",
-      "server": "162.159.10.162",
+      "server": "104.26.12.54",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 6ms @Hope_Net-join-us-on-Telegram #4",
+      "protocol": "ss",
+      "server": "172.67.109.118",
       "port": 2086,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #13",
-      "protocol": "trojan",
-      "server": "104.20.18.152",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #14",
-      "protocol": "trojan",
-      "server": "104.20.18.157",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #15",
-      "protocol": "trojan",
-      "server": "104.20.18.183",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa",
-      "protocol": "vless",
-      "server": "185.133.35.242",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #16",
-      "protocol": "trojan",
-      "server": "104.20.18.209",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8.",
-      "protocol": "vless",
-      "server": "185.16.110.111",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #17",
-      "protocol": "trojan",
-      "server": "104.20.18.232",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #18",
-      "protocol": "trojan",
-      "server": "104.20.18.239",
-      "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
       "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2",
-      "protocol": "vless",
-      "server": "104.18.41.190",
-      "port": 8443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #19",
-      "protocol": "trojan",
-      "server": "104.20.18.244",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3",
       "protocol": "vless",
       "server": "104.16.209.110",
       "port": 443,
@@ -555,65 +115,105 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #20",
-      "protocol": "trojan",
-      "server": "104.20.18.34",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping",
+      "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3",
       "protocol": "vless",
-      "server": "151.101.64.155",
-      "port": 80,
+      "server": "172.67.204.84",
+      "port": 2053,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #21",
+      "name": "[ss] 6ms @Hope_Net-join-us-on-Telegram #5",
+      "protocol": "ss",
+      "server": "172.67.122.174",
+      "port": 2086,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 6ms @Hope_Net-join-us-on-Telegram #6",
+      "protocol": "ss",
+      "server": "172.67.155.23",
+      "port": 8880,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 6ms @Hope_Net-join-us",
+      "protocol": "ss",
+      "server": "172.67.172.153",
+      "port": 2086,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms @Hope_Net-join-us-on-Telegram",
       "protocol": "trojan",
-      "server": "104.20.18.83",
+      "server": "45.131.211.23",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #22",
+      "name": "[trojan] 6ms 🇫🇷FR_1134|396KB/s|B007-260618 01",
       "protocol": "trojan",
-      "server": "104.20.19.125",
+      "server": "188.114.97.8",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4",
+      "name": "[vless] 6ms SG · VLESS · freeclashnode · 027B7304",
       "protocol": "vless",
-      "server": "188.114.96.3",
+      "server": "199.181.197.1",
       "port": 8080,
       "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[trojan] 6ms 🇫🇷FR_1509|713KB/s|M003-260806 01",
+      "protocol": "trojan",
+      "server": "172.64.80.1",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms 🇫🇷FR_1593|931KB/s|C002-260622 01",
+      "protocol": "trojan",
+      "server": "104.16.75.127",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms @Hope_Net-join-us",
+      "protocol": "trojan",
+      "server": "104.21.47.176",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms trojan",
+      "protocol": "trojan",
+      "server": "162.159.62.151",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "vless",
+      "server": "154.92.9.1",
+      "port": 443,
+      "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #23",
+      "name": "[trojan] 6ms 🏁RELAY-104.21.21.226-1450",
       "protocol": "trojan",
-      "server": "104.20.19.140",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #24",
-      "protocol": "trojan",
-      "server": "104.20.19.14",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #25",
-      "protocol": "trojan",
-      "server": "104.20.19.157",
+      "server": "104.21.21.226",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
@@ -627,57 +227,49 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #26",
+      "name": "[trojan] 6ms 🏁RELAY-172.67.200.238-1139",
       "protocol": "trojan",
-      "server": "104.20.19.167",
+      "server": "172.67.200.238",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram",
-      "protocol": "vless",
-      "server": "151.101.2.133",
-      "port": 80,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #27",
+      "name": "[trojan] 6ms 🇰🇿KZ-194.76.18.122-0624",
       "protocol": "trojan",
-      "server": "104.20.19.185",
+      "server": "194.76.18.122",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #2",
-      "protocol": "vless",
-      "server": "151.101.2.165",
-      "port": 80,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #28",
+      "name": "[trojan] 6ms 🇦🇹AT-212.183.88.156-0633",
       "protocol": "trojan",
-      "server": "104.20.19.212",
+      "server": "212.183.88.156",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 6ms [🇨🇦]t.me/ConfigsHub`",
-      "protocol": "vless",
-      "server": "172.67.200.11",
+      "name": "[trojan] 6ms 🇦🇹AT-212.183.88.172-0872",
+      "protocol": "trojan",
+      "server": "212.183.88.172",
       "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram` #2",
+      "protocol": "vless",
+      "server": "154.83.2.61",
+      "port": 8443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #29",
+      "name": "[trojan] 6ms 🇦🇹AT-212.183.88.194-0626",
       "protocol": "trojan",
-      "server": "104.20.19.220",
+      "server": "212.183.88.194",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
@@ -691,57 +283,73 @@
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #30",
+      "name": "[trojan] 6ms 🇫🇷FR_1619|125KB/s 01",
       "protocol": "trojan",
-      "server": "104.20.19.232",
+      "server": "185.18.250.252",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #31",
+      "name": "[trojan] 6ms 🇫🇷FR_1592|478KB/s|C002-260622 01",
       "protocol": "trojan",
-      "server": "104.20.19.30",
+      "server": "104.16.72.70",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 6ms 29🍀@oneclickvpnkeys",
+      "name": "[trojan] 6ms 🇩🇰 丹麦-14686657",
+      "protocol": "trojan",
+      "server": "104.20.39.109",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms 🇫🇷FR_1857|701KB/s|M001-260618 01",
+      "protocol": "trojan",
+      "server": "104.18.35.15",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms 🇫🇷FR_962|763KB/s|M003-260806 01",
+      "protocol": "trojan",
+      "server": "172.64.152.241",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 6ms ☕️ CNTCafé⁶¹ • 🇺🇸 USA",
       "protocol": "vless",
-      "server": "63.141.128.209",
-      "port": 443,
+      "server": "15.204.97.219",
+      "port": 23576,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
     },
     {
-      "name": "[trojan] 6ms trojan #32",
-      "protocol": "trojan",
-      "server": "104.20.19.48",
-      "port": 443,
+      "name": "[vless] 6ms ZZ · VLESS · clashstair · D81B920E",
+      "protocol": "vless",
+      "server": "104.18.41.190",
+      "port": 8080,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #33",
+      "name": "[trojan] 6ms 🌵59@oneclickvpnkeys",
       "protocol": "trojan",
-      "server": "104.20.19.52",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #34",
-      "protocol": "trojan",
-      "server": "104.20.19.87",
-      "port": 443,
+      "server": "141.11.203.191",
+      "port": 8443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #35",
+      "name": "[trojan] 6ms [558][NL][0][TROJAN][None][prrofile_purple][2026",
       "protocol": "trojan",
-      "server": "104.20.20.0",
+      "server": "45.131.4.115",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
@@ -755,103 +363,95 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #36",
+      "name": "[trojan] 6ms [670][LT][0][TROJAN][None][prrofile_purple][2026",
       "protocol": "trojan",
-      "server": "104.20.20.111",
+      "server": "89.116.180.49",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram` #2",
+      "name": "[trojan] 6ms @Hope_Net-join-us-on-Telegram #2",
+      "protocol": "trojan",
+      "server": "185.148.104.114",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms @Hope_Net-join-us-on-Teleg",
+      "protocol": "trojan",
+      "server": "185.148.105.154",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms @Hope_Net-join-us-on-Telegram #3",
+      "protocol": "trojan",
+      "server": "185.148.107.11",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms @Hope_Net-join-us-on-Telegram #4",
+      "protocol": "trojan",
+      "server": "185.159.247.248",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms @Hope_Net-join-us-on-Telegram #5",
+      "protocol": "trojan",
+      "server": "185.193.29.193",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 6ms @Hope_Net-join-us-on-Telegram #6",
+      "protocol": "trojan",
+      "server": "194.152.44.218",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 6ms telegram",
       "protocol": "vless",
-      "server": "151.101.130.228",
-      "port": 80,
+      "server": "104.17.147.22",
+      "port": 2053,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #37",
+      "name": "[vless] 6ms telegram #2",
+      "protocol": "vless",
+      "server": "104.17.199.61",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[trojan] 6ms @Hope_Net-join-us-on-Telegram #7",
       "protocol": "trojan",
-      "server": "104.20.20.69",
+      "server": "45.149.12.23",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #38",
-      "protocol": "trojan",
-      "server": "104.20.20.6",
+      "name": "[vless] 6ms @V2ray1_Ng",
+      "protocol": "vless",
+      "server": "66.179.48.46",
       "port": 443,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #39",
-      "protocol": "trojan",
-      "server": "104.20.21.101",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #40",
-      "protocol": "trojan",
-      "server": "104.20.21.112",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #41",
-      "protocol": "trojan",
-      "server": "104.20.21.114",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #42",
-      "protocol": "trojan",
-      "server": "104.20.21.144",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #43",
-      "protocol": "trojan",
-      "server": "104.20.21.155",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #44",
-      "protocol": "trojan",
-      "server": "104.20.21.162",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #45",
-      "protocol": "trojan",
-      "server": "104.20.21.186",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #46",
-      "protocol": "trojan",
-      "server": "104.20.21.187",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #3",
+      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #2",
       "protocol": "vless",
       "server": "104.26.15.85",
       "port": 8080,
@@ -859,47 +459,15 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #47",
-      "protocol": "trojan",
-      "server": "104.20.21.199",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #4",
-      "protocol": "vless",
-      "server": "185.148.104.13",
-      "port": 80,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
       "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram` #3",
       "protocol": "vless",
-      "server": "173.245.59.100",
-      "port": 2095,
+      "server": "154.92.9.176",
+      "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #48",
-      "protocol": "trojan",
-      "server": "104.20.21.229",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #49",
-      "protocol": "trojan",
-      "server": "104.20.21.251",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms [🇨🇦]t.me/ConfigsHub` #2",
+      "name": "[vless] 6ms [🇨🇦]t.me/ConfigsHub`",
       "protocol": "vless",
       "server": "172.67.204.75",
       "port": 443,
@@ -907,44 +475,36 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #50",
-      "protocol": "trojan",
-      "server": "104.20.22.149",
+      "name": "[vless] 6ms [🇨🇦]t.me/ConfigsHub` #2",
+      "protocol": "vless",
+      "server": "188.114.96.1",
       "port": 443,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #51",
-      "protocol": "trojan",
-      "server": "104.20.22.218",
-      "port": 443,
+      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #3",
+      "protocol": "vless",
+      "server": "104.17.147.22",
+      "port": 8880,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #52",
-      "protocol": "trojan",
-      "server": "104.20.22.244",
+      "name": "[vless] 6ms @meli_proxyy",
+      "protocol": "vless",
+      "server": "162.159.1.33",
       "port": 443,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #53",
-      "protocol": "trojan",
-      "server": "104.20.22.26",
+      "name": "[vless] 6ms @meli_proxyy`",
+      "protocol": "vless",
+      "server": "104.21.73.239",
       "port": 443,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #54",
-      "protocol": "trojan",
-      "server": "104.20.22.27",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
       "name": "[vless] 6ms [🇨🇦]t.me/ConfigsHub` #3",
@@ -955,54 +515,6 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #55",
-      "protocol": "trojan",
-      "server": "104.20.22.58",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #56",
-      "protocol": "trojan",
-      "server": "104.20.22.95",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #57",
-      "protocol": "trojan",
-      "server": "104.21.21.129",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #58",
-      "protocol": "trojan",
-      "server": "104.21.31.51",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #5",
-      "protocol": "vless",
-      "server": "199.34.228.67",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #59",
-      "protocol": "trojan",
-      "server": "104.21.50.74",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
       "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram` #4",
       "protocol": "vless",
       "server": "104.26.14.16",
@@ -1011,28 +523,12 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #60",
-      "protocol": "trojan",
-      "server": "104.21.90.210",
+      "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4",
+      "protocol": "vless",
+      "server": "162.159.153.2",
       "port": 443,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #61",
-      "protocol": "trojan",
-      "server": "104.26.3.36",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #62",
-      "protocol": "trojan",
-      "server": "108.162.195.154",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
       "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5",
@@ -1043,22 +539,6 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #63",
-      "protocol": "trojan",
-      "server": "108.162.195.169",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #64",
-      "protocol": "trojan",
-      "server": "108.162.195.187",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
       "name": "[ss] 6ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p",
       "protocol": "ss",
       "server": "45.67.215.117",
@@ -1067,436 +547,956 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #65",
-      "protocol": "trojan",
-      "server": "159.246.55.132",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #66",
-      "protocol": "trojan",
-      "server": "162.159.128.233",
-      "port": 8443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 6ms 29🍀@oneclickvpnkeys",
+      "name": "[ss] 6ms @Hope_Net-join-us-on-Telegram #7",
       "protocol": "ss",
-      "server": "63.141.128.209",
-      "port": 443,
+      "server": "172.67.187.18",
+      "port": 2087,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #67",
-      "protocol": "trojan",
-      "server": "162.159.138.232",
-      "port": 8443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #68",
-      "protocol": "trojan",
-      "server": "162.159.44.110",
+      "name": "[vmess] 7ms telegram 🍀 DailyV2ry",
+      "protocol": "vmess",
+      "server": "172.67.183.220",
       "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #69",
-      "protocol": "trojan",
-      "server": "162.159.44.154",
+      "name": "[ss] 7ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "ss",
+      "server": "172.67.73.163",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 7,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #70",
+      "name": "[trojan] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
       "protocol": "trojan",
-      "server": "162.159.44.169",
+      "server": "172.67.200.238",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 7ms @Hope_Net-join-us-on-Telegram #2",
+      "protocol": "ss",
+      "server": "66.81.247.250",
+      "port": 80,
+      "latency_ms": 7,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #71",
+      "name": "[trojan] 7ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United",
       "protocol": "trojan",
-      "server": "162.159.44.176",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #72",
-      "protocol": "trojan",
-      "server": "172.64.35.110",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #73",
-      "protocol": "trojan",
-      "server": "172.64.35.135",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #74",
-      "protocol": "trojan",
-      "server": "172.64.35.154",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #75",
-      "protocol": "trojan",
-      "server": "172.64.35.176",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #76",
-      "protocol": "trojan",
-      "server": "172.64.35.205",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #77",
-      "protocol": "trojan",
-      "server": "172.64.35.209",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #78",
-      "protocol": "trojan",
-      "server": "172.64.35.217",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #79",
-      "protocol": "trojan",
-      "server": "172.66.44.106",
-      "port": 8443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #80",
-      "protocol": "trojan",
-      "server": "172.66.44.131",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #81",
-      "protocol": "trojan",
-      "server": "172.66.44.237",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #82",
-      "protocol": "trojan",
-      "server": "172.66.44.86",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #83",
-      "protocol": "trojan",
-      "server": "172.66.45.2",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #84",
-      "protocol": "trojan",
-      "server": "172.66.46.254",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #85",
-      "protocol": "trojan",
-      "server": "172.66.47.150",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #86",
-      "protocol": "trojan",
-      "server": "172.66.47.150",
-      "port": 8443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #87",
-      "protocol": "trojan",
-      "server": "172.66.47.170",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #88",
-      "protocol": "trojan",
-      "server": "172.67.174.21",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #89",
-      "protocol": "trojan",
-      "server": "172.67.174.252",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #90",
-      "protocol": "trojan",
-      "server": "172.67.193.36",
-      "port": 8443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #91",
-      "protocol": "trojan",
-      "server": "172.67.213.48",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #92",
-      "protocol": "trojan",
-      "server": "172.67.68.157",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #93",
-      "protocol": "trojan",
-      "server": "172.67.73.216",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #94",
-      "protocol": "trojan",
-      "server": "172.67.75.208",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #95",
-      "protocol": "trojan",
-      "server": "188.114.96.0",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #96",
-      "protocol": "trojan",
-      "server": "188.114.99.222",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #97",
-      "protocol": "trojan",
-      "server": "104.21.36.165",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #98",
-      "protocol": "trojan",
-      "server": "23.227.38.11",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #99",
-      "protocol": "trojan",
-      "server": "104.16.159.4",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #100",
-      "protocol": "trojan",
-      "server": "104.26.9.227",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #101",
-      "protocol": "trojan",
-      "server": "104.17.207.36",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[trojan] 6ms trojan #102",
-      "protocol": "trojan",
-      "server": "104.17.97.5",
+      "server": "141.101.121.163",
       "port": 2053,
-      "latency_ms": 6,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
+      "protocol": "vless",
+      "server": "162.159.10.162",
+      "port": 2086,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 7ms @Hope_Net-join-us-on-Telegram #3",
+      "protocol": "ss",
+      "server": "172.67.214.21",
+      "port": 443,
+      "latency_ms": 7,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #103",
+      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 2096,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 7ms @Hope_Net-join-us-on-Telegram #4",
+      "protocol": "ss",
+      "server": "104.16.97.52",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8.",
+      "protocol": "vless",
+      "server": "185.16.110.111",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 7ms @Hope_Net-join-us-on-Telegram #5",
+      "protocol": "ss",
+      "server": "172.67.107.76",
+      "port": 2086,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3",
+      "protocol": "vless",
+      "server": "104.18.41.190",
+      "port": 8443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 7ms @Hope_Net-join-us-on-Telegram #6",
+      "protocol": "ss",
+      "server": "172.67.110.162",
+      "port": 2086,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 7ms @Hope_Net-join-us-on-Telegram #7",
+      "protocol": "ss",
+      "server": "172.67.117.152",
+      "port": 8880,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping",
+      "protocol": "vless",
+      "server": "151.101.64.155",
+      "port": 80,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 7ms ss",
+      "protocol": "ss",
+      "server": "172.67.182.114",
+      "port": 2052,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p",
+      "protocol": "vless",
+      "server": "45.67.215.117",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4",
+      "protocol": "vless",
+      "server": "188.114.96.3",
+      "port": 8080,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[trojan] 7ms 🇫🇷FR_1096|589KB/s|M003-260806 01",
       "protocol": "trojan",
-      "server": "104.16.201.94",
+      "server": "104.21.8.63",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "vless",
+      "server": "172.67.187.18",
+      "port": 2087,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram #2",
+      "protocol": "vless",
+      "server": "151.101.2.165",
+      "port": 80,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms [🇨🇦]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "172.67.200.11",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[trojan] 7ms 🇬🇧GB-217.163.76.51-0631",
+      "protocol": "trojan",
+      "server": "217.163.76.51",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 7ms @meli_proxyy",
+      "protocol": "vless",
+      "server": "speedtest.net",
+      "port": 80,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms 29🍀@oneclickvpnkeys",
+      "protocol": "vless",
+      "server": "63.141.128.209",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[trojan] 7ms WiFi-@V2ray_Alpha-18",
+      "protocol": "trojan",
+      "server": "185.146.173.115",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 7ms 🇫🇷FR_963|472KB/s|M003-260806 01",
+      "protocol": "trojan",
+      "server": "104.18.32.47",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 7ms [🇺🇸]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "199.34.228.162",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[trojan] 7ms [692][DE][0][TROJAN][None][hopev2ray][2026-05-29",
+      "protocol": "trojan",
+      "server": "5.10.214.53",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram`",
+      "protocol": "vless",
+      "server": "151.101.130.228",
+      "port": 80,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #2",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 2052,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #3",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 80,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[trojan] 7ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "trojan",
+      "server": "185.193.30.187",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 7ms ZZ · VMESS · au1rxx-v2ray · 014B6E62",
+      "protocol": "vmess",
+      "server": "173.232.201.6",
+      "port": 11371,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[trojan] 7ms @Hope_Net-join-us-on-Telegram #2",
+      "protocol": "trojan",
+      "server": "194.36.55.4",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 7ms @Hope_Net-join-us-on-Telegram #3",
+      "protocol": "trojan",
+      "server": "195.85.23.219",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 7ms @Hope_Net-join-us-on-Telegram #4",
+      "protocol": "trojan",
+      "server": "31.43.179.32",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 7ms @Hope_Net-join-us-on-Telegram #5",
+      "protocol": "trojan",
+      "server": "45.131.4.208",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[trojan] 7ms @Hope_Net-join-us-on-Telegram #6",
+      "protocol": "trojan",
+      "server": "5.10.244.100",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 7ms telegram",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
       "port": 2053,
-      "latency_ms": 6,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram` #2",
+      "protocol": "vless",
+      "server": "173.245.59.100",
+      "port": 2095,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram #3",
+      "protocol": "vless",
+      "server": "151.101.0.155",
+      "port": 80,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #4",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #5",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 2096,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #6",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 2083,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms [🏁]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "154.92.9.2",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram #4",
+      "protocol": "vless",
+      "server": "154.92.9.151",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram #5",
+      "protocol": "vless",
+      "server": "209.208.227.239",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms DE · VLESS · freeclashnode · 0AB80590",
+      "protocol": "vless",
+      "server": "104.24.181.93",
+      "port": 8443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 7ms [🏁]t.me/ConfigsHub` #2",
+      "protocol": "vless",
+      "server": "45.131.5.253",
+      "port": 80,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms [🇺🇸]t.me/ConfigsHub` #2",
+      "protocol": "vless",
+      "server": "151.101.3.8",
+      "port": 80,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram #6",
+      "protocol": "vless",
+      "server": "199.34.228.67",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5",
+      "protocol": "vless",
+      "server": "104.27.125.158",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #6",
+      "protocol": "vless",
+      "server": "162.159.153.2",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping",
+      "protocol": "ss",
+      "server": "151.101.64.155",
+      "port": 80,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 7ms 29🍀@oneclickvpnkeys",
+      "protocol": "ss",
+      "server": "63.141.128.209",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vmess] 8ms 🇺🇸 United States-5117",
+      "protocol": "vmess",
+      "server": "elma.ns.cloudflare.com",
+      "port": 2087,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vmess] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
+      "protocol": "vmess",
+      "server": "172.67.179.199",
+      "port": 443,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 8ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "ss",
+      "server": "199.232.194.133",
+      "port": 443,
+      "latency_ms": 8,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #104",
-      "protocol": "trojan",
-      "server": "172.66.44.223",
+      "name": "[ss] 8ms @Hope_Net-join-us-on-Telegram #2",
+      "protocol": "ss",
+      "server": "199.232.198.133",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 8,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #105",
-      "protocol": "trojan",
-      "server": "104.21.91.180",
+      "name": "[ss] 8ms 👉🆔@v2ray_configs_pool📡🇺🇸®️United States©️Ashburn",
+      "protocol": "ss",
+      "server": "162.159.38.119",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 8,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #106",
+      "name": "[trojan] 8ms [🇨🇦]t.me/ConfigsHub`",
       "protocol": "trojan",
-      "server": "104.21.87.120",
+      "server": "172.67.204.22",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 8ms @Hope_Net-join-us-on-Telegram #3",
+      "protocol": "ss",
+      "server": "172.67.152.188",
+      "port": 80,
+      "latency_ms": 8,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #107",
-      "protocol": "trojan",
-      "server": "104.129.167.128",
+      "name": "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 8880,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa",
+      "protocol": "vless",
+      "server": "185.133.35.242",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 80,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 8ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "vless",
+      "server": "151.101.2.133",
+      "port": 80,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[trojan] 8ms 🇬🇧GB-217.163.76.254-0884",
+      "protocol": "trojan",
+      "server": "217.163.76.254",
+      "port": 443,
+      "latency_ms": 8,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #108",
+      "name": "[trojan] 8ms [664][NL][0][TROJAN][None][prrofile_purple][2026",
       "protocol": "trojan",
-      "server": "104.16.107.194",
+      "server": "45.131.4.118",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 8,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #109",
-      "protocol": "trojan",
-      "server": "104.16.11.5",
-      "port": 443,
-      "latency_ms": 6,
+      "name": "[vless] 8ms @Hope_Net-join-us-on-Telegram #2",
+      "protocol": "vless",
+      "server": "151.101.128.155",
+      "port": 80,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 8ms @Hope_Net-join-us-on-Telegram #3",
+      "protocol": "vless",
+      "server": "185.148.104.13",
+      "port": 80,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 8ms [🇨🇦]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "151.101.64.155",
+      "port": 80,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 9ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "ss",
+      "server": "104.16.7.70",
+      "port": 2082,
+      "latency_ms": 9,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #110",
-      "protocol": "trojan",
-      "server": "104.16.110.24",
+      "name": "[ss] 9ms @Hope_Net-join-us-on-Telegram #2",
+      "protocol": "ss",
+      "server": "188.114.98.97",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 9,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #111",
+      "name": "[trojan] 9ms [546][GB][0][TROJAN][None][prrofile_purple][2026",
       "protocol": "trojan",
-      "server": "104.16.110.37",
+      "server": "164.38.155.135",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 9,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #112",
+      "name": "[trojan] 9ms @Hope_Net-join-us-on-Telegram",
       "protocol": "trojan",
-      "server": "104.16.112.144",
+      "server": "5.10.244.182",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 9,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #113",
+      "name": "[trojan] 10ms 🇫🇷FR_1095|310KB/s|M003-260806 01",
       "protocol": "trojan",
-      "server": "104.16.113.121",
-      "port": 443,
-      "latency_ms": 6,
+      "server": "172.67.160.103",
+      "port": 2096,
+      "latency_ms": 10,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #114",
+      "name": "[trojan] 11ms [🇨🇦]t.me/ConfigsHub`",
       "protocol": "trojan",
-      "server": "104.16.127.23",
+      "server": "104.21.58.135",
       "port": 443,
-      "latency_ms": 6,
+      "latency_ms": 11,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 12ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "ss",
+      "server": "104.24.147.64",
+      "port": 80,
+      "latency_ms": 12,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #115",
-      "protocol": "trojan",
-      "server": "104.16.144.63",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "name": "[vless] 13ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
+      "protocol": "vless",
+      "server": "chance.ns.cloudflare.com",
+      "port": 80,
+      "latency_ms": 13,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #116",
-      "protocol": "trojan",
-      "server": "104.16.145.98",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "name": "[vless] 15ms [🇺🇸]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "hajlab.ucdavis.edu",
+      "port": 80,
+      "latency_ms": 15,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[trojan] 6ms trojan #117",
+      "name": "[vless] 17ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "vless",
+      "server": "104.26.14.85",
+      "port": 8080,
+      "latency_ms": 17,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 20ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping",
+      "protocol": "vless",
+      "server": "hajlab.ucdavis.edu",
+      "port": 80,
+      "latency_ms": 20,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[trojan] 21ms ZZ · TROJAN · au1rxx-v2ray · B01650DD",
       "protocol": "trojan",
-      "server": "104.16.146.105",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "server": "107.174.218.92",
+      "port": 8443,
+      "latency_ms": 21,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 22ms ZZ · VMESS · jichangx · 86B87F86",
+      "protocol": "vmess",
+      "server": "76.9.109.53",
+      "port": 1270,
+      "latency_ms": 22,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 22ms ZZ · VMESS · yudou · 19E97534",
+      "protocol": "vmess",
+      "server": "76.9.109.6",
+      "port": 11371,
+      "latency_ms": 22,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 25ms ZZ · VMESS · au1rxx-v2ray · 0D8721FD",
+      "protocol": "vmess",
+      "server": "45.43.206.71",
+      "port": 1270,
+      "latency_ms": 25,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 25ms ZZ · VMESS · au1rxx-v2ray · 00191104",
+      "protocol": "vmess",
+      "server": "45.43.206.60",
+      "port": 11371,
+      "latency_ms": 25,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 26ms ZZ · VMESS · au1rxx-v2ray · 006081E0",
+      "protocol": "vmess",
+      "server": "45.43.206.8",
+      "port": 1270,
+      "latency_ms": 26,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 26ms US · VMESS · radikal · 05BE9BA7",
+      "protocol": "vmess",
+      "server": "45.43.206.87",
+      "port": 11371,
+      "latency_ms": 26,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 27ms US · VMESS · radikal · 0C9BCB66",
+      "protocol": "vmess",
+      "server": "69.10.173.62",
+      "port": 1270,
+      "latency_ms": 27,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 30ms @meli_proxyy",
+      "protocol": "vless",
+      "server": "zmaoz.faculty.ucdavis.edu",
+      "port": 80,
+      "latency_ms": 30,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vmess] 32ms US · VMESS · radikal · 022F23A6",
+      "protocol": "vmess",
+      "server": "167.88.61.44",
+      "port": 1270,
+      "latency_ms": 32,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 33ms US · VMESS · radikal · 00133674",
+      "protocol": "vmess",
+      "server": "172.252.128.6",
+      "port": 11371,
+      "latency_ms": 33,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 33ms ☕️ CNTCafé¹²⁸ • 🇺🇸 USA",
+      "protocol": "vmess",
+      "server": "169.197.142.22",
+      "port": 18000,
+      "latency_ms": 33,
+      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
+    },
+    {
+      "name": "[vmess] 36ms ZZ · VMESS · au1rxx-v2ray · 0C7EAA1D",
+      "protocol": "vmess",
+      "server": "50.3.39.62",
+      "port": 1270,
+      "latency_ms": 36,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[ss] 36ms ☕️ CNTCafé⁹⁶ • 🇺🇸 USA",
+      "protocol": "ss",
+      "server": "95.215.201.18",
+      "port": 19999,
+      "latency_ms": 36,
+      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
+    },
+    {
+      "name": "[vmess] 37ms ZZ · VMESS · au1rxx-v2ray · 0D1B0D6B",
+      "protocol": "vmess",
+      "server": "50.3.39.42",
+      "port": 11371,
+      "latency_ms": 37,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 37ms ZZ · VMESS · au1rxx-v2ray · 0D7EF050",
+      "protocol": "vmess",
+      "server": "50.3.39.53",
+      "port": 1270,
+      "latency_ms": 37,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 52ms ZZ · VMESS · au1rxx-v2ray · 05CA3FAB",
+      "protocol": "vmess",
+      "server": "207.210.125.33",
+      "port": 11371,
+      "latency_ms": 52,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 53ms US · VMESS · clashmeta · 25378E78",
+      "protocol": "vmess",
+      "server": "173.232.182.152",
+      "port": 1270,
+      "latency_ms": 53,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 54ms US · VMESS · radikal · 029CED00",
+      "protocol": "vmess",
+      "server": "173.232.182.150",
+      "port": 11371,
+      "latency_ms": 54,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 54ms US · VMESS · radikal · 04BCFC00",
+      "protocol": "vmess",
+      "server": "173.232.182.35",
+      "port": 1270,
+      "latency_ms": 54,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 54ms ZZ · VMESS · jichangx · 78FA8634",
+      "protocol": "vmess",
+      "server": "173.232.182.33",
+      "port": 11371,
+      "latency_ms": 54,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 54ms US · VMESS · clashmeta · 3C8CF610",
+      "protocol": "vmess",
+      "server": "173.232.182.132",
+      "port": 11371,
+      "latency_ms": 54,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 54ms US · VMESS · clashmeta · 277F07BB",
+      "protocol": "vmess",
+      "server": "173.232.182.80",
+      "port": 1270,
+      "latency_ms": 54,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 55ms US · VMESS · radikal · 01C4BA53",
+      "protocol": "vmess",
+      "server": "173.232.182.159",
+      "port": 11371,
+      "latency_ms": 55,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 55ms ☕️ CNTCafé¹¹⁶ • 🇨🇦 Canada",
+      "protocol": "vmess",
+      "server": "134.195.196.211",
+      "port": 18000,
+      "latency_ms": 55,
+      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
+    },
+    {
+      "name": "[vmess] 56ms GB · VMESS · au1rxx-v2ray · 3B61AE35",
+      "protocol": "vmess",
+      "server": "178.93.212.159",
+      "port": 11371,
+      "latency_ms": 56,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 56ms ZZ · VMESS · jichangx · 055C0EFC",
+      "protocol": "vmess",
+      "server": "178.93.212.105",
+      "port": 11371,
+      "latency_ms": 56,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 56ms ZZ · VMESS · yudou · 6569F936",
+      "protocol": "vmess",
+      "server": "178.93.212.188",
+      "port": 1270,
+      "latency_ms": 56,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 56ms ZZ · VMESS · yudou · C3D42AB6",
+      "protocol": "vmess",
+      "server": "178.93.212.42",
+      "port": 11371,
+      "latency_ms": 56,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 56ms ZZ · VMESS · yudou · 310771EB",
+      "protocol": "vmess",
+      "server": "178.93.212.150",
+      "port": 11371,
+      "latency_ms": 56,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 56ms ZZ · VMESS · yudou · 0AD56381",
+      "protocol": "vmess",
+      "server": "173.232.182.96",
+      "port": 11371,
+      "latency_ms": 56,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 57ms ZZ · VMESS · jichangx · 58CB5CB5",
+      "protocol": "vmess",
+      "server": "178.93.212.168",
+      "port": 11371,
+      "latency_ms": 57,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 57ms ZZ · VMESS · yudou · F393F225",
+      "protocol": "vmess",
+      "server": "178.93.212.96",
+      "port": 11371,
+      "latency_ms": 57,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 57ms ZZ · VMESS · jichangx · FB12CC0C",
+      "protocol": "vmess",
+      "server": "178.93.212.222",
+      "port": 11371,
+      "latency_ms": 57,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 57ms ZZ · VMESS · yudou · 8EBC0A65",
+      "protocol": "vmess",
+      "server": "178.93.212.69",
+      "port": 11371,
+      "latency_ms": 57,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
       "name": "[hysteria2] UDP未测 ⚡",
