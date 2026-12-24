@@ -1,5 +1,5 @@
 # 免费节点订阅（Clash / Mihomo）— 由 GitHub Actions 自动生成
-# 生成时间（UTC）：2026-12-23 08:51:20
+# 生成时间（UTC）：2026-12-24 08:56:45
 # 注意：节点来自公开免费源，TCP 测速不保证 YouTube/TikTok 解锁；勿登录重要账号。
 mixed-port: 7890
 allow-lan: false
@@ -7,106 +7,82 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-  - name: "[trojan] 5ms trojan"
-    type: trojan
-    server: "104.27.61.225"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #2"
-    type: trojan
-    server: "104.27.74.20"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[vless] 5ms US · VLESS · clashmeta · 067CD8BB"
+  - name: "[vless] 1ms @Hope_Net-join-us-on-Telegram"
     type: vless
-    server: "188.114.97.6"
-    port: 8080
-    uuid: "b9ede7a5-5b4b-4aee-ac37-2c307e587e47"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0="
-      headers:
-        Host: "courses.mftplus.qzz.io"
-  - name: "[trojan] 5ms trojan #3"
-    type: trojan
-    server: "108.162.195.205"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    sni: "in.ylks.xyz"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "in.ylks.xyz"
-  - name: "[trojan] 5ms trojan #4"
-    type: trojan
-    server: "108.162.196.36"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-    type: vless
-    server: "162.159.10.162"
-    port: 2086
-    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/Telegram@mtmvpn"
-      headers:
-        Host: "5-55sfjslf.ifenxiang.cfd"
-  - name: "[trojan] 5ms trojan #5"
-    type: trojan
-    server: "141.101.114.172"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #6"
-    type: trojan
-    server: "141.101.120.152"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    sni: "in.ylks.xyz"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "in.ylks.xyz"
-  - name: "[trojan] 5ms trojan #7"
-    type: trojan
-    server: "141.101.121.176"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #8"
-    type: trojan
-    server: "172.64.35.200"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[vless] 5ms @Hope_Net-join-us-on-Telegram"
-    type: vless
-    server: "151.101.2.165"
+    server: "151.101.2.133"
     port: 80
-    uuid: "d0e46bca-5f5b-4b10-82e9-2a6bef1e9f1b"
+    uuid: "efd25cc8-2e64-49c3-8e0f-9ac758d5a0e3"
     udp: true
     network: ws
     ws-opts:
-      path: "/Channel----MTMVPN----MTMVPN---MTMVPN---MTMVPN---MTMVPN----PROXY_MTM----PROXY_MTM----PROXY_MTM---MTMVPN---MTMVPN---MTMVPN?ed=2048"
+      path: "/Join--HAJIMAMADVPN?ed=80"
       headers:
-        Host: "mt.acvs.ir"
-  - name: "[vless] 5ms US · VLESS · clashmeta · 0932C649"
+        Host: "snappfood.com"
+  - name: "[vless] 1ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "151.101.64.155"
+    port: 80
+    uuid: "82d6a4ae-cd34-4734-a499-22d742e0561c"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/-LiV2ry@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6?ed=2048"
+      headers:
+        Host: "irancell.net."
+  - name: "[vless] 2ms 🇺🇸 USA-Vless-[@BS1388] #128"
+    type: vless
+    server: "172.111.38.3"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "[vless] 2ms 🇺🇸 [317.1ms +/-0ms] vless-2170759748"
+    type: vless
+    server: "5.161.29.23"
+    port: 443
+    uuid: "cdb5ab76-8610-45d9-b22d-dbb351e2b135"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.python.org"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk"
+      short-id: "f79125b987dc2e81"
+  - name: "[trojan] 2ms [🇨🇦]t.me/ConfigsHub`"
+    type: trojan
+    server: "172.67.204.22"
+    port: 443
+    password: "4d04b30c-ef7b-4a07-8f9e-f581ec171f8a"
+    udp: true
+    sni: "US7-08.890602.xyZ"
+    network: ws
+    ws-opts:
+      path: "/Zseq8mE8wMzbGFtV"
+      headers:
+        Host: "us7-08.890602.xyz"
+  - name: "[vmess] 2ms US · VMESS · ts-sf-v2ray · 20E6D0E2"
+    type: vmess
+    server: "172.67.84.174"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "[vless] 2ms US · VLESS · clashmeta · 0932C649"
     type: vless
     server: "162.159.148.107"
     port: 443
@@ -120,532 +96,49 @@ proxies:
       path: "/"
       headers:
         Host: "dfdgxdf.pages.dev"
-  - name: "[trojan] 5ms trojan #9"
-    type: trojan
-    server: "173.245.49.133"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-  - name: "[trojan] 5ms trojan #10"
-    type: trojan
-    server: "173.245.49.201"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    sni: "ij.ylks.xyz"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "ij.ylks.xyz"
-  - name: "[trojan] 5ms trojan #11"
-    type: trojan
-    server: "173.245.49.45"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #12"
-    type: trojan
-    server: "173.245.59.185"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    sni: "im.ylks.xyz"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "im.ylks.xyz"
-  - name: "[trojan] 5ms trojan #13"
-    type: trojan
-    server: "173.245.59.202"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-  - name: "[vless] 5ms 29🍀@oneclickvpnkeys"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram"
     type: vless
-    server: "63.141.128.209"
-    port: 443
-    uuid: "55520747-311e-4015-83ce-be46e2060ce3"
-    udp: true
-    tls: true
-    servername: "vb.bgm2024.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ss.vs2024.us.kgflow=-udp443"
-      headers:
-        Host: "vb.bgm2024.dpdns.org"
-  - name: "[trojan] 5ms trojan #14"
-    type: trojan
-    server: "173.245.59.87"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #15"
-    type: trojan
-    server: "188.114.96.113"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-  - name: "[vless] 5ms US · VLESS · clashmeta · 097C4205"
-    type: vless
-    server: "172.66.214.122"
+    server: "172.67.187.18"
     port: 2087
-    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    uuid: "e886a00b-b2be-4141-af7a-0e0d8d1434ee"
     udp: true
     tls: true
-    servername: "dfdgxdf.pages.dev"
+    servername: "panel.proxystore11.news"
     client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "dfdgxdf.pages.dev"
-  - name: "[trojan] 5ms trojan #16"
-    type: trojan
-    server: "188.114.96.213"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-  - name: "[vless] 5ms [🇺🇸]t.me/ConfigsHub`"
-    type: vless
-    server: "205.233.181.174"
-    port: 443
-    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
-    udp: true
-    tls: true
-    servername: "digitalscientificresearchgroup.ir"
-    network: ws
-    ws-opts:
-      path: "/Telegram@V2ray_Alpha"
-      headers:
-        Host: "digitalscientificresearchgroup.ir"
-  - name: "[trojan] 5ms trojan #17"
-    type: trojan
-    server: "188.114.97.126"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-  - name: "[vless] 5ms [🇺🇸]t.me/ConfigsHub` #2"
-    type: vless
-    server: "199.34.228.162"
-    port: 443
-    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
-    udp: true
-    tls: true
-    servername: "digitalscientificresearchgroup.ir"
-    network: ws
-    ws-opts:
-      path: "/Telegram@V2ray_Alpha"
-      headers:
-        Host: "digitalscientificresearchgroup.ir"
-  - name: "[vless] 5ms @Hope_Net-join-us-on-Telegram #2"
-    type: vless
-    server: "151.101.128.155"
-    port: 80
-    uuid: "ffffa97f-516f-4df9-a951-deee216d7988"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vipfast_7.com"
-  - name: "[trojan] 5ms trojan #18"
-    type: trojan
-    server: "188.114.97.215"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-  - name: "[vless] 5ms @Hope_Net-join-us-on-Telegram`"
-    type: vless
-    server: "151.101.130.228"
-    port: 80
-    uuid: "0f38c3a9-e0c0-47ba-c619-0f16933f1d18"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/olem/ws?ed=1024"
-      headers:
-        Host: "foffmelo.com"
-  - name: "[trojan] 5ms trojan #19"
-    type: trojan
-    server: "188.114.97.248"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
     skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #20"
-    type: trojan
-    server: "188.114.98.152"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    sni: "in.ylks.xyz"
     network: ws
     ws-opts:
-      path: "/"
+      path: "/prx11"
       headers:
-        Host: "in.ylks.xyz"
-  - name: "[trojan] 5ms trojan #21"
-    type: trojan
-    server: "188.114.99.33"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[vless] 5ms telegram"
+        Host: "panel.proxystore11.news"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram`"
     type: vless
-    server: "104.17.147.22"
-    port: 2053
-    uuid: "288aa4ff-4484-4c58-8258-b79b0374c1ce"
-    udp: true
-    tls: true
-    servername: "netpie.ddns-ip.net"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/Telegram-NetPie?ed=512"
-      headers:
-        Host: "netpie.ddns-ip.net"
-  - name: "[vmess] 5ms ZZ · VMESS · au1rxx-v2ray · 014B6E62"
-    type: vmess
-    server: "173.232.201.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[trojan] 5ms trojan #22"
-    type: trojan
-    server: "190.93.244.113"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-  - name: "[vless] 5ms telegram #2"
-    type: vless
-    server: "104.17.199.61"
-    port: 443
-    uuid: "41e606c4-c9bb-42a3-9601-55e9ff6f706a"
-    udp: true
-    tls: true
-    servername: "calm-bonus-748d.jixosey717.workers.dev"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "calm-bonus-748d.jixosey717.workers.dev"
-  - name: "[trojan] 5ms trojan #23"
-    type: trojan
-    server: "190.93.244.125"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[vless] 5ms US · VLESS · clashmeta · 0C2CB41F"
-    type: vless
-    server: "104.19.49.158"
-    port: 2096
-    uuid: "87f11bac-7d5a-408b-877b-5436bf9a1485"
-    udp: true
-    tls: true
-    servername: "sayna-marazazian-try3324xyzcvbsfdg.pages.dev"
-    client-fingerprint: "firefox"
-    network: ws
-    ws-opts:
-      path: "/article/pasargadco"
-      headers:
-        Host: "sayna-marazazian-try3324xyzcvbsfdg.pages.dev"
-  - name: "[trojan] 5ms trojan #24"
-    type: trojan
-    server: "190.93.244.153"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #25"
-    type: trojan
-    server: "190.93.244.229"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #26"
-    type: trojan
-    server: "190.93.244.42"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[vless] 5ms @V2ray1_Ng"
-    type: vless
-    server: "66.179.48.46"
-    port: 443
-    uuid: "a3c075ab-51cd-4947-e8a4-aad55e19bec2"
-    udp: true
-    tls: true
-    servername: "hy2.xiaozi.cc.ua"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/lzjjj"
-      headers:
-        Host: "hy2.xiaozi.cc.ua"
-  - name: "[trojan] 5ms trojan #27"
-    type: trojan
-    server: "190.93.245.186"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #28"
-    type: trojan
-    server: "190.93.245.44"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    sni: "im.ylks.xyz"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "im.ylks.xyz"
-  - name: "[vless] 5ms @Hope_Net-join-us-on-Telegram #3"
-    type: vless
-    server: "185.148.104.13"
-    port: 80
-    uuid: "12595a4f-6dfb-481a-90ad-feb483e88f2d"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/@vistav2ray---@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vist"
-      headers:
-        Host: "vista.elmahstyle.kavehsanaatco.site."
-  - name: "[trojan] 5ms trojan #29"
-    type: trojan
-    server: "190.93.245.96"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[vless] 5ms @Hope_Net-join-us-on-Telegram` #2"
-    type: vless
-    server: "173.245.59.100"
-    port: 2095
-    uuid: "f87a5cb2-8ab9-40a2-f90e-a87bbd2933e4"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam?ed=2048"
-      headers:
-        Host: "www.speedtest.net.isv.spEedtest5.sOckschanGert.ir."
-  - name: "[trojan] 5ms trojan #30"
-    type: trojan
-    server: "190.93.246.185"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[vless] 5ms @Hope_Net-join-us-on-Telegram #4"
-    type: vless
-    server: "151.101.0.155"
-    port: 80
-    uuid: "84f93722-ced5-4447-bd0e-74c3658227b1"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/Channel----MTMVPN----MTMVPN---MTMVPN---MTMVPN---MTMVPN----PROXY_MTM----PROXY_MTM----PROXY_MTM---MTMVPN---MTMVPN---MTMVPN?ed=2048"
-      headers:
-        Host: "mt.acvs.ir"
-  - name: "[vless] 5ms @Hope_Net-join-us-on-Telegram` #3"
-    type: vless
-    server: "154.92.9.176"
-    port: 443
-    uuid: "ec8a65ad-aafc-4095-9b8c-ea10890ca629"
-    udp: true
-    tls: true
-    servername: "rakhsh.4972616e.xyz"
-    network: ws
-    ws-opts:
-      path: "/Javid-SHAH-KingRezaPahlavi/?ed=2560flow=-udp443flow=-udp443flow=-udp443"
-      headers:
-        Host: "rakhsh.4972616e.xyz"
-  - name: "[trojan] 5ms trojan #31"
-    type: trojan
-    server: "190.93.246.234"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-  - name: "[vless] 5ms US · VLESS · clashmeta · 0A48842D"
-    type: vless
-    server: "104.17.180.238"
-    port: 2053
-    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
-    udp: true
-    tls: true
-    servername: "alireza48596.pages.dev"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "alireza48596.pages.dev"
-  - name: "[trojan] 5ms trojan #32"
-    type: trojan
-    server: "190.93.246.56"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-  - name: "[vmess] 5ms US · VMESS · ts-sf-v2ray · 40B050A2"
-    type: vmess
-    server: "104.19.250.20"
+    server: "154.83.2.61"
     port: 8443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
+    uuid: "d6b8011a-c725-435a-9fec-bf6d3530392c"
     udp: true
     tls: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "[trojan] 5ms trojan #33"
-    type: trojan
-    server: "190.93.246.57"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-  - name: "[trojan] 5ms trojan #34"
-    type: trojan
-    server: "190.93.247.234"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    sni: "im.ylks.xyz"
+    servername: "vlee.amclubs.rr.nu"
     network: ws
     ws-opts:
       path: "/"
       headers:
-        Host: "im.ylks.xyz"
-  - name: "[trojan] 5ms trojan #35"
-    type: trojan
-    server: "198.41.199.40"
-    port: 443
-    password: "NISHIKUITAN222"
+        Host: "vlee.amclubs.rr.nu"
+  - name: "[ss] 2ms [✅]"
+    type: ss
+    server: "216.106.176.197"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "il.ylks.xyz"
-  - name: "[trojan] 5ms trojan #36"
-    type: trojan
-    server: "198.41.207.134"
-    port: 443
-    password: "NISHIKUITAN222"
+  - name: "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 720fa3"
+    type: ss
+    server: "23.154.136.130"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "[vless] 5ms US · VLESS · clashmeta · 2E86A570"
-    type: vless
-    server: "185.18.250.2"
-    port: 443
-    uuid: "af3631e1-b5ca-430c-8d1c-bf6ea25041f4"
-    udp: true
-    tls: true
-    servername: "worker3.fotatoc62553.workers.dev"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/zswehufy9lc7zgdp"
-      headers:
-        Host: "worker3.fotatoc62553.workers.dev"
-  - name: "[trojan] 5ms trojan #37"
-    type: trojan
-    server: "198.41.209.227"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #38"
-    type: trojan
-    server: "198.41.211.175"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[vless] 5ms [🏁]t.me/ConfigsHub`"
-    type: vless
-    server: "154.92.9.2"
-    port: 443
-    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
-    udp: true
-    tls: true
-    servername: "digitalscientificresearchgroup.ir"
-    network: ws
-    ws-opts:
-      path: "/Telegram@V2ray_Alpha"
-      headers:
-        Host: "digitalscientificresearchgroup.ir"
-  - name: "[vless] 5ms [🇨🇦]t.me/ConfigsHub`"
-    type: vless
-    server: "188.114.96.1"
-    port: 443
-    uuid: "4bdab609-92da-4c23-b993-bbcb8caf2b03"
-    udp: true
-    tls: true
-    servername: "r9ihm85sq4egopelgbfjgeigbox2dd4ljfouocj8eewswjghmtfuhrdl1agzy7s.2mievr34.workers.Dev"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "r9ihm85sq4egopelgbfjgeigbox2dd4ljfouocj8eewswjghmtfuhrdl1agzy7s.2mievr34.workers.Dev"
-  - name: "[trojan] 5ms trojan #39"
-    type: trojan
-    server: "198.41.217.23"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    skip-cert-verify: true
-  - name: "[vless] 5ms ZZ · VLESS · yudou · 694AD523"
-    type: vless
-    server: "172.67.74.177"
-    port: 2083
-    uuid: "bba95b1f-f48c-454b-897b-a6c6bc307df1"
-    udp: true
-    tls: true
-    servername: "edge.yzkvm.top"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "edge.yzkvm.top"
-  - name: "[trojan] 5ms trojan #40"
-    type: trojan
-    server: "198.41.223.86"
-    port: 443
-    password: "NISHIKUITAN222"
-    udp: true
-    sni: "im.ylks.xyz"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "im.ylks.xyz"
-  - name: "[trojan] 5ms trojan #41"
-    type: trojan
-    server: "104.16.83.176"
-    port: 443
-    password: "Ng35283528"
-    udp: true
-    sni: "c2.validbv3528.eu.org"
-    network: ws
-    ws-opts:
-      path: "/?ed=2560"
-      headers:
-        Host: "c2.validbv3528.eu.org"
-  - name: "[vless] 5ms US · VLESS · clashmeta · 17C86FFE"
+  - name: "[vless] 2ms US · VLESS · clashmeta · 17C86FFE"
     type: vless
     server: "104.16.250.250"
     port: 8443
@@ -659,19 +152,229 @@ proxies:
       path: "/"
       headers:
         Host: "worker3.hemip3575.workers.dev"
-  - name: "[trojan] 5ms trojan #42"
-    type: trojan
-    server: "172.67.161.74"
-    port: 2083
-    password: "NuL1nBAAaM"
+  - name: "[ss] 2ms [✅] #2"
+    type: ss
+    server: "172.111.38.151"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "support.sabapardaziran.ir"
+  - name: "[vless] 2ms 29🍀@oneclickvpnkeys"
+    type: vless
+    server: "63.141.128.209"
+    port: 443
+    uuid: "55520747-311e-4015-83ce-be46e2060ce3"
+    udp: true
+    tls: true
+    servername: "vb.bgm2024.dpdns.org"
     network: ws
     ws-opts:
-      path: "/@M3..."
+      path: "/ss.vs2024.us.kgflow=-udp443"
       headers:
-        Host: "support.sabapardaziran.ir"
-  - name: "[vless] 5ms @Hope_Net-join-us-on-Telegram #5"
+        Host: "vb.bgm2024.dpdns.org"
+  - name: "[ss] 2ms 🇺🇸 [307.2ms +/-0ms] 4Mohsen-613ca8bb1e"
+    type: ss
+    server: "45.86.51.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 9b2396"
+    type: ss
+    server: "185.230.230.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #2"
+    type: vless
+    server: "151.101.128.155"
+    port: 80
+    uuid: "ffffa97f-516f-4df9-a951-deee216d7988"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vipfast_7.com"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram` #2"
+    type: vless
+    server: "151.101.130.228"
+    port: 80
+    uuid: "0f38c3a9-e0c0-47ba-c619-0f16933f1d18"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/olem/ws?ed=1024"
+      headers:
+        Host: "foffmelo.com"
+  - name: "[vmess] 2ms US · VMESS · clashnode · 85897BF5"
+    type: vmess
+    server: "67.220.95.49"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 2ms 🇿🇦 276 - ZA - VMess/TLS/UTLS - 11371"
+    type: vmess
+    server: "185.230.230.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 2ms US · VLESS · clashmeta · 067CD8BB"
+    type: vless
+    server: "188.114.97.6"
+    port: 8080
+    uuid: "b9ede7a5-5b4b-4aee-ac37-2c307e587e47"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0="
+      headers:
+        Host: "courses.mftplus.qzz.io"
+  - name: "[vless] 2ms telegram"
+    type: vless
+    server: "104.17.199.61"
+    port: 443
+    uuid: "41e606c4-c9bb-42a3-9601-55e9ff6f706a"
+    udp: true
+    tls: true
+    servername: "calm-bonus-748d.jixosey717.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "calm-bonus-748d.jixosey717.workers.dev"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #3"
+    type: vless
+    server: "104.26.15.85"
+    port: 8080
+    uuid: "0eb83f3e-7b95-427a-8952-abedfca1869f"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "QW.VU6d72nt9y.zULaiR.orG."
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #4"
+    type: vless
+    server: "185.148.104.13"
+    port: 80
+    uuid: "12595a4f-6dfb-481a-90ad-feb483e88f2d"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@vistav2ray---@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vist"
+      headers:
+        Host: "vista.elmahstyle.kavehsanaatco.site."
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #5"
+    type: vless
+    server: "151.101.0.155"
+    port: 80
+    uuid: "84f93722-ced5-4447-bd0e-74c3658227b1"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Channel----MTMVPN----MTMVPN---MTMVPN---MTMVPN---MTMVPN----PROXY_MTM----PROXY_MTM----PROXY_MTM---MTMVPN---MTMVPN---MTMVPN?ed=2048"
+      headers:
+        Host: "mt.acvs.ir"
+  - name: "[vmess] 2ms US · VMESS · clashmeta · 5AEA2C9F"
+    type: vmess
+    server: "38.86.135.183"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 2ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "172.67.204.75"
+    port: 443
+    uuid: "89c1aea7-4d0d-4013-b663-0f94a3e6bdbd"
+    udp: true
+    tls: true
+    servername: "sanjose-dy.818185.xyz"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/oLdow5owANhO1cThJQeJb"
+      headers:
+        Host: "sanjose-dy.818185.xyz"
+  - name: "[vless] 2ms ☕️ CNTCafé¹²⁰ • 🇯🇵 Japan"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "[vless] 2ms [🏁]t.me/ConfigsHub`"
+    type: vless
+    server: "154.92.9.2"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    tls: true
+    servername: "digitalscientificresearchgroup.ir"
+    network: ws
+    ws-opts:
+      path: "/Telegram@V2ray_Alpha"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #2"
+    type: vless
+    server: "188.114.96.1"
+    port: 443
+    uuid: "4bdab609-92da-4c23-b993-bbcb8caf2b03"
+    udp: true
+    tls: true
+    servername: "r9ihm85sq4egopelgbfjgeigbox2dd4ljfouocj8eewswjghmtfuhrdl1agzy7s.2mievr34.workers.Dev"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "r9ihm85sq4egopelgbfjgeigbox2dd4ljfouocj8eewswjghmtfuhrdl1agzy7s.2mievr34.workers.Dev"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #6"
+    type: vless
+    server: "154.92.9.151"
+    port: 443
+    uuid: "ec8a65ad-aafc-4095-9b8c-ea10890ca629"
+    udp: true
+    tls: true
+    servername: "rakhsh.4972616e.xyz"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "rakhsh.4972616e.xyz"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #7"
+    type: vless
+    server: "209.208.227.239"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #8"
     type: vless
     server: "104.17.147.22"
     port: 8880
@@ -682,21 +385,7 @@ proxies:
       path: "/"
       headers:
         Host: "join.VPNCUSTOMIZE.iran.ir.arvancloud.ir.nett.ddns-ip.net."
-  - name: "[vless] 5ms @meli_proxyy"
-    type: vless
-    server: "162.159.1.33"
-    port: 443
-    uuid: "15298f41-e80b-463a-b85b-0c903258a1c8"
-    udp: true
-    tls: true
-    servername: "cr7.medicaltreatment.ir"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "cr7.medicaltreatment.ir"
-  - name: "[vless] 5ms @meli_proxyy`"
+  - name: "[vless] 2ms @meli_proxyy`"
     type: vless
     server: "104.21.73.239"
     port: 443
@@ -710,36 +399,7 @@ proxies:
       path: "/Telegram@AstroVPN_Official"
       headers:
         Host: "digitalscientificresearchgroup.ir"
-  - name: "[trojan] 5ms trojan #43"
-    type: trojan
-    server: "172.67.134.185"
-    port: 443
-    password: "POORIARED"
-    udp: true
-    sni: "reDfRee8.REDFree8.ir"
-  - name: "[trojan] 5ms trojan #44"
-    type: trojan
-    server: "90.98.22.143"
-    port: 443
-    password: "PZ21Lf0lOv43ISp3wWtpOg"
-    udp: true
-    sni: "office.net"
-    network: xhttp
-    xhttp-opts:
-      path: "/"
-      host: "109hzdgypyx2.global.ssl.fastly.net"
-  - name: "[trojan] 5ms trojan #45"
-    type: trojan
-    server: "90.98.22.173"
-    port: 443
-    password: "PZ21Lf0lOv43ISp3wWtpOg"
-    udp: true
-    sni: "office.net"
-    network: xhttp
-    xhttp-opts:
-      path: "/"
-      host: "0yh5fx0h24pv.global.ssl.fastly.net"
-  - name: "[vless] 5ms [🏁]t.me/ConfigsHub` #2"
+  - name: "[vless] 2ms [🏁]t.me/ConfigsHub` #2"
     type: vless
     server: "45.131.5.253"
     port: 80
@@ -750,54 +410,269 @@ proxies:
       path: "Telegram🇨🇳@WangCai2/?ed=2560"
       headers:
         Host: "digitalscientificresearchgroup.ir"
-  - name: "[trojan] 5ms trojan #46"
-    type: trojan
-    server: "104.17.148.22"
-    port: 443
-    password: "Pooria"
-    udp: true
-    sni: "301.pOORiAm.ir"
-    network: ws
-    ws-opts:
-      path: "/trPyOrWMfkHd15oxiI?ed"
-      headers:
-        Host: "301.pooriam.ir"
-  - name: "[trojan] 5ms trojan #47"
-    type: trojan
-    server: "188.114.97.6"
-    port: 443
-    password: "Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q"
-    udp: true
-    sni: "mfyousheng.nl.eu.org"
-    network: ws
-    ws-opts:
-      path: "/tjwsLhx0SFASG4l9FERJ1g?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "mfyousheng.nl.eu.org"
-  - name: "[vless] 5ms [🇨🇦]t.me/ConfigsHub` #2"
+  - name: "[vless] 2ms [🇺🇸]t.me/ConfigsHub`"
     type: vless
+    server: "151.101.3.8"
+    port: 80
+    uuid: "0361c535-81aa-4f2e-b3ff-9f49c30eb03f"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@vistav2ray---@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray?ed=2048"
+      headers:
+        Host: "onlineshoppardis.com"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram` #3"
+    type: vless
+    server: "104.26.14.16"
+    port: 2096
+    uuid: "35fff34b-37f5-41fd-8252-aeef568b4684"
+    udp: true
+    tls: true
+    servername: "rEDzOnE.MirAcLehEaRTbIt.ICu"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/2096/@V2RayyNGVpn"
+      headers:
+        Host: "rEDzOnE.MirAcLehEaRTbIt.ICu"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #9"
+    type: vless
+    server: "104.26.14.85"
+    port: 8080
+    uuid: "0eb83f3e-7b95-427a-8952-abedfca1869f"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "QW.VU6d72nt9y.zULaiR.orG."
+  - name: "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+    type: ss
     server: "151.101.64.155"
     port: 80
-    uuid: "82d6a4ae-cd34-4734-a499-22d742e0561c"
+    cipher: "W\\Z"
+    password: "}ϼ}oN7W5"
     udp: true
+  - name: "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+    type: ss
+    server: "45.67.215.117"
+    port: 443
+    cipher: "vӾ;}u{4ןǾm"
+    password: "{m:Ƿ"
+    udp: true
+  - name: "[ss] 2ms @Hope_Net-join-us-on-Telegram"
+    type: ss
+    server: "172.67.187.18"
+    port: 2087
+    cipher: "{"
+    password: "kM{5_x߇"
+    udp: true
+  - name: "[vless] 3ms 🇺🇸 [342.3ms +/-1ms] vless-2170079036"
+    type: vless
+    server: "5.161.16.83"
+    port: 443
+    uuid: "d2147855-9cea-445e-9e04-16e29f5cdbdb"
+    udp: true
+    tls: true
+    servername: "www.oracle.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4"
+      short-id: "bec997b2f7"
+  - name: "[vmess] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: vmess
+    server: "172.67.179.199"
+    port: 443
+    uuid: "edbb1059-1633-4271-b66e-ed4fba47a1bf"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "linde06.indiavideo.sbs"
     network: ws
     ws-opts:
-      path: "/-LiV2ry@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6?ed=2048"
+      path: "/linkws"
       headers:
-        Host: "irancell.net."
-  - name: "[trojan] 5ms trojan #48"
-    type: trojan
-    server: "104.21.32.1"
-    port: 2096
-    password: "RV<oAVP5SBk%Q@jE"
+        Host: "linde06.indiavideo.sbs"
+  - name: "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+    type: vless
+    server: "45.67.215.117"
+    port: 443
+    uuid: "55520747-311e-4015-83ce-be46e2060ce3"
     udp: true
-    sni: "JoInmaHdiservER-484.pagEs.DeV"
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "[vless] 3ms @Hope_Net-join-us-on-Telegram`"
+    type: vless
+    server: "172.66.44.126"
+    port: 443
+    uuid: "8757944c-6128-4959-a982-7d336a51e2a3"
+    udp: true
+    tls: true
+    servername: "bESTIivpn.paGEs.dEV"
+    client-fingerprint: "randomized"
     network: ws
     ws-opts:
       path: "/"
       headers:
-        Host: "joinmahdiserver-484.pages.dev"
-  - name: "[vless] 5ms @Hope_Net-join-us-on-Telegram #6"
+        Host: "bestiivpn.pages.dev"
+  - name: "[vless] 3ms US · VLESS · clashmeta · 09DF2FB9"
+    type: vless
+    server: "162.159.158.179"
+    port: 443
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    udp: true
+    tls: true
+    servername: "iok990.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/%2F"
+      headers:
+        Host: "iok990.pages.dev"
+  - name: "[vless] 3ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "172.67.200.11"
+    port: 443
+    uuid: "d67cfeaf-b277-44ac-ab99-9dd02a7c5299"
+    udp: true
+    tls: true
+    servername: "Hu9L7.890606.XyZ"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/jAcfFDEOj85lz42MdhsCLV"
+      headers:
+        Host: "Hu9L7.890606.XyZ"
+  - name: "[ss] 3ms 🇺🇸 [ 70.2ms +/-1ms] @Nexus_Panell"
+    type: ss
+    server: "142.202.49.80"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 3ms US · VLESS · clashmeta · 2E86A570"
+    type: vless
+    server: "185.18.250.2"
+    port: 443
+    uuid: "af3631e1-b5ca-430c-8d1c-bf6ea25041f4"
+    udp: true
+    tls: true
+    servername: "worker3.fotatoc62553.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/zswehufy9lc7zgdp"
+      headers:
+        Host: "worker3.fotatoc62553.workers.dev"
+  - name: "[vless] 3ms [🇺🇸]t.me/ConfigsHub`"
+    type: vless
+    server: "205.233.181.174"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    tls: true
+    servername: "digitalscientificresearchgroup.ir"
+    network: ws
+    ws-opts:
+      path: "/Telegram@V2ray_Alpha"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 3ms [🇺🇸]t.me/ConfigsHub` #2"
+    type: vless
+    server: "199.34.228.162"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    tls: true
+    servername: "digitalscientificresearchgroup.ir"
+    network: ws
+    ws-opts:
+      path: "/Telegram@V2ray_Alpha"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 3ms US · VLESS · clashmeta · 097C4205"
+    type: vless
+    server: "172.66.214.122"
+    port: 2087
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    udp: true
+    tls: true
+    servername: "dfdgxdf.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "dfdgxdf.pages.dev"
+  - name: "[vless] 3ms ☕️ CNTCafé⁷⁶ • 🇺🇸 USA"
+    type: vless
+    server: "47.253.226.114"
+    port: 443
+    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+  - name: "[vless] 3ms telegram"
+    type: vless
+    server: "104.17.147.22"
+    port: 2053
+    uuid: "288aa4ff-4484-4c58-8258-b79b0374c1ce"
+    udp: true
+    tls: true
+    servername: "netpie.ddns-ip.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Telegram-NetPie?ed=512"
+      headers:
+        Host: "netpie.ddns-ip.net"
+  - name: "[vless] 3ms @V2ray1_Ng"
+    type: vless
+    server: "66.179.48.46"
+    port: 443
+    uuid: "a3c075ab-51cd-4947-e8a4-aad55e19bec2"
+    udp: true
+    tls: true
+    servername: "hy2.xiaozi.cc.ua"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/lzjjj"
+      headers:
+        Host: "hy2.xiaozi.cc.ua"
+  - name: "[vless] 3ms @Hope_Net-join-us-on-Telegram` #2"
+    type: vless
+    server: "173.245.59.100"
+    port: 2095
+    uuid: "f87a5cb2-8ab9-40a2-f90e-a87bbd2933e4"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam?ed=2048"
+      headers:
+        Host: "www.speedtest.net.isv.spEedtest5.sOckschanGert.ir."
+  - name: "[vless] 3ms [🇨🇦]t.me/ConfigsHub` #2"
+    type: vless
+    server: "172.67.161.104"
+    port: 443
+    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
+    udp: true
+    tls: true
+    servername: "5-55sfjslf.ifenxiang.cfd"
+    client-fingerprint: "random"
+    network: ws
+    ws-opts:
+      path: "/?ed=#TELEGRAM-MARAMBASHI_MARAMBASHI?ed=512"
+      headers:
+        Host: "5-55sfjslf.ifenxiang.cfd"
+  - name: "[vless] 3ms @Hope_Net-join-us-on-Telegram"
     type: vless
     server: "199.34.228.67"
     port: 443
@@ -810,25 +685,178 @@ proxies:
       path: "/"
       headers:
         Host: "digitalscientificresearchgroup.ir"
-  - name: "[trojan] 5ms trojan #49"
-    type: trojan
-    server: "104.19.60.104"
-    port: 2096
-    password: "SSorg"
-    udp: true
-    sni: "ssjj.esslh.filegear-sg.me"
-  - name: "[vless] 5ms @Hope_Net-join-us-on-Telegram #7"
+  - name: "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
     type: vless
-    server: "104.26.14.85"
-    port: 8080
-    uuid: "0eb83f3e-7b95-427a-8952-abedfca1869f"
+    server: "104.27.125.158"
+    port: 443
+    uuid: "1e5599e3-325c-49fa-a6c7-675e314a0d99"
+    udp: true
+    tls: true
+    servername: "in4s.pqvip.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "in4s.pqvip.top"
+  - name: "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+    type: vless
+    server: "104.17.147.22"
+    port: 8443
+    uuid: "838f5273-5d2d-4630-a0f5-9cc8e4aef4d6"
+    udp: true
+    tls: true
+    servername: "MdLoXlYg.rIcKtMoUsE.InFo"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "MdLoXlYg.rIcKtMoUsE.InFo"
+  - name: "[ss] 3ms 29🍀@oneclickvpnkeys"
+    type: ss
+    server: "63.141.128.209"
+    port: 443
+    cipher: "vӾ;}u{4ןǾm"
+    password: "{m:Ƿ"
+    udp: true
+  - name: "[vless] 4ms 🇺🇸 [328.2ms +/-2ms] vless-2180458823"
+    type: vless
+    server: "67.220.95.205"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "[vless] 4ms 4Sarina-890db69c5d"
+    type: vless
+    server: "142.202.49.105"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "[vmess] 4ms telegram 🍀 DailyV2ry"
+    type: vmess
+    server: "172.67.183.220"
+    port: 443
+    uuid: "950db6aa-4926-4616-816e-ec0312dcb87b"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "jahfkjha.cfd"
+    network: ws
+    ws-opts:
+      path: "/linkws"
+      headers:
+        Host: "jahfkjha.cfd"
+  - name: "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+    type: vless
+    server: "151.101.64.155"
+    port: 80
+    uuid: "71f8991c-e1a8-46fc-8fb2-b04367f831c1"
     udp: true
     network: ws
     ws-opts:
-      path: "/?ed=2048"
+      path: "/-LiV2ry@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6?ed=2048"
       headers:
-        Host: "QW.VU6d72nt9y.zULaiR.orG."
-  - name: "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+        Host: "irancell.net."
+  - name: "[vless] 4ms 🇩🇪"
+    type: vless
+    server: "5.161.18.186"
+    port: 443
+    uuid: "3c86ce8d-764e-4268-8271-2b6315919a4c"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.ya.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
+      short-id: "82ac653a007b1ae8"
+  - name: "[vless] 4ms @Hope_Net-join-us-on-Telegram"
+    type: vless
+    server: "154.92.9.1"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    tls: true
+    servername: "digitalscientificresearchgroup.ir"
+    network: ws
+    ws-opts:
+      path: "/Telegram@V2ray_Alpha"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 4ms @Hope_Net-join-us-on-Telegram #2"
+    type: vless
+    server: "151.101.2.165"
+    port: 80
+    uuid: "d0e46bca-5f5b-4b10-82e9-2a6bef1e9f1b"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Channel----MTMVPN----MTMVPN---MTMVPN---MTMVPN---MTMVPN----PROXY_MTM----PROXY_MTM----PROXY_MTM---MTMVPN---MTMVPN---MTMVPN?ed=2048"
+      headers:
+        Host: "mt.acvs.ir"
+  - name: "[ss] 4ms [✅]"
+    type: ss
+    server: "23.154.136.86"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 4ms @Hope_Net-join-us-on-Telegram`"
+    type: vless
+    server: "154.92.9.176"
+    port: 443
+    uuid: "ec8a65ad-aafc-4095-9b8c-ea10890ca629"
+    udp: true
+    tls: true
+    servername: "rakhsh.4972616e.xyz"
+    network: ws
+    ws-opts:
+      path: "/Javid-SHAH-KingRezaPahlavi/?ed=2560flow=-udp443flow=-udp443flow=-udp443"
+      headers:
+        Host: "rakhsh.4972616e.xyz"
+  - name: "[vless] 4ms US · VLESS · clashmeta · 007B799F"
+    type: vless
+    server: "104.17.52.88"
+    port: 2053
+    uuid: "ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d"
+    udp: true
+    tls: true
+    servername: "1-5l3.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "1-5l3.pages.dev"
+  - name: "[vless] 4ms @meli_proxyy"
+    type: vless
+    server: "162.159.1.33"
+    port: 443
+    uuid: "15298f41-e80b-463a-b85b-0c903258a1c8"
+    udp: true
+    tls: true
+    servername: "cr7.medicaltreatment.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cr7.medicaltreatment.ir"
+  - name: "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
     type: vless
     server: "162.159.153.2"
     port: 443
@@ -842,38 +870,97 @@ proxies:
       path: "/Telegram@proxy_mtm/?ed=2560"
       headers:
         Host: "5-55sfjslf.ifenxiang.cfd"
-  - name: "[trojan] 5ms trojan #50"
-    type: trojan
-    server: "172.67.157.40"
-    port: 2096
-    password: "SSorg"
+  - name: "[ss] 4ms 🌀 CYBERPORTAL | White Keys #842 t.me/rjsxrd"
+    type: ss
+    server: "15.204.247.244"
+    port: 4444
+    cipher: "aes-256-gcm"
+    password: "pKEW8JPByTVTLtM"
     udp: true
-    sni: "ssjj.esslh.filegear-sg.me"
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #51"
-    type: trojan
-    server: "172.67.198.184"
+  - name: "[vmess] 4ms 🇪🇺 AetrisVPN"
+    type: vmess
+    server: "104.24.0.1"
     port: 443
-    password: "SSorg"
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "ssjj.esslh.filegear-sg.me"
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #52"
-    type: trojan
-    server: "172.67.222.51"
-    port: 2053
-    password: "SSorg"
+    tls: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "[vless] 5ms 4Mohsen-cbffb619c2"
+    type: vless
+    server: "67.220.95.227"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
-    sni: "ssjj.esslh.filegear-sg.me"
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #53"
-    type: trojan
-    server: "199.34.230.9"
-    port: 8443
-    password: "SSorg"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: vless
+    server: "104.26.12.54"
+    port: 443
+    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
     udp: true
-    sni: "ssjj.esslh.filegear-sg.me"
-    skip-cert-verify: true
+    tls: true
+    servername: "5-55sfjslf.ifenxiang.cfd"
+    client-fingerprint: "random"
+    network: ws
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "5-55sfjslf.ifenxiang.cfd"
+  - name: "[vmess] 5ms US · VMESS · clashnode · 3C108025"
+    type: vmess
+    server: "67.220.95.43"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 5ms US · VLESS · clashnode · 1EC2AC2D"
+    type: vless
+    server: "172.67.221.237"
+    port: 443
+    uuid: "dd2525ab-e5b7-58c4-a9b4-511100000001"
+    udp: true
+    tls: true
+    servername: "xtdp.akaram-5624-cba.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "xtdp.akaram-5624-cba.workers.dev"
+  - name: "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+    type: vless
+    server: "188.114.96.3"
+    port: 8080
+    uuid: "08c41e17-9d1c-4d4a-9edc-242d3d71c1ac"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/z5lsHF5zQrd1rJDr"
+      headers:
+        Host: "order.fortgift.ir"
+  - name: "[ss] 5ms [✅]"
+    type: ss
+    server: "216.106.176.109"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
     type: vless
     server: "162.159.153.2"
@@ -888,995 +975,888 @@ proxies:
       path: "/Telegram@V2ray_Alpha/?ed=2560"
       headers:
         Host: "vlee.amclubs.nyc.mn"
-  - name: "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
+  - name: "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
     type: vless
-    server: "104.17.147.22"
-    port: 8443
-    uuid: "838f5273-5d2d-4630-a0f5-9cc8e4aef4d6"
+    server: "185.133.35.242"
+    port: 443
+    uuid: "06e4425e-a8cb-4b63-929f-2105604ab0a9"
     udp: true
     tls: true
-    servername: "MdLoXlYg.rIcKtMoUsE.InFo"
+    servername: "vb.ylks0033.dpdns.org"
+    network: ws
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "vb.ylks0033.dpdns.org"
+  - name: "[vless] 6ms US · VLESS · clashmeta · 0C2CB41F"
+    type: vless
+    server: "104.19.49.158"
+    port: 2096
+    uuid: "87f11bac-7d5a-408b-877b-5436bf9a1485"
+    udp: true
+    tls: true
+    servername: "sayna-marazazian-try3324xyzcvbsfdg.pages.dev"
+    client-fingerprint: "firefox"
+    network: ws
+    ws-opts:
+      path: "/article/pasargadco"
+      headers:
+        Host: "sayna-marazazian-try3324xyzcvbsfdg.pages.dev"
+  - name: "[vmess] 6ms ☕️ CNTCafé¹⁴¹ • 🇺🇸 USA"
+    type: vmess
+    server: "67.220.95.3"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "www.speedtest.net"
+    port: 2083
+    uuid: "c0512a6c-e10b-4f18-85c3-3d22a8cfbcfd"
+    udp: true
+    tls: true
+    servername: "mahdipok.filmekade.site"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/telegram----------------v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---------------v2ryNG01---v2ryNG01--v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---v2ryNG01---v2ryNG01v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---v2ryNG01---v2ryNG01?ed=2048"
+      headers:
+        Host: "mahdipok.filmekade.site"
+  - name: "[trojan] 7ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
+    type: trojan
+    server: "141.101.121.163"
+    port: 2053
+    password: "c65dbe85-354d-4892-909d-2b288830ee37"
+    udp: true
+    sni: "1744156312.speed.baxsab.china.nicchina.pp.ua"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "m3u8"
+  - name: "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: vless
+    server: "162.159.10.162"
+    port: 2086
+    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Telegram@mtmvpn"
+      headers:
+        Host: "5-55sfjslf.ifenxiang.cfd"
+  - name: "[ss] 7ms 🇺🇸 [319.8ms +/-1ms] 4Mohsen-8e0fa98d04"
+    type: ss
+    server: "38.91.100.50"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "www.speedtest.net"
+    port: 80
+    uuid: "4d775975-4e89-46af-8947-ecafdfa26530"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy?ed=2048"
+      headers:
+        Host: "Www.speedtest.net.speedtest2.cfd."
+  - name: "[vless] 7ms telegram"
+    type: vless
+    server: "www.speedtest.net"
+    port: 2053
+    uuid: "c2f690dc-6187-48a8-aa8b-b75d43d11df4"
+    udp: true
+    tls: true
+    servername: "app15.appdatanew2025g.lat"
     client-fingerprint: "chrome"
     network: ws
     ws-opts:
       path: "/"
       headers:
-        Host: "MdLoXlYg.rIcKtMoUsE.InFo"
-  - name: "[vless] 5ms US · VLESS · clashnode · 1702836F"
-    type: vless
-    server: "172.64.144.240"
-    port: 443
-    uuid: "87c467e9-f0af-4b03-8fbd-65fd375d3a26"
+        Host: "app15.appdatanew2025g.lat"
+  - name: "[vmess] 7ms US · VMESS · clashnode · D66F9DC3"
+    type: vmess
+    server: "169.197.141.137"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
-    servername: "pmpmppm.pages.dev"
+    servername: "xmfhlpy.com"
+  - name: "[ss] 7ms [✅]"
+    type: ss
+    server: "66.163.123.20"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 7ms ☕️ CNTCafé¹¹⁷ • 🇺🇸 USA"
+    type: vmess
+    server: "67.220.85.46"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "[ss] 7ms [✅] #2"
+    type: ss
+    server: "169.197.141.137"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms [✅] #3"
+    type: ss
+    server: "38.91.101.220"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 140 | 🇺🇸 | 67.220.85.8:19999 | 8ms | 342.3Mbps"
+    type: ss
+    server: "67.220.85.8"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 7ms US · VMESS · clashmeta · 7486DBF7"
+    type: vmess
+    server: "38.91.101.238"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #2"
+    type: vless
+    server: "www.speedtest.net"
+    port: 2096
+    uuid: "dca00ac0-050b-42f8-ad56-ededaeaef2e7"
+    udp: true
+    tls: true
+    servername: "wi.filmekade.site"
     client-fingerprint: "chrome"
     network: ws
     ws-opts:
-      path: "/?ed=2048fp=chromefp=chrome"
+      path: "/telegram----------------v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---------------v2ryNG01---v2ryNG01--v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---v2ryNG01---v2ryNG01v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---v2ryNG01---v2ryNG01?ed=2048"
       headers:
-        Host: "pmpmppm.pages.dev"
-  - name: "[trojan] 5ms trojan #54"
-    type: trojan
-    server: "206.238.236.37"
-    port: 2096
-    password: "SSorg"
+        Host: "wi.filmekade.site"
+  - name: "[vmess] 7ms US · VMESS · clashmeta · 0857B053"
+    type: vmess
+    server: "66.163.123.39"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "ssjj.esslh.filegear-sg.me"
-    skip-cert-verify: true
-  - name: "[trojan] 5ms trojan #55"
-    type: trojan
-    server: "206.238.237.62"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 7ms [✅] #4"
+    type: ss
+    server: "142.202.48.119"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms [✅] #5"
+    type: ss
+    server: "142.202.48.28"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms [✅] #6"
+    type: ss
+    server: "67.220.85.240"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 8ms Rose | 🇺🇸 US | SS | 977"
+    type: ss
+    server: "169.197.141.193"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 8ms US · VLESS · clashmeta · 0A48842D"
+    type: vless
+    server: "104.17.180.238"
     port: 2053
-    password: "SSorg"
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
     udp: true
-    sni: "ssjj.esslh.filegear-sg.me"
-    skip-cert-verify: true
-  - name: "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-    type: ss
-    server: "151.101.64.155"
-    port: 80
-    cipher: "W\\Z"
-    password: "}ϼ}oN7W5"
-    udp: true
-  - name: "[trojan] 5ms trojan #56"
+    tls: true
+    servername: "alireza48596.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "alireza48596.pages.dev"
+  - name: "[trojan] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
     type: trojan
-    server: "27.50.49.154"
-    port: 2083
-    password: "SSorg"
-    udp: true
-    sni: "ssjj.esslh.filegear-sg.me"
-    skip-cert-verify: true
-  - name: "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-    type: ss
-    server: "45.67.215.117"
+    server: "172.67.200.238"
     port: 443
-    cipher: "vӾ;}u{4ןǾm"
-    password: "{m:Ƿ"
+    password: "2fec7227-9abe-46f2-af18-78302b836c45"
     udp: true
-  - name: "[ss] 5ms @Hope_Net-join-us-on-Telegram"
+    sni: "3s.890689.xyz"
+    network: ws
+    ws-opts:
+      path: "/XjTi1NYwi9A2bckpqdDoAgkondVWl"
+      headers:
+        Host: "3s.890689.xyz"
+  - name: "[ss] 8ms 🌀 CYBERPORTAL | White Keys #649 t.me/rjsxrd"
     type: ss
-    server: "172.67.187.18"
-    port: 2087
-    cipher: "{"
-    password: "kM{5_x߇"
+    server: "38.91.101.116"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "[trojan] 5ms trojan #57"
+  - name: "[vmess] 8ms US · VMESS · clashnode · EE3BC135"
+    type: vmess
+    server: "169.197.141.37"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 8ms SHADOWSOCKS | @PulseConfigs | 55169c"
+    type: ss
+    server: "185.155.103.209"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 8ms 8 | 🇺🇸 | 173.232.186.24 | 59ms | 0.0Mbps"
+    type: vmess
+    server: "173.232.186.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[trojan] 9ms [🇨🇦]t.me/ConfigsHub`"
     type: trojan
-    server: "45.85.119.29"
-    port: 8443
-    password: "SY3xEocCGg"
+    server: "104.21.58.135"
+    port: 443
+    password: "89c1aea7-4d0d-4013-b663-0f94a3e6bdbd"
     udp: true
-    sni: "sni.v2jey.fun"
+    sni: "sanjose01.818185.xyz"
+    network: ws
+    ws-opts:
+      path: "/T5yZBrY2Qkg2cThJQeJb"
+      headers:
+        Host: "sanjose01.818185.xyz"
+  - name: "[ss] 9ms SHADOWSOCKS | @PulseConfigs | 4a4e6c"
+    type: ss
+    server: "185.155.103.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 9ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
+    type: ss
+    server: "193.151.163.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 9ms 🌀 CYBERPORTAL | White Keys #714 t.me/rjsxrd"
+    type: ss
+    server: "173.232.186.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 9ms [✅]"
+    type: ss
+    server: "38.99.82.131"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 9ms [🇺🇸]t.me/ConfigsHub`"
+    type: vless
+    server: "hajlab.ucdavis.edu"
+    port: 80
+    uuid: "4e118336-5ab5-441e-8824-5f37b3ff54a9"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy?ed=2048"
+      headers:
+        Host: "joinshhproxybedeeeeeee.ir"
+  - name: "[ss] 9ms [✅] #2"
+    type: ss
+    server: "38.99.82.25"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 9ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "www.speedtest.net"
+    port: 443
+    uuid: "5e1306ff-3ffa-4166-89ab-1a06ff42eca6"
+    udp: true
+    tls: true
+    servername: "www.speedtest.net.www.google.com.bing.com.visa.com.tls.htr.ddns-ip.net"
+    network: ws
+    ws-opts:
+      path: "/Telegram-XV2ry2?ed=512"
+      headers:
+        Host: "www.speedtest.net.www.google.com.bing.com.visa.com.tls.htr.ddns-ip.net"
+  - name: "[ss] 9ms 🌀 CYBERPORTAL | White Keys #819 t.me/rjsxrd"
+    type: ss
+    server: "167.17.69.214"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 9ms [✅] #3"
+    type: ss
+    server: "66.163.123.121"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 10ms 美国_1223194987 t.me/rjsxrd"
+    type: vless
+    server: "199.195.254.136"
+    port: 27393
+    uuid: "a3d18bab-1760-4002-8d81-41cb3b9fa77a"
+    udp: true
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w"
+      short-id: "a827c5c49e9bcf48"
+  - name: "[ss] 10ms 🇺🇸 [314.2ms +/-1ms] 4Mohsen-c312f1678c"
+    type: ss
+    server: "38.91.100.66"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 10ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "www.speedtest.net"
+    port: 2052
+    uuid: "9c22197f-05b5-4748-9904-401b269ee460"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@Maznet--@MAZNET--@Maznet--@MAZNET--@Maznet--@MAZNET--@Maznet--@MAZNET--@Maznet--@MAZNET?ed=2048"
+      headers:
+        Host: "Www.speedtest.net.mahdijamkaran.online."
+  - name: "[vmess] 12ms US · VMESS · clashmeta · D55FC9C3"
+    type: vmess
+    server: "68.233.32.20"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 13ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: vless
+    server: "172.67.204.84"
+    port: 2053
+    uuid: "99333609-167f-4750-ab63-34cfa27c723a"
+    udp: true
+    tls: true
+    servername: "all18.kikforwindows.com"
+    network: ws
+    ws-opts:
+      path: "/containers/de"
+      headers:
+        Host: "all18.kikforwindows.com"
+  - name: "[ss] 13ms [✅]"
+    type: ss
+    server: "31.56.102.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 13ms SHADOWSOCKS | @PulseConfigs | 91cb08"
+    type: ss
+    server: "152.233.17.98"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 14ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: vless
+    server: "104.18.41.190"
+    port: 8443
+    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
+    udp: true
+    tls: true
+    servername: "5-55sfjslf.ifenxiang.cfd"
+    client-fingerprint: "random"
+    network: ws
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "5-55sfjslf.ifenxiang.cfd"
+  - name: "[vless] 14ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+    type: vless
+    server: "104.16.209.110"
+    port: 443
+    uuid: "10d9df89-9a20-4110-9711-bca119490ee9"
+    udp: true
+    tls: true
+    servername: "masaleini.mahsaamini.dpdns.org"
+    client-fingerprint: "random"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "masaleini.mahsaamini.dpdns.org"
+  - name: "[ss] 14ms [✅]"
+    type: ss
+    server: "167.17.69.217"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 15ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+    type: vless
+    server: "185.16.110.111"
+    port: 443
+    uuid: "06e4425e-a8cb-4b63-929f-2105604ab0a9"
+    udp: true
+    tls: true
+    servername: "vb.ylks0033.dpdns.org"
+    network: ws
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "vb.ylks0033.dpdns.org"
+  - name: "[vmess] 17ms 🇺🇸 United States-5117"
+    type: vmess
+    server: "elma.ns.cloudflare.com"
+    port: 2087
+    uuid: "2a3263e2-891c-4446-b474-a8c63acb6e25"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "1fdSNA119228928OpS2smTaB228aAsDDsd1ea114420273180.1-senator.info"
     network: grpc
     grpc-opts:
       grpc-service-name: "/"
-  - name: "[trojan] 5ms trojan #58"
-    type: trojan
-    server: "198.202.211.2"
-    port: 443
-    password: "SiNAVM"
+  - name: "[vmess] 18ms US · VMESS · clashmeta · B02FCC94"
+    type: vmess
+    server: "67.220.73.211"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "sinavm4.soft10.ir"
-    skip-cert-verify: true
-    network: xhttp
-    xhttp-opts:
-      path: "/config"
-      host: "sinavm4.soft10.ir"
-  - name: "[ss] 5ms 29🍀@oneclickvpnkeys"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 18ms [✅]"
     type: ss
-    server: "63.141.128.209"
-    port: 443
-    cipher: "vӾ;}u{4ןǾm"
-    password: "{m:Ƿ"
+    server: "67.220.73.178"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "[trojan] 5ms trojan #59"
-    type: trojan
-    server: "104.21.13.111"
-    port: 443
-    password: "SvCfTrojanbcdd0a945ddc"
+  - name: "[ss] 18ms [✅] #2"
+    type: ss
+    server: "158.173.16.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "proxy.csctvawtfagent.com"
-    skip-cert-verify: true
-    network: ws
-    ws-opts:
-      path: "/trojan-cf"
-      headers:
-        Host: "proxy.csctvawtfagent.com"
-  - name: "[trojan] 5ms trojan #60"
-    type: trojan
-    server: "188.114.98.0"
-    port: 443
-    password: "SvCfTrojanbcdd0a945ddc"
+  - name: "[vless] 19ms ProxyRift 131"
+    type: vless
+    server: "198.46.187.31"
+    port: 52001
+    uuid: "408f08d0-898a-43ab-80b8-574c739ecfb1"
     udp: true
-    sni: "proxy.csctvawtfagent.com"
-    network: ws
-    ws-opts:
-      path: "/trojan-cf"
-      headers:
-        Host: "proxy.csctvawtfagent.com"
-  - name: "[trojan] 5ms trojan #61"
-    type: trojan
-    server: "172.66.47.42"
-    port: 2053
-    password: "T@_WvT8Ho@LW%w_,"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis"
+      short-id: "ef48b69e71f89afb"
+  - name: "[vmess] 19ms US · VMESS · clashnode · 19D65C0B"
+    type: vmess
+    server: "38.64.138.110"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "NOp-55q.pAgEs.dEv"
-    network: ws
-    ws-opts:
-      path: "/trGPZDfetEwuO25SAs?ed=2560"
-  - name: "[trojan] 5ms trojan #62"
-    type: trojan
-    server: "104.21.48.1"
-    port: 2096
-    password: "TUFfeTYV56"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 19ms US 🇺🇸 | @Raydikalx | 808BE1"
+    type: vmess
+    server: "38.83.113.86"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "esna.twn24.ir"
-    network: httpupgrade
-  - name: "[trojan] 5ms trojan #63"
-    type: trojan
-    server: "104.21.80.1"
-    port: 2096
-    password: "TUFfeTYV56"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 19ms US 🇺🇸 | @jojo_config | 66919B"
+    type: vmess
+    server: "38.64.138.119"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "esna.twn24.ir"
-    network: httpupgrade
-  - name: "[trojan] 5ms trojan #64"
-    type: trojan
-    server: "104.18.7.21"
-    port: 2053
-    password: "Tel-DailyConfigs"
-    udp: true
-    sni: "kanale-daily-configs.blackoutconnection.ir"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "kanale-daily-configs.blackoutconnection.ir"
-  - name: "[trojan] 5ms trojan #65"
-    type: trojan
-    server: "104.17.108.189"
-    port: 443
-    password: "Telegram-Config0plus"
-    udp: true
-    sni: "go.appsflyer.com.r3xxe.eu.cc"
-    network: ws
-    ws-opts:
-      path: "/ca-cl"
-      headers:
-        Host: "go.appsflyer.com.r3xxe.eu.cc"
-  - name: "[trojan] 5ms trojan #66"
-    type: trojan
-    server: "104.18.14.8"
-    port: 443
-    password: "Telegram-DailyConfigs"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-  - name: "[trojan] 5ms trojan #67"
-    type: trojan
-    server: "104.18.15.8"
-    port: 443
-    password: "Telegram-DailyConfigs"
-    udp: true
-    sni: "kanale-daily-configs.blackoutconnection.ir"
-    network: ws
-    ws-opts:
-      path: "/?ed=2560"
-      headers:
-        Host: "kanale-daily-configs.blackoutconnection.ir"
-  - name: "[trojan] 5ms trojan #68"
-    type: trojan
-    server: "104.18.2.11"
-    port: 2096
-    password: "Telegram-DailyConfigs"
-    udp: true
-    sni: "kanale-daily-configs.blackoutconnection.ir"
-    network: ws
-    ws-opts:
-      path: "/?ed=2560"
-      headers:
-        Host: "kanale-daily-configs.blackoutconnection.ir"
-  - name: "[trojan] 5ms trojan #69"
-    type: trojan
-    server: "104.18.3.11"
-    port: 2096
-    password: "Telegram-DailyConfigs"
-    udp: true
-    sni: "kanale-daily-configs.blackoutconnection.ir"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "kanale-daily-configs.blackoutconnection.ir"
-  - name: "[trojan] 5ms trojan #70"
-    type: trojan
-    server: "108.162.193.110"
-    port: 443
-    password: "Trevely"
-    udp: true
-    sni: "trojan.trevely.us.kg"
-  - name: "[trojan] 5ms trojan #71"
-    type: trojan
-    server: "173.245.59.110"
-    port: 443
-    password: "Trevely"
-    udp: true
-    sni: "trojan.trevely.us.kg"
-  - name: "[trojan] 5ms trojan #72"
-    type: trojan
-    server: "151.101.130.219"
-    port: 443
-    password: "Trojan-Hqv2rayNG"
-    udp: true
-    sni: "speedtest.net"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "dontskii.hqv2rayng.xyz"
-  - name: "[trojan] 5ms trojan #73"
-    type: trojan
-    server: "151.101.66.219"
-    port: 443
-    password: "Trojan-Hqv2rayNG"
-    udp: true
-    sni: "speedtest.net"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "dontskii.hqv2rayng.xyz"
-  - name: "[trojan] 5ms trojan #74"
-    type: trojan
-    server: "8.6.112.0"
-    port: 443
-    password: "UTs4PLeFL3STbQUR7fRycA"
-    udp: true
-    sni: "cf.lunex-vpn.xyz"
-    network: ws
-    ws-opts:
-      path: "/Lunex"
-      headers:
-        Host: "cf.lunex-vpn.xyz"
-  - name: "[trojan] 5ms trojan #75"
-    type: trojan
-    server: "172.66.45.36"
-    port: 2083
-    password: "Uy1SF#]szr%y.<s"
-    udp: true
-    sni: "jOinMaHdIsErVer-6Qj.PAgES.DEv"
-  - name: "[trojan] 5ms trojan #76"
-    type: trojan
-    server: "104.18.218.118"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 19ms 🌀 CYBERPORTAL | Extended WL | 🇺🇸 США #29 t.me/rj"
+    type: vless
+    server: "216.106.178.169"
     port: 8443
-    password: "VPNCSTOMIZE"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
-    sni: "Join.VPNCUSTOMIZE.usa.speedtest.net.Naziitness.com"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "adfstat.yandex.ru"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "[ss] 19ms [✅]"
+    type: ss
+    server: "38.128.66.160"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 19ms US · VMESS · clashmeta · 0B83879A"
+    type: vmess
+    server: "162.251.61.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 19ms 🇺🇸 [298.2ms +/-1ms] 4Kian-d98651045e"
+    type: ss
+    server: "38.83.113.52"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 19ms US · VMESS · clashnode · B1B070D8"
+    type: vmess
+    server: "162.251.61.5"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 19ms US · VMESS · clashmeta · 499112FA"
+    type: vmess
+    server: "38.128.66.83"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 19ms US · VMESS · clashmeta · 007EB95B"
+    type: vmess
+    server: "38.64.138.6"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 19ms [✅] #2"
+    type: ss
+    server: "216.152.155.195"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 19ms US · VMESS · clashmeta · 60502E13"
+    type: vmess
+    server: "38.64.138.196"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 19ms [✅] #3"
+    type: ss
+    server: "162.251.61.239"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms 🇺🇸 [284.9ms +/-0ms] 4FreeIran-1697b68c09"
+    type: ss
+    server: "38.128.66.32"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms [✅] #4"
+    type: ss
+    server: "162.251.61.52"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 20ms hamedp71::🇺🇸"
+    type: ss
+    server: "67.220.73.247"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "DGjtV63aPW3E"
+    udp: true
+  - name: "[vless] 20ms 🇺🇸 @CAA_V2ray | TS"
+    type: vless
+    server: "154.40.137.87"
+    port: 443
+    uuid: "48b0e993-c3a4-4f7e-a771-36c64095fb0e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng"
+      short-id: "93923204863bd5bd"
+  - name: "[ss] 20ms SHADOWSOCKS | @PulseConfigs | c9c355"
+    type: ss
+    server: "149.40.57.134"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 20ms [✅]"
+    type: ss
+    server: "38.114.121.152"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 20ms [✅] #2"
+    type: ss
+    server: "38.64.138.224"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 20ms [✅] #3"
+    type: ss
+    server: "149.88.105.198"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 20ms [✅] #4"
+    type: ss
+    server: "45.129.133.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 21ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: vless
+    server: "chance.ns.cloudflare.com"
+    port: 80
+    uuid: "9fdc6f83-bfbd-40dd-8e4e-1678ee20351c"
+    udp: true
+    tls: true
+    servername: "fari24.clodmolt3.com"
+    client-fingerprint: "chrome"
     network: ws
     ws-opts:
-      path: "/"
+      path: "/wss"
       headers:
-        Host: "Join.VPNCUSTOMIZE.usa.speedtest.net.Naziitness.com"
-  - name: "[trojan] 5ms trojan #77"
-    type: trojan
-    server: "104.18.16.56"
-    port: 443
-    password: "VPNCUSTOMIZE"
+        Host: "fari24.clodmolt3.com"
+  - name: "[vmess] 21ms US · VMESS · clashnode · 81F1572F"
+    type: vmess
+    server: "38.64.138.173"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "ww.gameserver.de5.net"
-    network: xhttp
-    xhttp-opts:
-      path: "/config"
-      host: "bvck-oizksj-swin-usje-c-o.gameserver.de5.net"
-  - name: "[trojan] 5ms trojan #78"
-    type: trojan
-    server: "172.67.175.40"
-    port: 2096
-    password: "VtEmSN3CPs"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 21ms [✅]"
+    type: ss
+    server: "216.106.178.242"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "iran.farsonline24.ir"
-    network: ws
-    ws-opts:
-      path: "/🆔@M3HDIO1"
-      headers:
-        Host: "iran.farsonline24.ir"
-  - name: "[trojan] 5ms trojan #79"
-    type: trojan
-    server: "104.16.151.226"
-    port: 443
-    password: "WOeXShhJpL"
+  - name: "[vmess] 21ms ☕️ CNTCafé¹²³ • 🇨🇦 Canada"
+    type: vmess
+    server: "134.195.196.211"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "08jzus.zdzdzd.xyz"
-  - name: "[trojan] 5ms trojan #80"
-    type: trojan
-    server: "104.17.8.124"
-    port: 443
-    password: "WOeXShhJpL"
+  - name: "[ss] 21ms [✅] #2"
+    type: ss
+    server: "207.210.125.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "10jzus.zdzdzd.xyz"
-    network: ws
-    ws-opts:
-      path: "/juzigongyi"
-      headers:
-        Host: "10jzus.zdzdzd.xyz"
-  - name: "[trojan] 5ms trojan #81"
-    type: trojan
-    server: "104.18.69.204"
-    port: 443
-    password: "WOeXShhJpL"
+  - name: "[ss] 21ms [✅] #3"
+    type: ss
+    server: "40.27.216.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "01jzus.zdzdzd.xyz"
-  - name: "[trojan] 5ms trojan #82"
-    type: trojan
-    server: "104.18.71.140"
-    port: 443
-    password: "WOeXShhJpL"
+  - name: "[ss] 21ms [✅] #4"
+    type: ss
+    server: "176.116.32.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "09jzus.zdzdzd.xyz"
-  - name: "[trojan] 5ms trojan #83"
-    type: trojan
-    server: "104.21.19.243"
-    port: 443
-    password: "WOeXShhJpL"
+  - name: "[ss] 21ms [✅] #5"
+    type: ss
+    server: "152.233.5.163"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "06jzus.zdzdzd.xyz"
-    network: ws
-    ws-opts:
-      path: "/juzigongyi"
-      headers:
-        Host: "06jzus.zdzdzd.xyz"
-  - name: "[trojan] 5ms trojan #84"
-    type: trojan
-    server: "104.24.85.249"
-    port: 443
-    password: "WOeXShhJpL"
+  - name: "[ss] 21ms [✅] #6"
+    type: ss
+    server: "157.254.251.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "05jzus.zdzdzd.xyz"
-    network: ws
-    ws-opts:
-      path: "/juzigongyi"
-      headers:
-        Host: "05jzus.zdzdzd.xyz"
-  - name: "[trojan] 5ms trojan #85"
-    type: trojan
-    server: "162.159.242.165"
-    port: 443
-    password: "WOeXShhJpL"
+  - name: "[vmess] 22ms [✅] [🇺🇸 US] VMess-tcp | src:0xradikal-all | 101m"
+    type: vmess
+    server: "176.116.32.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "06jzus.zdzdzd.xyz"
-    network: ws
-    ws-opts:
-      path: "/juzigongyi"
-      headers:
-        Host: "06jzus.zdzdzd.xyz"
-  - name: "[trojan] 5ms trojan #86"
-    type: trojan
-    server: "172.67.232.40"
-    port: 443
-    password: "WOeXShhJpL"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 22ms CA · VMESS · clashmeta · 004BCB71"
+    type: vmess
+    server: "178.93.212.159"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "10jzus.zdzdzd.xyz"
-    network: ws
-    ws-opts:
-      path: "/juzigongyi"
-      headers:
-        Host: "10jzus.zdzdzd.xyz"
-  - name: "[trojan] 5ms trojan #87"
-    type: trojan
-    server: "172.67.69.131"
-    port: 443
-    password: "WOeXShhJpL"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 22ms SHADOWSOCKS | @PulseConfigs | c6d4bf"
+    type: ss
+    server: "62.169.132.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "05jzus.zdzdzd.xyz"
-    network: ws
-    ws-opts:
-      path: "/juzigongyi"
-      headers:
-        Host: "05jzus.zdzdzd.xyz"
-  - name: "[trojan] 5ms trojan #88"
-    type: trojan
-    server: "104.18.13.229"
-    port: 2053
-    password: "Watashi_VPN"
+  - name: "[ss] 22ms [✅]"
+    type: ss
+    server: "178.93.212.126"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "t-watashi-r-jacket-o..."
-  - name: "[trojan] 5ms trojan #89"
-    type: trojan
-    server: "104.18.13.229"
-    port: 8443
-    password: "Watashi_VPN"
+  - name: "[ss] 22ms [✅] #2"
+    type: ss
+    server: "149.88.105.194"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-  - name: "[trojan] 5ms trojan #90"
-    type: trojan
-    server: "104.18.26.94"
-    port: 8443
-    password: "Watashi_VPN"
+  - name: "[ss] 22ms [✅] #3"
+    type: ss
+    server: "157.254.251.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-  - name: "[trojan] 5ms trojan #91"
-    type: trojan
-    server: "104.18.27.94"
-    port: 8443
-    password: "Watashi_VPN"
+  - name: "[ss] 22ms [✅] #4"
+    type: ss
+    server: "207.210.125.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-  - name: "[trojan] 5ms trojan #92"
-    type: trojan
-    server: "104.18.38.122"
-    port: 8443
-    password: "Watashi_VPN"
+  - name: "[ss] 22ms [✅] #5"
+    type: ss
+    server: "162.251.60.125"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-  - name: "[trojan] 5ms trojan #93"
-    type: trojan
-    server: "104.27.7.142"
-    port: 2053
-    password: "Watashi_VPN"
+  - name: "[ss] 22ms [✅] #6"
+    type: ss
+    server: "67.220.67.58"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-    network: ws
-    ws-opts:
-      path: "/?TM@AZARBAYJAB1+TM@AZARBAYJAB1+@AZARBAYJAB1"
-      headers:
-        Host: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-  - name: "[trojan] 5ms trojan #94"
-    type: trojan
-    server: "172.64.149.134"
-    port: 8443
-    password: "Watashi_VPN"
+  - name: "[vmess] 23ms ☕️ CNTCafé⁷² • 🇨🇦 Canada"
+    type: vmess
+    server: "23.162.200.198"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "t-watashi-r-jacket-o-people-jan.watashi-java.ir"
-  - name: "[trojan] 5ms trojan #95"
-    type: trojan
-    server: "146.75.59.186"
-    port: 443
-    password: "Z-jckziI1rW4yrUMorrv0Q"
+  - name: "[ss] 23ms [✅]"
+    type: ss
+    server: "178.93.212.180"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "cdn.akamai.steamstatic.com"
-    network: ws
-    ws-opts:
-      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
-      headers:
-        Host: "looasaaaboijji.global.ssl.fastly.net."
-  - name: "[trojan] 5ms trojan #96"
-    type: trojan
-    server: "188.42.89.96"
-    port: 2096
-    password: "Z5+!cnPuRr!+X7f&"
+  - name: "[ss] 23ms [✅] #2"
+    type: ss
+    server: "162.251.60.93"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "lITTle-darKness-6057.eDWARDFERaNK0923.WORKERS.dev"
-    network: ws
-    ws-opts:
-      path: "/trep7IDWJcI0KhhM0u?ed=2560"
-      headers:
-        Host: "little-darkness-6057.edwardferank0923.workers.dev"
-  - name: "[trojan] 5ms trojan #97"
-    type: trojan
-    server: "104.21.15.33"
-    port: 2087
-    password: "Z9LNB8WzJa"
+  - name: "[ss] 23ms [✅] #3"
+    type: ss
+    server: "40.27.216.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    sni: "support.sabapardaziran.ir"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "/🆔@M3HDIO1"
-  - name: "[trojan] 5ms trojan #98"
-    type: trojan
-    server: "172.67.176.206"
-    port: 2053
-    password: "ZJU29smXwp"
-    udp: true
-    sni: "damn-mci-again-3.danesh-bonyan.Store"
-  - name: "[trojan] 5ms trojan #99"
-    type: trojan
-    server: "104.21.88.37"
-    port: 443
-    password: "a4291a2a-d62c-4eb9-ac7a-ac7355d1eda2"
-    udp: true
-    sni: "XXcdVFghYUIOp.999165.xyZ"
-    network: ws
-    ws-opts:
-      path: "/mFvK3LJyIAe8ydvnmRKWDa8"
-      headers:
-        Host: "xxcdvfghyuiop.999165.xyz"
-  - name: "[trojan] 5ms trojan #100"
-    type: trojan
-    server: "172.67.172.71"
-    port: 443
-    password: "a4291a2a-d62c-4eb9-ac7a-ac7355d1eda2"
-    udp: true
-    sni: "666666Y.999165.XYZ"
-  - name: "[trojan] 5ms trojan #101"
-    type: trojan
-    server: "104.21.60.213"
-    port: 443
-    password: "a5fd0c47-f3f6-48c8-becb-cc766edf3e1a"
-    udp: true
-    sni: "m5rtyu.999658.xyz"
-    network: ws
-    ws-opts:
-      path: "/GawgMugyRDAQXp6e0CScyGqcQZW"
-      headers:
-        Host: "m5rtyu.999658.xyz"
-  - name: "[trojan] 5ms trojan #102"
-    type: trojan
-    server: "172.67.201.201"
-    port: 443
-    password: "a5fd0c47-f3f6-48c8-becb-cc766edf3e1a"
-    udp: true
-    sni: "m5rtyu.999658.xyz"
-    network: ws
-    ws-opts:
-      path: "/GawgMugyRDAQXp6e0CScyGqcQZW"
-  - name: "[trojan] 5ms trojan #103"
-    type: trojan
-    server: "104.18.5.250"
-    port: 443
-    password: "a64f0cea-ca89-40e6-b316-b3badff1eb90"
-    udp: true
-    sni: "iSaa1.PAGeS.DeV"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "iSAA1.paGEs.DEV"
-  - name: "[trojan] 5ms trojan #104"
-    type: trojan
-    server: "172.66.47.151"
-    port: 443
-    password: "a64f0cea-ca89-40e6-b316-b3badff1eb90"
-    udp: true
-    sni: "iSaA1.paGes.DEv"
-    network: ws
-    ws-opts:
-      path: "/Telegram-@V2ray_Alpha/?ed=2560"
-      headers:
-        Host: "IsaA1.pAGEs.DEV"
-  - name: "[trojan] 5ms trojan #105"
-    type: trojan
-    server: "172.67.173.64"
-    port: 443
-    password: "a7b22c05-27fd-4a76-8896-2aebaf4cf3a1"
-    udp: true
-    sni: "TttTtTYU.2032.PP.UA"
-    network: ws
-    ws-opts:
-      path: "/mXG7Hx4Y37nTr2Hdmy903WCeD85F1b"
-      headers:
-        Host: "ttttttyu.2032.pp.ua"
-  - name: "[trojan] 5ms trojan #106"
-    type: trojan
-    server: "104.18.218.118"
-    port: 443
-    password: "a94edb46-0734-4593-a8b5-9cd11ddc57f6"
-    udp: true
-    sni: "5c53ca21.vpn-aryoo.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "5c53ca21.vpn-aryoo.pages.dev"
-  - name: "[trojan] 5ms trojan #107"
-    type: trojan
-    server: "172.66.168.209"
-    port: 443
-    password: "aTArbZ2F0E"
-    udp: true
-    sni: "uSa-vp-27.bLAzECLOUD.SITE"
-    network: ws
-    ws-opts:
-      path: "/linkvkws"
-  - name: "[trojan] 5ms trojan #108"
-    type: trojan
-    server: "104.19.229.21"
-    port: 443
-    password: "aa710f78-eddb-45b4-bd32-1f8692a754e5"
-    udp: true
-    sni: "s.blibli.com.cyylr.eu.cc"
-    network: ws
-    ws-opts:
-      path: "/ae-bo"
-      headers:
-        Host: "s.blibli.com.cyylr.eu.cc"
-  - name: "[trojan] 5ms trojan #109"
-    type: trojan
-    server: "104.17.147.22"
-    port: 2095
-    password: "aa81d044-0e0a-5b01-a6d7-3981ed218497"
-    udp: true
-    sni: "at1.vless.Sitespeedtest.net"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "at1.vless.Sitespeedtest.net."
-  - name: "[trojan] 5ms trojan #110"
-    type: trojan
-    server: "104.17.148.22"
-    port: 2095
-    password: "aa81d044-0e0a-5b01-a6d7-3981ed218497"
-    udp: true
-    sni: "at1.vless.Sitespeedtest.net"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "at1.vless.Sitespeedtest.net."
-  - name: "[trojan] 5ms trojan #111"
-    type: trojan
-    server: "104.21.70.241"
-    port: 443
-    password: "abd16f44-12ca-4078-8345-11bcb4cd0fbd"
-    udp: true
-    sni: "gamang.gpj2.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/Free-VPN-Geo-Project/92.178.109.187-443"
-  - name: "[trojan] 5ms trojan #112"
-    type: trojan
-    server: "104.21.23.162"
-    port: 443
-    password: "ad4a124c-12fb-4467-9ad0-dc6d9b509ac0"
-    udp: true
-    sni: "7mmm.131.pp.ua"
-  - name: "[trojan] 5ms trojan #113"
-    type: trojan
-    server: "162.159.129.67"
-    port: 8443
-    password: "amclubs"
-    udp: true
-    sni: "tran.amclubs.rr.nu"
-    network: ws
-    ws-opts:
-      path: "/?ed=2560"
-  - name: "[trojan] 5ms trojan #114"
-    type: trojan
-    server: "104.16.223.104"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "trojanmz.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/trojanmz.pages.dev/?ed=2560"
-      headers:
-        Host: "trojanmz.pages.dev"
-  - name: "[trojan] 5ms trojan #115"
-    type: trojan
-    server: "104.16.25.46"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "trojanmz.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "trojanmz.pages.dev"
-  - name: "[trojan] 5ms trojan #116"
-    type: trojan
-    server: "104.17.148.22"
-    port: 2087
-    password: "auto"
-    udp: true
-    sni: "abbas.ab841vpn.workers.dev"
-    network: ws
-    ws-opts:
-      path: "/?ed=2560"
-      headers:
-        Host: "abbas.ab841vpn.workers.dev"
-  - name: "[trojan] 5ms trojan #117"
-    type: trojan
-    server: "104.17.64.70"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "trojanmz.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/trojanmz.pages.dev/?ed=2560"
-      headers:
-        Host: "trojanmz.pages.dev"
-  - name: "[trojan] 5ms trojan #118"
-    type: trojan
-    server: "104.18.1.89"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "join-midas-x-x-----join-midas-x-x-----join-midas-x-x.join-midas-x-x-a14.workers.dev"
-    network: ws
-    ws-opts:
-      path: "/?ed=2560"
-      headers:
-        Host: "join-midas-x-x-----join-midas-x-x-----join-midas-x-x.join-midas-x-x-a14.workers.dev"
-  - name: "[trojan] 5ms trojan #119"
-    type: trojan
-    server: "104.18.41.190"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/trojanfree-76s.pages.dev/?ed=2560"
-      headers:
-        Host: "trojanf..."
-  - name: "[trojan] 5ms trojan #120"
-    type: trojan
-    server: "104.19.174.68"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #121"
-    type: trojan
-    server: "104.20.17.128"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #122"
-    type: trojan
-    server: "104.20.17.176"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #123"
-    type: trojan
-    server: "104.20.17.191"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef"
-    network: ws
-    ws-opts:
-      path: "/"
-  - name: "[trojan] 5ms trojan #124"
-    type: trojan
-    server: "104.20.17.232"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-  - name: "[trojan] 5ms trojan #125"
-    type: trojan
-    server: "104.20.17.233"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-  - name: "[trojan] 5ms trojan #126"
-    type: trojan
-    server: "104.20.17.255"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #127"
-    type: trojan
-    server: "104.20.17.3"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #128"
-    type: trojan
-    server: "104.20.17.74"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #129"
-    type: trojan
-    server: "104.20.17.76"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-  - name: "[trojan] 5ms trojan #130"
-    type: trojan
-    server: "104.20.18.121"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #131"
-    type: trojan
-    server: "104.20.18.135"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #132"
-    type: trojan
-    server: "104.20.18.152"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #133"
-    type: trojan
-    server: "104.20.18.183"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #134"
-    type: trojan
-    server: "104.20.18.213"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #135"
-    type: trojan
-    server: "104.20.18.232"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-  - name: "[trojan] 5ms trojan #136"
-    type: trojan
-    server: "104.20.18.239"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-  - name: "[trojan] 5ms trojan #137"
-    type: trojan
-    server: "104.20.18.244"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #138"
-    type: trojan
-    server: "104.20.18.35"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae.trojanfree-76s.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/b96ef9ae.trojanfree-76s.pages.dev/"
-      headers:
-        Host: "b96ef9ae.trojanfree-76s.pages.dev"
-  - name: "[trojan] 5ms trojan #139"
-    type: trojan
-    server: "104.20.18.72"
-    port: 443
-    password: "auto"
-    udp: true
-    sni: "b96ef9ae"
-    network: ws
-    ws-opts:
-      path: "/"
   - name: "[hysteria2] UDP未测 ⚡"
     type: hysteria2
     server: "91.99.225.11"
@@ -1943,6 +1923,13 @@ proxies:
     port: 45979
     password: "cfe032e4-1bc3-454f-9d09-301b0aea08ff"
     sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "[hysteria2] UDP未测 🇺🇸 [321.2ms +/-6ms] hysteria2-2209555992"
+    type: hysteria2
+    server: "129.153.220.80"
+    port: 443
+    password: "a1af96a453698e684a4837a5112cb1b2"
+    sni: "129.153.220.80"
     skip-cert-verify: true
   - name: "[hysteria2] UDP未测 ⚡ #10"
     type: hysteria2
@@ -2022,13 +2009,6 @@ proxies:
     skip-cert-verify: true
     obfs: "salamander"
     obfs-password: "@JavidnamanIran-Javid-SHAH-KingRezaPahlavi"
-  - name: "[hysteria2] UDP未测 ⚡ #20"
-    type: hysteria2
-    server: "falankefu1.nezhasu.com"
-    port: 443
-    password: "2b195c17-5ff5-4b0d-a809-210b92212394"
-    sni: "falankefu1.nezhasu.com"
-    skip-cert-verify: true
 
 proxy-groups:
   - name: "节点选择"
@@ -2037,186 +2017,186 @@ proxy-groups:
       - "自动测速"
       - "YouTube"
       - "TikTok"
-      - "[trojan] 5ms trojan"
-      - "[trojan] 5ms trojan #2"
-      - "[vless] 5ms US · VLESS · clashmeta · 067CD8BB"
-      - "[trojan] 5ms trojan #3"
-      - "[trojan] 5ms trojan #4"
+      - "[vless] 1ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 1ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 2ms 🇺🇸 USA-Vless-[@BS1388] #128"
+      - "[vless] 2ms 🇺🇸 [317.1ms +/-0ms] vless-2170759748"
+      - "[trojan] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vmess] 2ms US · VMESS · ts-sf-v2ray · 20E6D0E2"
+      - "[vless] 2ms US · VLESS · clashmeta · 0932C649"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram`"
+      - "[ss] 2ms [✅]"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 720fa3"
+      - "[vless] 2ms US · VLESS · clashmeta · 17C86FFE"
+      - "[ss] 2ms [✅] #2"
+      - "[vless] 2ms 29🍀@oneclickvpnkeys"
+      - "[ss] 2ms 🇺🇸 [307.2ms +/-0ms] 4Mohsen-613ca8bb1e"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 9b2396"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vmess] 2ms US · VMESS · clashnode · 85897BF5"
+      - "[vmess] 2ms 🇿🇦 276 - ZA - VMess/TLS/UTLS - 11371"
+      - "[vless] 2ms US · VLESS · clashmeta · 067CD8BB"
+      - "[vless] 2ms telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #5"
+      - "[vmess] 2ms US · VMESS · clashmeta · 5AEA2C9F"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 2ms ☕️ CNTCafé¹²⁰ • 🇯🇵 Japan"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #8"
+      - "[vless] 2ms @meli_proxyy`"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub` #2"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #9"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms 🇺🇸 [342.3ms +/-1ms] vless-2170079036"
+      - "[vmess] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 3ms US · VLESS · clashmeta · 09DF2FB9"
+      - "[vless] 3ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 3ms 🇺🇸 [ 70.2ms +/-1ms] @Nexus_Panell"
+      - "[vless] 3ms US · VLESS · clashmeta · 2E86A570"
+      - "[vless] 3ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 3ms [🇺🇸]t.me/ConfigsHub` #2"
+      - "[vless] 3ms US · VLESS · clashmeta · 097C4205"
+      - "[vless] 3ms ☕️ CNTCafé⁷⁶ • 🇺🇸 USA"
+      - "[vless] 3ms telegram"
+      - "[vless] 3ms @V2ray1_Ng"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vless] 3ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[ss] 3ms 29🍀@oneclickvpnkeys"
+      - "[vless] 4ms 🇺🇸 [328.2ms +/-2ms] vless-2180458823"
+      - "[vless] 4ms 4Sarina-890db69c5d"
+      - "[vmess] 4ms telegram 🍀 DailyV2ry"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[vless] 4ms 🇩🇪"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram #2"
+      - "[ss] 4ms [✅]"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 4ms US · VLESS · clashmeta · 007B799F"
+      - "[vless] 4ms @meli_proxyy"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 4ms 🌀 CYBERPORTAL | White Keys #842 t.me/rjsxrd"
+      - "[vmess] 4ms 🇪🇺 AetrisVPN"
+      - "[vless] 5ms 4Mohsen-cbffb619c2"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[trojan] 5ms trojan #5"
-      - "[trojan] 5ms trojan #6"
-      - "[trojan] 5ms trojan #7"
-      - "[trojan] 5ms trojan #8"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 5ms US · VLESS · clashmeta · 0932C649"
-      - "[trojan] 5ms trojan #9"
-      - "[trojan] 5ms trojan #10"
-      - "[trojan] 5ms trojan #11"
-      - "[trojan] 5ms trojan #12"
-      - "[trojan] 5ms trojan #13"
-      - "[vless] 5ms 29🍀@oneclickvpnkeys"
-      - "[trojan] 5ms trojan #14"
-      - "[trojan] 5ms trojan #15"
-      - "[vless] 5ms US · VLESS · clashmeta · 097C4205"
-      - "[trojan] 5ms trojan #16"
-      - "[vless] 5ms [🇺🇸]t.me/ConfigsHub`"
-      - "[trojan] 5ms trojan #17"
-      - "[vless] 5ms [🇺🇸]t.me/ConfigsHub` #2"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #2"
-      - "[trojan] 5ms trojan #18"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram`"
-      - "[trojan] 5ms trojan #19"
-      - "[trojan] 5ms trojan #20"
-      - "[trojan] 5ms trojan #21"
-      - "[vless] 5ms telegram"
-      - "[vmess] 5ms ZZ · VMESS · au1rxx-v2ray · 014B6E62"
-      - "[trojan] 5ms trojan #22"
-      - "[vless] 5ms telegram #2"
-      - "[trojan] 5ms trojan #23"
-      - "[vless] 5ms US · VLESS · clashmeta · 0C2CB41F"
-      - "[trojan] 5ms trojan #24"
-      - "[trojan] 5ms trojan #25"
-      - "[trojan] 5ms trojan #26"
-      - "[vless] 5ms @V2ray1_Ng"
-      - "[trojan] 5ms trojan #27"
-      - "[trojan] 5ms trojan #28"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #3"
-      - "[trojan] 5ms trojan #29"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram` #2"
-      - "[trojan] 5ms trojan #30"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #4"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram` #3"
-      - "[trojan] 5ms trojan #31"
-      - "[vless] 5ms US · VLESS · clashmeta · 0A48842D"
-      - "[trojan] 5ms trojan #32"
-      - "[vmess] 5ms US · VMESS · ts-sf-v2ray · 40B050A2"
-      - "[trojan] 5ms trojan #33"
-      - "[trojan] 5ms trojan #34"
-      - "[trojan] 5ms trojan #35"
-      - "[trojan] 5ms trojan #36"
-      - "[vless] 5ms US · VLESS · clashmeta · 2E86A570"
-      - "[trojan] 5ms trojan #37"
-      - "[trojan] 5ms trojan #38"
-      - "[vless] 5ms [🏁]t.me/ConfigsHub`"
-      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub`"
-      - "[trojan] 5ms trojan #39"
-      - "[vless] 5ms ZZ · VLESS · yudou · 694AD523"
-      - "[trojan] 5ms trojan #40"
-      - "[trojan] 5ms trojan #41"
-      - "[vless] 5ms US · VLESS · clashmeta · 17C86FFE"
-      - "[trojan] 5ms trojan #42"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #5"
-      - "[vless] 5ms @meli_proxyy"
-      - "[vless] 5ms @meli_proxyy`"
-      - "[trojan] 5ms trojan #43"
-      - "[trojan] 5ms trojan #44"
-      - "[trojan] 5ms trojan #45"
-      - "[vless] 5ms [🏁]t.me/ConfigsHub` #2"
-      - "[trojan] 5ms trojan #46"
-      - "[trojan] 5ms trojan #47"
-      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[trojan] 5ms trojan #48"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #6"
-      - "[trojan] 5ms trojan #49"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vmess] 5ms US · VMESS · clashnode · 3C108025"
+      - "[vless] 5ms US · VLESS · clashnode · 1EC2AC2D"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[trojan] 5ms trojan #50"
-      - "[trojan] 5ms trojan #51"
-      - "[trojan] 5ms trojan #52"
-      - "[trojan] 5ms trojan #53"
+      - "[ss] 5ms [✅]"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
-      - "[vless] 5ms US · VLESS · clashnode · 1702836F"
-      - "[trojan] 5ms trojan #54"
-      - "[trojan] 5ms trojan #55"
-      - "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[trojan] 5ms trojan #56"
-      - "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[ss] 5ms @Hope_Net-join-us-on-Telegram"
-      - "[trojan] 5ms trojan #57"
-      - "[trojan] 5ms trojan #58"
-      - "[ss] 5ms 29🍀@oneclickvpnkeys"
-      - "[trojan] 5ms trojan #59"
-      - "[trojan] 5ms trojan #60"
-      - "[trojan] 5ms trojan #61"
-      - "[trojan] 5ms trojan #62"
-      - "[trojan] 5ms trojan #63"
-      - "[trojan] 5ms trojan #64"
-      - "[trojan] 5ms trojan #65"
-      - "[trojan] 5ms trojan #66"
-      - "[trojan] 5ms trojan #67"
-      - "[trojan] 5ms trojan #68"
-      - "[trojan] 5ms trojan #69"
-      - "[trojan] 5ms trojan #70"
-      - "[trojan] 5ms trojan #71"
-      - "[trojan] 5ms trojan #72"
-      - "[trojan] 5ms trojan #73"
-      - "[trojan] 5ms trojan #74"
-      - "[trojan] 5ms trojan #75"
-      - "[trojan] 5ms trojan #76"
-      - "[trojan] 5ms trojan #77"
-      - "[trojan] 5ms trojan #78"
-      - "[trojan] 5ms trojan #79"
-      - "[trojan] 5ms trojan #80"
-      - "[trojan] 5ms trojan #81"
-      - "[trojan] 5ms trojan #82"
-      - "[trojan] 5ms trojan #83"
-      - "[trojan] 5ms trojan #84"
-      - "[trojan] 5ms trojan #85"
-      - "[trojan] 5ms trojan #86"
-      - "[trojan] 5ms trojan #87"
-      - "[trojan] 5ms trojan #88"
-      - "[trojan] 5ms trojan #89"
-      - "[trojan] 5ms trojan #90"
-      - "[trojan] 5ms trojan #91"
-      - "[trojan] 5ms trojan #92"
-      - "[trojan] 5ms trojan #93"
-      - "[trojan] 5ms trojan #94"
-      - "[trojan] 5ms trojan #95"
-      - "[trojan] 5ms trojan #96"
-      - "[trojan] 5ms trojan #97"
-      - "[trojan] 5ms trojan #98"
-      - "[trojan] 5ms trojan #99"
-      - "[trojan] 5ms trojan #100"
-      - "[trojan] 5ms trojan #101"
-      - "[trojan] 5ms trojan #102"
-      - "[trojan] 5ms trojan #103"
-      - "[trojan] 5ms trojan #104"
-      - "[trojan] 5ms trojan #105"
-      - "[trojan] 5ms trojan #106"
-      - "[trojan] 5ms trojan #107"
-      - "[trojan] 5ms trojan #108"
-      - "[trojan] 5ms trojan #109"
-      - "[trojan] 5ms trojan #110"
-      - "[trojan] 5ms trojan #111"
-      - "[trojan] 5ms trojan #112"
-      - "[trojan] 5ms trojan #113"
-      - "[trojan] 5ms trojan #114"
-      - "[trojan] 5ms trojan #115"
-      - "[trojan] 5ms trojan #116"
-      - "[trojan] 5ms trojan #117"
-      - "[trojan] 5ms trojan #118"
-      - "[trojan] 5ms trojan #119"
-      - "[trojan] 5ms trojan #120"
-      - "[trojan] 5ms trojan #121"
-      - "[trojan] 5ms trojan #122"
-      - "[trojan] 5ms trojan #123"
-      - "[trojan] 5ms trojan #124"
-      - "[trojan] 5ms trojan #125"
-      - "[trojan] 5ms trojan #126"
-      - "[trojan] 5ms trojan #127"
-      - "[trojan] 5ms trojan #128"
-      - "[trojan] 5ms trojan #129"
-      - "[trojan] 5ms trojan #130"
-      - "[trojan] 5ms trojan #131"
-      - "[trojan] 5ms trojan #132"
-      - "[trojan] 5ms trojan #133"
-      - "[trojan] 5ms trojan #134"
-      - "[trojan] 5ms trojan #135"
-      - "[trojan] 5ms trojan #136"
-      - "[trojan] 5ms trojan #137"
-      - "[trojan] 5ms trojan #138"
-      - "[trojan] 5ms trojan #139"
+      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
+      - "[vless] 6ms US · VLESS · clashmeta · 0C2CB41F"
+      - "[vmess] 6ms ☕️ CNTCafé¹⁴¹ • 🇺🇸 USA"
+      - "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
+      - "[trojan] 7ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
+      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 7ms 🇺🇸 [319.8ms +/-1ms] 4Mohsen-8e0fa98d04"
+      - "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 7ms telegram"
+      - "[vmess] 7ms US · VMESS · clashnode · D66F9DC3"
+      - "[ss] 7ms [✅]"
+      - "[vmess] 7ms ☕️ CNTCafé¹¹⁷ • 🇺🇸 USA"
+      - "[ss] 7ms [✅] #2"
+      - "[ss] 7ms [✅] #3"
+      - "[ss] 7ms 140 | 🇺🇸 | 67.220.85.8:19999 | 8ms | 342.3Mbps"
+      - "[vmess] 7ms US · VMESS · clashmeta · 7486DBF7"
+      - "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 7ms US · VMESS · clashmeta · 0857B053"
+      - "[ss] 7ms [✅] #4"
+      - "[ss] 7ms [✅] #5"
+      - "[ss] 7ms [✅] #6"
+      - "[ss] 8ms Rose | 🇺🇸 US | SS | 977"
+      - "[vless] 8ms US · VLESS · clashmeta · 0A48842D"
+      - "[trojan] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 8ms 🌀 CYBERPORTAL | White Keys #649 t.me/rjsxrd"
+      - "[vmess] 8ms US · VMESS · clashnode · EE3BC135"
+      - "[ss] 8ms SHADOWSOCKS | @PulseConfigs | 55169c"
+      - "[vmess] 8ms 8 | 🇺🇸 | 173.232.186.24 | 59ms | 0.0Mbps"
+      - "[trojan] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 9ms SHADOWSOCKS | @PulseConfigs | 4a4e6c"
+      - "[ss] 9ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
+      - "[ss] 9ms 🌀 CYBERPORTAL | White Keys #714 t.me/rjsxrd"
+      - "[ss] 9ms [✅]"
+      - "[vless] 9ms [🇺🇸]t.me/ConfigsHub`"
+      - "[ss] 9ms [✅] #2"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 9ms 🌀 CYBERPORTAL | White Keys #819 t.me/rjsxrd"
+      - "[ss] 9ms [✅] #3"
+      - "[vless] 10ms 美国_1223194987 t.me/rjsxrd"
+      - "[ss] 10ms 🇺🇸 [314.2ms +/-1ms] 4Mohsen-c312f1678c"
+      - "[vless] 10ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vmess] 12ms US · VMESS · clashmeta · D55FC9C3"
+      - "[vless] 13ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 13ms [✅]"
+      - "[ss] 13ms SHADOWSOCKS | @PulseConfigs | 91cb08"
+      - "[vless] 14ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 14ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[ss] 14ms [✅]"
+      - "[vless] 15ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[vmess] 17ms 🇺🇸 United States-5117"
+      - "[vmess] 18ms US · VMESS · clashmeta · B02FCC94"
+      - "[ss] 18ms [✅]"
+      - "[ss] 18ms [✅] #2"
+      - "[vless] 19ms ProxyRift 131"
+      - "[vmess] 19ms US · VMESS · clashnode · 19D65C0B"
+      - "[vmess] 19ms US 🇺🇸 | @Raydikalx | 808BE1"
+      - "[vmess] 19ms US 🇺🇸 | @jojo_config | 66919B"
+      - "[vless] 19ms 🌀 CYBERPORTAL | Extended WL | 🇺🇸 США #29 t.me/rj"
+      - "[ss] 19ms [✅]"
+      - "[vmess] 19ms US · VMESS · clashmeta · 0B83879A"
+      - "[ss] 19ms 🇺🇸 [298.2ms +/-1ms] 4Kian-d98651045e"
+      - "[vmess] 19ms US · VMESS · clashnode · B1B070D8"
+      - "[vmess] 19ms US · VMESS · clashmeta · 499112FA"
+      - "[vmess] 19ms US · VMESS · clashmeta · 007EB95B"
+      - "[ss] 19ms [✅] #2"
+      - "[vmess] 19ms US · VMESS · clashmeta · 60502E13"
+      - "[ss] 19ms [✅] #3"
+      - "[ss] 19ms 🇺🇸 [284.9ms +/-0ms] 4FreeIran-1697b68c09"
+      - "[ss] 19ms [✅] #4"
+      - "[ss] 20ms hamedp71::🇺🇸"
+      - "[vless] 20ms 🇺🇸 @CAA_V2ray | TS"
+      - "[ss] 20ms SHADOWSOCKS | @PulseConfigs | c9c355"
+      - "[ss] 20ms [✅]"
+      - "[ss] 20ms [✅] #2"
+      - "[ss] 20ms [✅] #3"
+      - "[ss] 20ms [✅] #4"
+      - "[vless] 21ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vmess] 21ms US · VMESS · clashnode · 81F1572F"
+      - "[ss] 21ms [✅]"
+      - "[vmess] 21ms ☕️ CNTCafé¹²³ • 🇨🇦 Canada"
+      - "[ss] 21ms [✅] #2"
+      - "[ss] 21ms [✅] #3"
+      - "[ss] 21ms [✅] #4"
+      - "[ss] 21ms [✅] #5"
+      - "[ss] 21ms [✅] #6"
+      - "[vmess] 22ms [✅] [🇺🇸 US] VMess-tcp | src:0xradikal-all | 101m"
+      - "[vmess] 22ms CA · VMESS · clashmeta · 004BCB71"
+      - "[ss] 22ms SHADOWSOCKS | @PulseConfigs | c6d4bf"
+      - "[ss] 22ms [✅]"
+      - "[ss] 22ms [✅] #2"
+      - "[ss] 22ms [✅] #3"
+      - "[ss] 22ms [✅] #4"
+      - "[ss] 22ms [✅] #5"
+      - "[ss] 22ms [✅] #6"
+      - "[vmess] 23ms ☕️ CNTCafé⁷² • 🇨🇦 Canada"
+      - "[ss] 23ms [✅]"
+      - "[ss] 23ms [✅] #2"
+      - "[ss] 23ms [✅] #3"
       - "[hysteria2] UDP未测 ⚡"
       - "[hysteria2] UDP未测 ⚡ #2"
       - "[hysteria2] UDP未测 ⚡ #3"
@@ -2226,6 +2206,7 @@ proxy-groups:
       - "[hysteria2] UDP未测 ⚡ #7"
       - "[hysteria2] UDP未测 ⚡ #8"
       - "[hysteria2] UDP未测 ⚡ #9"
+      - "[hysteria2] UDP未测 🇺🇸 [321.2ms +/-6ms] hysteria2-2209555992"
       - "[hysteria2] UDP未测 ⚡ #10"
       - "[hysteria2] UDP未测 ⚡ #11"
       - "[hysteria2] UDP未测 ⚡ #12"
@@ -2236,7 +2217,6 @@ proxy-groups:
       - "[hysteria2] UDP未测 ⚡ #17"
       - "[hysteria2] UDP未测 ⚡ #18"
       - "[hysteria2] UDP未测 ⚡ #19"
-      - "[hysteria2] UDP未测 ⚡ #20"
       - DIRECT
   - name: "自动测速"
     type: url-test
@@ -2244,186 +2224,186 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "[trojan] 5ms trojan"
-      - "[trojan] 5ms trojan #2"
-      - "[vless] 5ms US · VLESS · clashmeta · 067CD8BB"
-      - "[trojan] 5ms trojan #3"
-      - "[trojan] 5ms trojan #4"
+      - "[vless] 1ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 1ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 2ms 🇺🇸 USA-Vless-[@BS1388] #128"
+      - "[vless] 2ms 🇺🇸 [317.1ms +/-0ms] vless-2170759748"
+      - "[trojan] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vmess] 2ms US · VMESS · ts-sf-v2ray · 20E6D0E2"
+      - "[vless] 2ms US · VLESS · clashmeta · 0932C649"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram`"
+      - "[ss] 2ms [✅]"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 720fa3"
+      - "[vless] 2ms US · VLESS · clashmeta · 17C86FFE"
+      - "[ss] 2ms [✅] #2"
+      - "[vless] 2ms 29🍀@oneclickvpnkeys"
+      - "[ss] 2ms 🇺🇸 [307.2ms +/-0ms] 4Mohsen-613ca8bb1e"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 9b2396"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vmess] 2ms US · VMESS · clashnode · 85897BF5"
+      - "[vmess] 2ms 🇿🇦 276 - ZA - VMess/TLS/UTLS - 11371"
+      - "[vless] 2ms US · VLESS · clashmeta · 067CD8BB"
+      - "[vless] 2ms telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #5"
+      - "[vmess] 2ms US · VMESS · clashmeta · 5AEA2C9F"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 2ms ☕️ CNTCafé¹²⁰ • 🇯🇵 Japan"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #8"
+      - "[vless] 2ms @meli_proxyy`"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub` #2"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #9"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms 🇺🇸 [342.3ms +/-1ms] vless-2170079036"
+      - "[vmess] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 3ms US · VLESS · clashmeta · 09DF2FB9"
+      - "[vless] 3ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 3ms 🇺🇸 [ 70.2ms +/-1ms] @Nexus_Panell"
+      - "[vless] 3ms US · VLESS · clashmeta · 2E86A570"
+      - "[vless] 3ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 3ms [🇺🇸]t.me/ConfigsHub` #2"
+      - "[vless] 3ms US · VLESS · clashmeta · 097C4205"
+      - "[vless] 3ms ☕️ CNTCafé⁷⁶ • 🇺🇸 USA"
+      - "[vless] 3ms telegram"
+      - "[vless] 3ms @V2ray1_Ng"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vless] 3ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[ss] 3ms 29🍀@oneclickvpnkeys"
+      - "[vless] 4ms 🇺🇸 [328.2ms +/-2ms] vless-2180458823"
+      - "[vless] 4ms 4Sarina-890db69c5d"
+      - "[vmess] 4ms telegram 🍀 DailyV2ry"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[vless] 4ms 🇩🇪"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram #2"
+      - "[ss] 4ms [✅]"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 4ms US · VLESS · clashmeta · 007B799F"
+      - "[vless] 4ms @meli_proxyy"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 4ms 🌀 CYBERPORTAL | White Keys #842 t.me/rjsxrd"
+      - "[vmess] 4ms 🇪🇺 AetrisVPN"
+      - "[vless] 5ms 4Mohsen-cbffb619c2"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[trojan] 5ms trojan #5"
-      - "[trojan] 5ms trojan #6"
-      - "[trojan] 5ms trojan #7"
-      - "[trojan] 5ms trojan #8"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 5ms US · VLESS · clashmeta · 0932C649"
-      - "[trojan] 5ms trojan #9"
-      - "[trojan] 5ms trojan #10"
-      - "[trojan] 5ms trojan #11"
-      - "[trojan] 5ms trojan #12"
-      - "[trojan] 5ms trojan #13"
-      - "[vless] 5ms 29🍀@oneclickvpnkeys"
-      - "[trojan] 5ms trojan #14"
-      - "[trojan] 5ms trojan #15"
-      - "[vless] 5ms US · VLESS · clashmeta · 097C4205"
-      - "[trojan] 5ms trojan #16"
-      - "[vless] 5ms [🇺🇸]t.me/ConfigsHub`"
-      - "[trojan] 5ms trojan #17"
-      - "[vless] 5ms [🇺🇸]t.me/ConfigsHub` #2"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #2"
-      - "[trojan] 5ms trojan #18"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram`"
-      - "[trojan] 5ms trojan #19"
-      - "[trojan] 5ms trojan #20"
-      - "[trojan] 5ms trojan #21"
-      - "[vless] 5ms telegram"
-      - "[vmess] 5ms ZZ · VMESS · au1rxx-v2ray · 014B6E62"
-      - "[trojan] 5ms trojan #22"
-      - "[vless] 5ms telegram #2"
-      - "[trojan] 5ms trojan #23"
-      - "[vless] 5ms US · VLESS · clashmeta · 0C2CB41F"
-      - "[trojan] 5ms trojan #24"
-      - "[trojan] 5ms trojan #25"
-      - "[trojan] 5ms trojan #26"
-      - "[vless] 5ms @V2ray1_Ng"
-      - "[trojan] 5ms trojan #27"
-      - "[trojan] 5ms trojan #28"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #3"
-      - "[trojan] 5ms trojan #29"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram` #2"
-      - "[trojan] 5ms trojan #30"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #4"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram` #3"
-      - "[trojan] 5ms trojan #31"
-      - "[vless] 5ms US · VLESS · clashmeta · 0A48842D"
-      - "[trojan] 5ms trojan #32"
-      - "[vmess] 5ms US · VMESS · ts-sf-v2ray · 40B050A2"
-      - "[trojan] 5ms trojan #33"
-      - "[trojan] 5ms trojan #34"
-      - "[trojan] 5ms trojan #35"
-      - "[trojan] 5ms trojan #36"
-      - "[vless] 5ms US · VLESS · clashmeta · 2E86A570"
-      - "[trojan] 5ms trojan #37"
-      - "[trojan] 5ms trojan #38"
-      - "[vless] 5ms [🏁]t.me/ConfigsHub`"
-      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub`"
-      - "[trojan] 5ms trojan #39"
-      - "[vless] 5ms ZZ · VLESS · yudou · 694AD523"
-      - "[trojan] 5ms trojan #40"
-      - "[trojan] 5ms trojan #41"
-      - "[vless] 5ms US · VLESS · clashmeta · 17C86FFE"
-      - "[trojan] 5ms trojan #42"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #5"
-      - "[vless] 5ms @meli_proxyy"
-      - "[vless] 5ms @meli_proxyy`"
-      - "[trojan] 5ms trojan #43"
-      - "[trojan] 5ms trojan #44"
-      - "[trojan] 5ms trojan #45"
-      - "[vless] 5ms [🏁]t.me/ConfigsHub` #2"
-      - "[trojan] 5ms trojan #46"
-      - "[trojan] 5ms trojan #47"
-      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[trojan] 5ms trojan #48"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #6"
-      - "[trojan] 5ms trojan #49"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vmess] 5ms US · VMESS · clashnode · 3C108025"
+      - "[vless] 5ms US · VLESS · clashnode · 1EC2AC2D"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[trojan] 5ms trojan #50"
-      - "[trojan] 5ms trojan #51"
-      - "[trojan] 5ms trojan #52"
-      - "[trojan] 5ms trojan #53"
+      - "[ss] 5ms [✅]"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
-      - "[vless] 5ms US · VLESS · clashnode · 1702836F"
-      - "[trojan] 5ms trojan #54"
-      - "[trojan] 5ms trojan #55"
-      - "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[trojan] 5ms trojan #56"
-      - "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[ss] 5ms @Hope_Net-join-us-on-Telegram"
-      - "[trojan] 5ms trojan #57"
-      - "[trojan] 5ms trojan #58"
-      - "[ss] 5ms 29🍀@oneclickvpnkeys"
-      - "[trojan] 5ms trojan #59"
-      - "[trojan] 5ms trojan #60"
-      - "[trojan] 5ms trojan #61"
-      - "[trojan] 5ms trojan #62"
-      - "[trojan] 5ms trojan #63"
-      - "[trojan] 5ms trojan #64"
-      - "[trojan] 5ms trojan #65"
-      - "[trojan] 5ms trojan #66"
-      - "[trojan] 5ms trojan #67"
-      - "[trojan] 5ms trojan #68"
-      - "[trojan] 5ms trojan #69"
-      - "[trojan] 5ms trojan #70"
-      - "[trojan] 5ms trojan #71"
-      - "[trojan] 5ms trojan #72"
-      - "[trojan] 5ms trojan #73"
-      - "[trojan] 5ms trojan #74"
-      - "[trojan] 5ms trojan #75"
-      - "[trojan] 5ms trojan #76"
-      - "[trojan] 5ms trojan #77"
-      - "[trojan] 5ms trojan #78"
-      - "[trojan] 5ms trojan #79"
-      - "[trojan] 5ms trojan #80"
-      - "[trojan] 5ms trojan #81"
-      - "[trojan] 5ms trojan #82"
-      - "[trojan] 5ms trojan #83"
-      - "[trojan] 5ms trojan #84"
-      - "[trojan] 5ms trojan #85"
-      - "[trojan] 5ms trojan #86"
-      - "[trojan] 5ms trojan #87"
-      - "[trojan] 5ms trojan #88"
-      - "[trojan] 5ms trojan #89"
-      - "[trojan] 5ms trojan #90"
-      - "[trojan] 5ms trojan #91"
-      - "[trojan] 5ms trojan #92"
-      - "[trojan] 5ms trojan #93"
-      - "[trojan] 5ms trojan #94"
-      - "[trojan] 5ms trojan #95"
-      - "[trojan] 5ms trojan #96"
-      - "[trojan] 5ms trojan #97"
-      - "[trojan] 5ms trojan #98"
-      - "[trojan] 5ms trojan #99"
-      - "[trojan] 5ms trojan #100"
-      - "[trojan] 5ms trojan #101"
-      - "[trojan] 5ms trojan #102"
-      - "[trojan] 5ms trojan #103"
-      - "[trojan] 5ms trojan #104"
-      - "[trojan] 5ms trojan #105"
-      - "[trojan] 5ms trojan #106"
-      - "[trojan] 5ms trojan #107"
-      - "[trojan] 5ms trojan #108"
-      - "[trojan] 5ms trojan #109"
-      - "[trojan] 5ms trojan #110"
-      - "[trojan] 5ms trojan #111"
-      - "[trojan] 5ms trojan #112"
-      - "[trojan] 5ms trojan #113"
-      - "[trojan] 5ms trojan #114"
-      - "[trojan] 5ms trojan #115"
-      - "[trojan] 5ms trojan #116"
-      - "[trojan] 5ms trojan #117"
-      - "[trojan] 5ms trojan #118"
-      - "[trojan] 5ms trojan #119"
-      - "[trojan] 5ms trojan #120"
-      - "[trojan] 5ms trojan #121"
-      - "[trojan] 5ms trojan #122"
-      - "[trojan] 5ms trojan #123"
-      - "[trojan] 5ms trojan #124"
-      - "[trojan] 5ms trojan #125"
-      - "[trojan] 5ms trojan #126"
-      - "[trojan] 5ms trojan #127"
-      - "[trojan] 5ms trojan #128"
-      - "[trojan] 5ms trojan #129"
-      - "[trojan] 5ms trojan #130"
-      - "[trojan] 5ms trojan #131"
-      - "[trojan] 5ms trojan #132"
-      - "[trojan] 5ms trojan #133"
-      - "[trojan] 5ms trojan #134"
-      - "[trojan] 5ms trojan #135"
-      - "[trojan] 5ms trojan #136"
-      - "[trojan] 5ms trojan #137"
-      - "[trojan] 5ms trojan #138"
-      - "[trojan] 5ms trojan #139"
+      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
+      - "[vless] 6ms US · VLESS · clashmeta · 0C2CB41F"
+      - "[vmess] 6ms ☕️ CNTCafé¹⁴¹ • 🇺🇸 USA"
+      - "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
+      - "[trojan] 7ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
+      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 7ms 🇺🇸 [319.8ms +/-1ms] 4Mohsen-8e0fa98d04"
+      - "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 7ms telegram"
+      - "[vmess] 7ms US · VMESS · clashnode · D66F9DC3"
+      - "[ss] 7ms [✅]"
+      - "[vmess] 7ms ☕️ CNTCafé¹¹⁷ • 🇺🇸 USA"
+      - "[ss] 7ms [✅] #2"
+      - "[ss] 7ms [✅] #3"
+      - "[ss] 7ms 140 | 🇺🇸 | 67.220.85.8:19999 | 8ms | 342.3Mbps"
+      - "[vmess] 7ms US · VMESS · clashmeta · 7486DBF7"
+      - "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 7ms US · VMESS · clashmeta · 0857B053"
+      - "[ss] 7ms [✅] #4"
+      - "[ss] 7ms [✅] #5"
+      - "[ss] 7ms [✅] #6"
+      - "[ss] 8ms Rose | 🇺🇸 US | SS | 977"
+      - "[vless] 8ms US · VLESS · clashmeta · 0A48842D"
+      - "[trojan] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 8ms 🌀 CYBERPORTAL | White Keys #649 t.me/rjsxrd"
+      - "[vmess] 8ms US · VMESS · clashnode · EE3BC135"
+      - "[ss] 8ms SHADOWSOCKS | @PulseConfigs | 55169c"
+      - "[vmess] 8ms 8 | 🇺🇸 | 173.232.186.24 | 59ms | 0.0Mbps"
+      - "[trojan] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 9ms SHADOWSOCKS | @PulseConfigs | 4a4e6c"
+      - "[ss] 9ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
+      - "[ss] 9ms 🌀 CYBERPORTAL | White Keys #714 t.me/rjsxrd"
+      - "[ss] 9ms [✅]"
+      - "[vless] 9ms [🇺🇸]t.me/ConfigsHub`"
+      - "[ss] 9ms [✅] #2"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 9ms 🌀 CYBERPORTAL | White Keys #819 t.me/rjsxrd"
+      - "[ss] 9ms [✅] #3"
+      - "[vless] 10ms 美国_1223194987 t.me/rjsxrd"
+      - "[ss] 10ms 🇺🇸 [314.2ms +/-1ms] 4Mohsen-c312f1678c"
+      - "[vless] 10ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vmess] 12ms US · VMESS · clashmeta · D55FC9C3"
+      - "[vless] 13ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 13ms [✅]"
+      - "[ss] 13ms SHADOWSOCKS | @PulseConfigs | 91cb08"
+      - "[vless] 14ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 14ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[ss] 14ms [✅]"
+      - "[vless] 15ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[vmess] 17ms 🇺🇸 United States-5117"
+      - "[vmess] 18ms US · VMESS · clashmeta · B02FCC94"
+      - "[ss] 18ms [✅]"
+      - "[ss] 18ms [✅] #2"
+      - "[vless] 19ms ProxyRift 131"
+      - "[vmess] 19ms US · VMESS · clashnode · 19D65C0B"
+      - "[vmess] 19ms US 🇺🇸 | @Raydikalx | 808BE1"
+      - "[vmess] 19ms US 🇺🇸 | @jojo_config | 66919B"
+      - "[vless] 19ms 🌀 CYBERPORTAL | Extended WL | 🇺🇸 США #29 t.me/rj"
+      - "[ss] 19ms [✅]"
+      - "[vmess] 19ms US · VMESS · clashmeta · 0B83879A"
+      - "[ss] 19ms 🇺🇸 [298.2ms +/-1ms] 4Kian-d98651045e"
+      - "[vmess] 19ms US · VMESS · clashnode · B1B070D8"
+      - "[vmess] 19ms US · VMESS · clashmeta · 499112FA"
+      - "[vmess] 19ms US · VMESS · clashmeta · 007EB95B"
+      - "[ss] 19ms [✅] #2"
+      - "[vmess] 19ms US · VMESS · clashmeta · 60502E13"
+      - "[ss] 19ms [✅] #3"
+      - "[ss] 19ms 🇺🇸 [284.9ms +/-0ms] 4FreeIran-1697b68c09"
+      - "[ss] 19ms [✅] #4"
+      - "[ss] 20ms hamedp71::🇺🇸"
+      - "[vless] 20ms 🇺🇸 @CAA_V2ray | TS"
+      - "[ss] 20ms SHADOWSOCKS | @PulseConfigs | c9c355"
+      - "[ss] 20ms [✅]"
+      - "[ss] 20ms [✅] #2"
+      - "[ss] 20ms [✅] #3"
+      - "[ss] 20ms [✅] #4"
+      - "[vless] 21ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vmess] 21ms US · VMESS · clashnode · 81F1572F"
+      - "[ss] 21ms [✅]"
+      - "[vmess] 21ms ☕️ CNTCafé¹²³ • 🇨🇦 Canada"
+      - "[ss] 21ms [✅] #2"
+      - "[ss] 21ms [✅] #3"
+      - "[ss] 21ms [✅] #4"
+      - "[ss] 21ms [✅] #5"
+      - "[ss] 21ms [✅] #6"
+      - "[vmess] 22ms [✅] [🇺🇸 US] VMess-tcp | src:0xradikal-all | 101m"
+      - "[vmess] 22ms CA · VMESS · clashmeta · 004BCB71"
+      - "[ss] 22ms SHADOWSOCKS | @PulseConfigs | c6d4bf"
+      - "[ss] 22ms [✅]"
+      - "[ss] 22ms [✅] #2"
+      - "[ss] 22ms [✅] #3"
+      - "[ss] 22ms [✅] #4"
+      - "[ss] 22ms [✅] #5"
+      - "[ss] 22ms [✅] #6"
+      - "[vmess] 23ms ☕️ CNTCafé⁷² • 🇨🇦 Canada"
+      - "[ss] 23ms [✅]"
+      - "[ss] 23ms [✅] #2"
+      - "[ss] 23ms [✅] #3"
       - "[hysteria2] UDP未测 ⚡"
       - "[hysteria2] UDP未测 ⚡ #2"
       - "[hysteria2] UDP未测 ⚡ #3"
@@ -2433,6 +2413,7 @@ proxy-groups:
       - "[hysteria2] UDP未测 ⚡ #7"
       - "[hysteria2] UDP未测 ⚡ #8"
       - "[hysteria2] UDP未测 ⚡ #9"
+      - "[hysteria2] UDP未测 🇺🇸 [321.2ms +/-6ms] hysteria2-2209555992"
       - "[hysteria2] UDP未测 ⚡ #10"
       - "[hysteria2] UDP未测 ⚡ #11"
       - "[hysteria2] UDP未测 ⚡ #12"
@@ -2443,193 +2424,192 @@ proxy-groups:
       - "[hysteria2] UDP未测 ⚡ #17"
       - "[hysteria2] UDP未测 ⚡ #18"
       - "[hysteria2] UDP未测 ⚡ #19"
-      - "[hysteria2] UDP未测 ⚡ #20"
   - name: "YouTube"
     type: url-test
     url: "https://www.youtube.com/generate_204"
     interval: 300
     tolerance: 50
     proxies:
-      - "[trojan] 5ms trojan"
-      - "[trojan] 5ms trojan #2"
-      - "[vless] 5ms US · VLESS · clashmeta · 067CD8BB"
-      - "[trojan] 5ms trojan #3"
-      - "[trojan] 5ms trojan #4"
+      - "[vless] 1ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 1ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 2ms 🇺🇸 USA-Vless-[@BS1388] #128"
+      - "[vless] 2ms 🇺🇸 [317.1ms +/-0ms] vless-2170759748"
+      - "[trojan] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vmess] 2ms US · VMESS · ts-sf-v2ray · 20E6D0E2"
+      - "[vless] 2ms US · VLESS · clashmeta · 0932C649"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram`"
+      - "[ss] 2ms [✅]"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 720fa3"
+      - "[vless] 2ms US · VLESS · clashmeta · 17C86FFE"
+      - "[ss] 2ms [✅] #2"
+      - "[vless] 2ms 29🍀@oneclickvpnkeys"
+      - "[ss] 2ms 🇺🇸 [307.2ms +/-0ms] 4Mohsen-613ca8bb1e"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 9b2396"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vmess] 2ms US · VMESS · clashnode · 85897BF5"
+      - "[vmess] 2ms 🇿🇦 276 - ZA - VMess/TLS/UTLS - 11371"
+      - "[vless] 2ms US · VLESS · clashmeta · 067CD8BB"
+      - "[vless] 2ms telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #5"
+      - "[vmess] 2ms US · VMESS · clashmeta · 5AEA2C9F"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 2ms ☕️ CNTCafé¹²⁰ • 🇯🇵 Japan"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #8"
+      - "[vless] 2ms @meli_proxyy`"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub` #2"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #9"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms 🇺🇸 [342.3ms +/-1ms] vless-2170079036"
+      - "[vmess] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 3ms US · VLESS · clashmeta · 09DF2FB9"
+      - "[vless] 3ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 3ms 🇺🇸 [ 70.2ms +/-1ms] @Nexus_Panell"
+      - "[vless] 3ms US · VLESS · clashmeta · 2E86A570"
+      - "[vless] 3ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 3ms [🇺🇸]t.me/ConfigsHub` #2"
+      - "[vless] 3ms US · VLESS · clashmeta · 097C4205"
+      - "[vless] 3ms ☕️ CNTCafé⁷⁶ • 🇺🇸 USA"
+      - "[vless] 3ms telegram"
+      - "[vless] 3ms @V2ray1_Ng"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vless] 3ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[ss] 3ms 29🍀@oneclickvpnkeys"
+      - "[vless] 4ms 🇺🇸 [328.2ms +/-2ms] vless-2180458823"
+      - "[vless] 4ms 4Sarina-890db69c5d"
+      - "[vmess] 4ms telegram 🍀 DailyV2ry"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[vless] 4ms 🇩🇪"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram #2"
+      - "[ss] 4ms [✅]"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 4ms US · VLESS · clashmeta · 007B799F"
+      - "[vless] 4ms @meli_proxyy"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 4ms 🌀 CYBERPORTAL | White Keys #842 t.me/rjsxrd"
+      - "[vmess] 4ms 🇪🇺 AetrisVPN"
+      - "[vless] 5ms 4Mohsen-cbffb619c2"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[trojan] 5ms trojan #5"
-      - "[trojan] 5ms trojan #6"
-      - "[trojan] 5ms trojan #7"
-      - "[trojan] 5ms trojan #8"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 5ms US · VLESS · clashmeta · 0932C649"
-      - "[trojan] 5ms trojan #9"
-      - "[trojan] 5ms trojan #10"
-      - "[trojan] 5ms trojan #11"
-      - "[trojan] 5ms trojan #12"
-      - "[trojan] 5ms trojan #13"
-      - "[vless] 5ms 29🍀@oneclickvpnkeys"
-      - "[trojan] 5ms trojan #14"
-      - "[trojan] 5ms trojan #15"
-      - "[vless] 5ms US · VLESS · clashmeta · 097C4205"
-      - "[trojan] 5ms trojan #16"
-      - "[vless] 5ms [🇺🇸]t.me/ConfigsHub`"
-      - "[trojan] 5ms trojan #17"
-      - "[vless] 5ms [🇺🇸]t.me/ConfigsHub` #2"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #2"
-      - "[trojan] 5ms trojan #18"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram`"
-      - "[trojan] 5ms trojan #19"
-      - "[trojan] 5ms trojan #20"
-      - "[trojan] 5ms trojan #21"
-      - "[vless] 5ms telegram"
-      - "[vmess] 5ms ZZ · VMESS · au1rxx-v2ray · 014B6E62"
-      - "[trojan] 5ms trojan #22"
-      - "[vless] 5ms telegram #2"
-      - "[trojan] 5ms trojan #23"
-      - "[vless] 5ms US · VLESS · clashmeta · 0C2CB41F"
-      - "[trojan] 5ms trojan #24"
-      - "[trojan] 5ms trojan #25"
-      - "[trojan] 5ms trojan #26"
-      - "[vless] 5ms @V2ray1_Ng"
-      - "[trojan] 5ms trojan #27"
-      - "[trojan] 5ms trojan #28"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #3"
-      - "[trojan] 5ms trojan #29"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram` #2"
-      - "[trojan] 5ms trojan #30"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #4"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram` #3"
-      - "[trojan] 5ms trojan #31"
-      - "[vless] 5ms US · VLESS · clashmeta · 0A48842D"
-      - "[trojan] 5ms trojan #32"
-      - "[vmess] 5ms US · VMESS · ts-sf-v2ray · 40B050A2"
-      - "[trojan] 5ms trojan #33"
-      - "[trojan] 5ms trojan #34"
-      - "[trojan] 5ms trojan #35"
-      - "[trojan] 5ms trojan #36"
-      - "[vless] 5ms US · VLESS · clashmeta · 2E86A570"
-      - "[trojan] 5ms trojan #37"
-      - "[trojan] 5ms trojan #38"
-      - "[vless] 5ms [🏁]t.me/ConfigsHub`"
-      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub`"
-      - "[trojan] 5ms trojan #39"
-      - "[vless] 5ms ZZ · VLESS · yudou · 694AD523"
-      - "[trojan] 5ms trojan #40"
-      - "[trojan] 5ms trojan #41"
-      - "[vless] 5ms US · VLESS · clashmeta · 17C86FFE"
-      - "[trojan] 5ms trojan #42"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #5"
-      - "[vless] 5ms @meli_proxyy"
-      - "[vless] 5ms @meli_proxyy`"
-      - "[trojan] 5ms trojan #43"
-      - "[trojan] 5ms trojan #44"
-      - "[trojan] 5ms trojan #45"
-      - "[vless] 5ms [🏁]t.me/ConfigsHub` #2"
-      - "[trojan] 5ms trojan #46"
-      - "[trojan] 5ms trojan #47"
-      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[trojan] 5ms trojan #48"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #6"
-      - "[trojan] 5ms trojan #49"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vmess] 5ms US · VMESS · clashnode · 3C108025"
+      - "[vless] 5ms US · VLESS · clashnode · 1EC2AC2D"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[trojan] 5ms trojan #50"
-      - "[trojan] 5ms trojan #51"
-      - "[trojan] 5ms trojan #52"
-      - "[trojan] 5ms trojan #53"
+      - "[ss] 5ms [✅]"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
-      - "[vless] 5ms US · VLESS · clashnode · 1702836F"
-      - "[trojan] 5ms trojan #54"
-      - "[trojan] 5ms trojan #55"
-      - "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[trojan] 5ms trojan #56"
-      - "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[ss] 5ms @Hope_Net-join-us-on-Telegram"
-      - "[trojan] 5ms trojan #57"
-      - "[trojan] 5ms trojan #58"
-      - "[ss] 5ms 29🍀@oneclickvpnkeys"
-      - "[trojan] 5ms trojan #59"
-      - "[trojan] 5ms trojan #60"
-      - "[trojan] 5ms trojan #61"
-      - "[trojan] 5ms trojan #62"
-      - "[trojan] 5ms trojan #63"
-      - "[trojan] 5ms trojan #64"
-      - "[trojan] 5ms trojan #65"
-      - "[trojan] 5ms trojan #66"
-      - "[trojan] 5ms trojan #67"
-      - "[trojan] 5ms trojan #68"
-      - "[trojan] 5ms trojan #69"
-      - "[trojan] 5ms trojan #70"
-      - "[trojan] 5ms trojan #71"
-      - "[trojan] 5ms trojan #72"
-      - "[trojan] 5ms trojan #73"
-      - "[trojan] 5ms trojan #74"
-      - "[trojan] 5ms trojan #75"
-      - "[trojan] 5ms trojan #76"
-      - "[trojan] 5ms trojan #77"
-      - "[trojan] 5ms trojan #78"
-      - "[trojan] 5ms trojan #79"
-      - "[trojan] 5ms trojan #80"
-      - "[trojan] 5ms trojan #81"
-      - "[trojan] 5ms trojan #82"
-      - "[trojan] 5ms trojan #83"
-      - "[trojan] 5ms trojan #84"
-      - "[trojan] 5ms trojan #85"
-      - "[trojan] 5ms trojan #86"
-      - "[trojan] 5ms trojan #87"
-      - "[trojan] 5ms trojan #88"
-      - "[trojan] 5ms trojan #89"
-      - "[trojan] 5ms trojan #90"
-      - "[trojan] 5ms trojan #91"
-      - "[trojan] 5ms trojan #92"
-      - "[trojan] 5ms trojan #93"
-      - "[trojan] 5ms trojan #94"
-      - "[trojan] 5ms trojan #95"
-      - "[trojan] 5ms trojan #96"
-      - "[trojan] 5ms trojan #97"
-      - "[trojan] 5ms trojan #98"
-      - "[trojan] 5ms trojan #99"
-      - "[trojan] 5ms trojan #100"
-      - "[trojan] 5ms trojan #101"
-      - "[trojan] 5ms trojan #102"
-      - "[trojan] 5ms trojan #103"
-      - "[trojan] 5ms trojan #104"
-      - "[trojan] 5ms trojan #105"
-      - "[trojan] 5ms trojan #106"
-      - "[trojan] 5ms trojan #107"
-      - "[trojan] 5ms trojan #108"
-      - "[trojan] 5ms trojan #109"
-      - "[trojan] 5ms trojan #110"
-      - "[trojan] 5ms trojan #111"
-      - "[trojan] 5ms trojan #112"
-      - "[trojan] 5ms trojan #113"
-      - "[trojan] 5ms trojan #114"
-      - "[trojan] 5ms trojan #115"
-      - "[trojan] 5ms trojan #116"
-      - "[trojan] 5ms trojan #117"
-      - "[trojan] 5ms trojan #118"
-      - "[trojan] 5ms trojan #119"
-      - "[trojan] 5ms trojan #120"
-      - "[trojan] 5ms trojan #121"
-      - "[trojan] 5ms trojan #122"
-      - "[trojan] 5ms trojan #123"
-      - "[trojan] 5ms trojan #124"
-      - "[trojan] 5ms trojan #125"
-      - "[trojan] 5ms trojan #126"
-      - "[trojan] 5ms trojan #127"
-      - "[trojan] 5ms trojan #128"
-      - "[trojan] 5ms trojan #129"
-      - "[trojan] 5ms trojan #130"
-      - "[trojan] 5ms trojan #131"
-      - "[trojan] 5ms trojan #132"
-      - "[trojan] 5ms trojan #133"
-      - "[trojan] 5ms trojan #134"
-      - "[trojan] 5ms trojan #135"
-      - "[trojan] 5ms trojan #136"
-      - "[trojan] 5ms trojan #137"
-      - "[trojan] 5ms trojan #138"
-      - "[trojan] 5ms trojan #139"
+      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
+      - "[vless] 6ms US · VLESS · clashmeta · 0C2CB41F"
+      - "[vmess] 6ms ☕️ CNTCafé¹⁴¹ • 🇺🇸 USA"
+      - "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
+      - "[trojan] 7ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
+      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 7ms 🇺🇸 [319.8ms +/-1ms] 4Mohsen-8e0fa98d04"
+      - "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 7ms telegram"
+      - "[vmess] 7ms US · VMESS · clashnode · D66F9DC3"
+      - "[ss] 7ms [✅]"
+      - "[vmess] 7ms ☕️ CNTCafé¹¹⁷ • 🇺🇸 USA"
+      - "[ss] 7ms [✅] #2"
+      - "[ss] 7ms [✅] #3"
+      - "[ss] 7ms 140 | 🇺🇸 | 67.220.85.8:19999 | 8ms | 342.3Mbps"
+      - "[vmess] 7ms US · VMESS · clashmeta · 7486DBF7"
+      - "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 7ms US · VMESS · clashmeta · 0857B053"
+      - "[ss] 7ms [✅] #4"
+      - "[ss] 7ms [✅] #5"
+      - "[ss] 7ms [✅] #6"
+      - "[ss] 8ms Rose | 🇺🇸 US | SS | 977"
+      - "[vless] 8ms US · VLESS · clashmeta · 0A48842D"
+      - "[trojan] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 8ms 🌀 CYBERPORTAL | White Keys #649 t.me/rjsxrd"
+      - "[vmess] 8ms US · VMESS · clashnode · EE3BC135"
+      - "[ss] 8ms SHADOWSOCKS | @PulseConfigs | 55169c"
+      - "[vmess] 8ms 8 | 🇺🇸 | 173.232.186.24 | 59ms | 0.0Mbps"
+      - "[trojan] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 9ms SHADOWSOCKS | @PulseConfigs | 4a4e6c"
+      - "[ss] 9ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
+      - "[ss] 9ms 🌀 CYBERPORTAL | White Keys #714 t.me/rjsxrd"
+      - "[ss] 9ms [✅]"
+      - "[vless] 9ms [🇺🇸]t.me/ConfigsHub`"
+      - "[ss] 9ms [✅] #2"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 9ms 🌀 CYBERPORTAL | White Keys #819 t.me/rjsxrd"
+      - "[ss] 9ms [✅] #3"
+      - "[vless] 10ms 美国_1223194987 t.me/rjsxrd"
+      - "[ss] 10ms 🇺🇸 [314.2ms +/-1ms] 4Mohsen-c312f1678c"
+      - "[vless] 10ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vmess] 12ms US · VMESS · clashmeta · D55FC9C3"
+      - "[vless] 13ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 13ms [✅]"
+      - "[ss] 13ms SHADOWSOCKS | @PulseConfigs | 91cb08"
+      - "[vless] 14ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 14ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[ss] 14ms [✅]"
+      - "[vless] 15ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[vmess] 17ms 🇺🇸 United States-5117"
+      - "[vmess] 18ms US · VMESS · clashmeta · B02FCC94"
+      - "[ss] 18ms [✅]"
+      - "[ss] 18ms [✅] #2"
+      - "[vless] 19ms ProxyRift 131"
+      - "[vmess] 19ms US · VMESS · clashnode · 19D65C0B"
+      - "[vmess] 19ms US 🇺🇸 | @Raydikalx | 808BE1"
+      - "[vmess] 19ms US 🇺🇸 | @jojo_config | 66919B"
+      - "[vless] 19ms 🌀 CYBERPORTAL | Extended WL | 🇺🇸 США #29 t.me/rj"
+      - "[ss] 19ms [✅]"
+      - "[vmess] 19ms US · VMESS · clashmeta · 0B83879A"
+      - "[ss] 19ms 🇺🇸 [298.2ms +/-1ms] 4Kian-d98651045e"
+      - "[vmess] 19ms US · VMESS · clashnode · B1B070D8"
+      - "[vmess] 19ms US · VMESS · clashmeta · 499112FA"
+      - "[vmess] 19ms US · VMESS · clashmeta · 007EB95B"
+      - "[ss] 19ms [✅] #2"
+      - "[vmess] 19ms US · VMESS · clashmeta · 60502E13"
+      - "[ss] 19ms [✅] #3"
+      - "[ss] 19ms 🇺🇸 [284.9ms +/-0ms] 4FreeIran-1697b68c09"
+      - "[ss] 19ms [✅] #4"
+      - "[ss] 20ms hamedp71::🇺🇸"
+      - "[vless] 20ms 🇺🇸 @CAA_V2ray | TS"
+      - "[ss] 20ms SHADOWSOCKS | @PulseConfigs | c9c355"
+      - "[ss] 20ms [✅]"
+      - "[ss] 20ms [✅] #2"
+      - "[ss] 20ms [✅] #3"
+      - "[ss] 20ms [✅] #4"
+      - "[vless] 21ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vmess] 21ms US · VMESS · clashnode · 81F1572F"
+      - "[ss] 21ms [✅]"
+      - "[vmess] 21ms ☕️ CNTCafé¹²³ • 🇨🇦 Canada"
+      - "[ss] 21ms [✅] #2"
+      - "[ss] 21ms [✅] #3"
+      - "[ss] 21ms [✅] #4"
+      - "[ss] 21ms [✅] #5"
+      - "[ss] 21ms [✅] #6"
+      - "[vmess] 22ms [✅] [🇺🇸 US] VMess-tcp | src:0xradikal-all | 101m"
+      - "[vmess] 22ms CA · VMESS · clashmeta · 004BCB71"
+      - "[ss] 22ms SHADOWSOCKS | @PulseConfigs | c6d4bf"
+      - "[ss] 22ms [✅]"
+      - "[ss] 22ms [✅] #2"
+      - "[ss] 22ms [✅] #3"
+      - "[ss] 22ms [✅] #4"
+      - "[ss] 22ms [✅] #5"
+      - "[ss] 22ms [✅] #6"
+      - "[vmess] 23ms ☕️ CNTCafé⁷² • 🇨🇦 Canada"
+      - "[ss] 23ms [✅]"
+      - "[ss] 23ms [✅] #2"
+      - "[ss] 23ms [✅] #3"
       - "[hysteria2] UDP未测 ⚡"
       - "[hysteria2] UDP未测 ⚡ #2"
       - "[hysteria2] UDP未测 ⚡ #3"
@@ -2639,6 +2619,7 @@ proxy-groups:
       - "[hysteria2] UDP未测 ⚡ #7"
       - "[hysteria2] UDP未测 ⚡ #8"
       - "[hysteria2] UDP未测 ⚡ #9"
+      - "[hysteria2] UDP未测 🇺🇸 [321.2ms +/-6ms] hysteria2-2209555992"
       - "[hysteria2] UDP未测 ⚡ #10"
       - "[hysteria2] UDP未测 ⚡ #11"
       - "[hysteria2] UDP未测 ⚡ #12"
@@ -2649,193 +2630,192 @@ proxy-groups:
       - "[hysteria2] UDP未测 ⚡ #17"
       - "[hysteria2] UDP未测 ⚡ #18"
       - "[hysteria2] UDP未测 ⚡ #19"
-      - "[hysteria2] UDP未测 ⚡ #20"
   - name: "TikTok"
     type: url-test
     url: "https://www.tiktok.com/"
     interval: 300
     tolerance: 50
     proxies:
-      - "[trojan] 5ms trojan"
-      - "[trojan] 5ms trojan #2"
-      - "[vless] 5ms US · VLESS · clashmeta · 067CD8BB"
-      - "[trojan] 5ms trojan #3"
-      - "[trojan] 5ms trojan #4"
+      - "[vless] 1ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 1ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 2ms 🇺🇸 USA-Vless-[@BS1388] #128"
+      - "[vless] 2ms 🇺🇸 [317.1ms +/-0ms] vless-2170759748"
+      - "[trojan] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vmess] 2ms US · VMESS · ts-sf-v2ray · 20E6D0E2"
+      - "[vless] 2ms US · VLESS · clashmeta · 0932C649"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram`"
+      - "[ss] 2ms [✅]"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 720fa3"
+      - "[vless] 2ms US · VLESS · clashmeta · 17C86FFE"
+      - "[ss] 2ms [✅] #2"
+      - "[vless] 2ms 29🍀@oneclickvpnkeys"
+      - "[ss] 2ms 🇺🇸 [307.2ms +/-0ms] 4Mohsen-613ca8bb1e"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 9b2396"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vmess] 2ms US · VMESS · clashnode · 85897BF5"
+      - "[vmess] 2ms 🇿🇦 276 - ZA - VMess/TLS/UTLS - 11371"
+      - "[vless] 2ms US · VLESS · clashmeta · 067CD8BB"
+      - "[vless] 2ms telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #5"
+      - "[vmess] 2ms US · VMESS · clashmeta · 5AEA2C9F"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 2ms ☕️ CNTCafé¹²⁰ • 🇯🇵 Japan"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #8"
+      - "[vless] 2ms @meli_proxyy`"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub` #2"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #9"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms 🇺🇸 [342.3ms +/-1ms] vless-2170079036"
+      - "[vmess] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 3ms US · VLESS · clashmeta · 09DF2FB9"
+      - "[vless] 3ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 3ms 🇺🇸 [ 70.2ms +/-1ms] @Nexus_Panell"
+      - "[vless] 3ms US · VLESS · clashmeta · 2E86A570"
+      - "[vless] 3ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 3ms [🇺🇸]t.me/ConfigsHub` #2"
+      - "[vless] 3ms US · VLESS · clashmeta · 097C4205"
+      - "[vless] 3ms ☕️ CNTCafé⁷⁶ • 🇺🇸 USA"
+      - "[vless] 3ms telegram"
+      - "[vless] 3ms @V2ray1_Ng"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vless] 3ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[ss] 3ms 29🍀@oneclickvpnkeys"
+      - "[vless] 4ms 🇺🇸 [328.2ms +/-2ms] vless-2180458823"
+      - "[vless] 4ms 4Sarina-890db69c5d"
+      - "[vmess] 4ms telegram 🍀 DailyV2ry"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[vless] 4ms 🇩🇪"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram #2"
+      - "[ss] 4ms [✅]"
+      - "[vless] 4ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 4ms US · VLESS · clashmeta · 007B799F"
+      - "[vless] 4ms @meli_proxyy"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 4ms 🌀 CYBERPORTAL | White Keys #842 t.me/rjsxrd"
+      - "[vmess] 4ms 🇪🇺 AetrisVPN"
+      - "[vless] 5ms 4Mohsen-cbffb619c2"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[trojan] 5ms trojan #5"
-      - "[trojan] 5ms trojan #6"
-      - "[trojan] 5ms trojan #7"
-      - "[trojan] 5ms trojan #8"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 5ms US · VLESS · clashmeta · 0932C649"
-      - "[trojan] 5ms trojan #9"
-      - "[trojan] 5ms trojan #10"
-      - "[trojan] 5ms trojan #11"
-      - "[trojan] 5ms trojan #12"
-      - "[trojan] 5ms trojan #13"
-      - "[vless] 5ms 29🍀@oneclickvpnkeys"
-      - "[trojan] 5ms trojan #14"
-      - "[trojan] 5ms trojan #15"
-      - "[vless] 5ms US · VLESS · clashmeta · 097C4205"
-      - "[trojan] 5ms trojan #16"
-      - "[vless] 5ms [🇺🇸]t.me/ConfigsHub`"
-      - "[trojan] 5ms trojan #17"
-      - "[vless] 5ms [🇺🇸]t.me/ConfigsHub` #2"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #2"
-      - "[trojan] 5ms trojan #18"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram`"
-      - "[trojan] 5ms trojan #19"
-      - "[trojan] 5ms trojan #20"
-      - "[trojan] 5ms trojan #21"
-      - "[vless] 5ms telegram"
-      - "[vmess] 5ms ZZ · VMESS · au1rxx-v2ray · 014B6E62"
-      - "[trojan] 5ms trojan #22"
-      - "[vless] 5ms telegram #2"
-      - "[trojan] 5ms trojan #23"
-      - "[vless] 5ms US · VLESS · clashmeta · 0C2CB41F"
-      - "[trojan] 5ms trojan #24"
-      - "[trojan] 5ms trojan #25"
-      - "[trojan] 5ms trojan #26"
-      - "[vless] 5ms @V2ray1_Ng"
-      - "[trojan] 5ms trojan #27"
-      - "[trojan] 5ms trojan #28"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #3"
-      - "[trojan] 5ms trojan #29"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram` #2"
-      - "[trojan] 5ms trojan #30"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #4"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram` #3"
-      - "[trojan] 5ms trojan #31"
-      - "[vless] 5ms US · VLESS · clashmeta · 0A48842D"
-      - "[trojan] 5ms trojan #32"
-      - "[vmess] 5ms US · VMESS · ts-sf-v2ray · 40B050A2"
-      - "[trojan] 5ms trojan #33"
-      - "[trojan] 5ms trojan #34"
-      - "[trojan] 5ms trojan #35"
-      - "[trojan] 5ms trojan #36"
-      - "[vless] 5ms US · VLESS · clashmeta · 2E86A570"
-      - "[trojan] 5ms trojan #37"
-      - "[trojan] 5ms trojan #38"
-      - "[vless] 5ms [🏁]t.me/ConfigsHub`"
-      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub`"
-      - "[trojan] 5ms trojan #39"
-      - "[vless] 5ms ZZ · VLESS · yudou · 694AD523"
-      - "[trojan] 5ms trojan #40"
-      - "[trojan] 5ms trojan #41"
-      - "[vless] 5ms US · VLESS · clashmeta · 17C86FFE"
-      - "[trojan] 5ms trojan #42"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #5"
-      - "[vless] 5ms @meli_proxyy"
-      - "[vless] 5ms @meli_proxyy`"
-      - "[trojan] 5ms trojan #43"
-      - "[trojan] 5ms trojan #44"
-      - "[trojan] 5ms trojan #45"
-      - "[vless] 5ms [🏁]t.me/ConfigsHub` #2"
-      - "[trojan] 5ms trojan #46"
-      - "[trojan] 5ms trojan #47"
-      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[trojan] 5ms trojan #48"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #6"
-      - "[trojan] 5ms trojan #49"
-      - "[vless] 5ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vmess] 5ms US · VMESS · clashnode · 3C108025"
+      - "[vless] 5ms US · VLESS · clashnode · 1EC2AC2D"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[trojan] 5ms trojan #50"
-      - "[trojan] 5ms trojan #51"
-      - "[trojan] 5ms trojan #52"
-      - "[trojan] 5ms trojan #53"
+      - "[ss] 5ms [✅]"
       - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
-      - "[vless] 5ms US · VLESS · clashnode · 1702836F"
-      - "[trojan] 5ms trojan #54"
-      - "[trojan] 5ms trojan #55"
-      - "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[trojan] 5ms trojan #56"
-      - "[ss] 5ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[ss] 5ms @Hope_Net-join-us-on-Telegram"
-      - "[trojan] 5ms trojan #57"
-      - "[trojan] 5ms trojan #58"
-      - "[ss] 5ms 29🍀@oneclickvpnkeys"
-      - "[trojan] 5ms trojan #59"
-      - "[trojan] 5ms trojan #60"
-      - "[trojan] 5ms trojan #61"
-      - "[trojan] 5ms trojan #62"
-      - "[trojan] 5ms trojan #63"
-      - "[trojan] 5ms trojan #64"
-      - "[trojan] 5ms trojan #65"
-      - "[trojan] 5ms trojan #66"
-      - "[trojan] 5ms trojan #67"
-      - "[trojan] 5ms trojan #68"
-      - "[trojan] 5ms trojan #69"
-      - "[trojan] 5ms trojan #70"
-      - "[trojan] 5ms trojan #71"
-      - "[trojan] 5ms trojan #72"
-      - "[trojan] 5ms trojan #73"
-      - "[trojan] 5ms trojan #74"
-      - "[trojan] 5ms trojan #75"
-      - "[trojan] 5ms trojan #76"
-      - "[trojan] 5ms trojan #77"
-      - "[trojan] 5ms trojan #78"
-      - "[trojan] 5ms trojan #79"
-      - "[trojan] 5ms trojan #80"
-      - "[trojan] 5ms trojan #81"
-      - "[trojan] 5ms trojan #82"
-      - "[trojan] 5ms trojan #83"
-      - "[trojan] 5ms trojan #84"
-      - "[trojan] 5ms trojan #85"
-      - "[trojan] 5ms trojan #86"
-      - "[trojan] 5ms trojan #87"
-      - "[trojan] 5ms trojan #88"
-      - "[trojan] 5ms trojan #89"
-      - "[trojan] 5ms trojan #90"
-      - "[trojan] 5ms trojan #91"
-      - "[trojan] 5ms trojan #92"
-      - "[trojan] 5ms trojan #93"
-      - "[trojan] 5ms trojan #94"
-      - "[trojan] 5ms trojan #95"
-      - "[trojan] 5ms trojan #96"
-      - "[trojan] 5ms trojan #97"
-      - "[trojan] 5ms trojan #98"
-      - "[trojan] 5ms trojan #99"
-      - "[trojan] 5ms trojan #100"
-      - "[trojan] 5ms trojan #101"
-      - "[trojan] 5ms trojan #102"
-      - "[trojan] 5ms trojan #103"
-      - "[trojan] 5ms trojan #104"
-      - "[trojan] 5ms trojan #105"
-      - "[trojan] 5ms trojan #106"
-      - "[trojan] 5ms trojan #107"
-      - "[trojan] 5ms trojan #108"
-      - "[trojan] 5ms trojan #109"
-      - "[trojan] 5ms trojan #110"
-      - "[trojan] 5ms trojan #111"
-      - "[trojan] 5ms trojan #112"
-      - "[trojan] 5ms trojan #113"
-      - "[trojan] 5ms trojan #114"
-      - "[trojan] 5ms trojan #115"
-      - "[trojan] 5ms trojan #116"
-      - "[trojan] 5ms trojan #117"
-      - "[trojan] 5ms trojan #118"
-      - "[trojan] 5ms trojan #119"
-      - "[trojan] 5ms trojan #120"
-      - "[trojan] 5ms trojan #121"
-      - "[trojan] 5ms trojan #122"
-      - "[trojan] 5ms trojan #123"
-      - "[trojan] 5ms trojan #124"
-      - "[trojan] 5ms trojan #125"
-      - "[trojan] 5ms trojan #126"
-      - "[trojan] 5ms trojan #127"
-      - "[trojan] 5ms trojan #128"
-      - "[trojan] 5ms trojan #129"
-      - "[trojan] 5ms trojan #130"
-      - "[trojan] 5ms trojan #131"
-      - "[trojan] 5ms trojan #132"
-      - "[trojan] 5ms trojan #133"
-      - "[trojan] 5ms trojan #134"
-      - "[trojan] 5ms trojan #135"
-      - "[trojan] 5ms trojan #136"
-      - "[trojan] 5ms trojan #137"
-      - "[trojan] 5ms trojan #138"
-      - "[trojan] 5ms trojan #139"
+      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
+      - "[vless] 6ms US · VLESS · clashmeta · 0C2CB41F"
+      - "[vmess] 6ms ☕️ CNTCafé¹⁴¹ • 🇺🇸 USA"
+      - "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
+      - "[trojan] 7ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
+      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 7ms 🇺🇸 [319.8ms +/-1ms] 4Mohsen-8e0fa98d04"
+      - "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 7ms telegram"
+      - "[vmess] 7ms US · VMESS · clashnode · D66F9DC3"
+      - "[ss] 7ms [✅]"
+      - "[vmess] 7ms ☕️ CNTCafé¹¹⁷ • 🇺🇸 USA"
+      - "[ss] 7ms [✅] #2"
+      - "[ss] 7ms [✅] #3"
+      - "[ss] 7ms 140 | 🇺🇸 | 67.220.85.8:19999 | 8ms | 342.3Mbps"
+      - "[vmess] 7ms US · VMESS · clashmeta · 7486DBF7"
+      - "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 7ms US · VMESS · clashmeta · 0857B053"
+      - "[ss] 7ms [✅] #4"
+      - "[ss] 7ms [✅] #5"
+      - "[ss] 7ms [✅] #6"
+      - "[ss] 8ms Rose | 🇺🇸 US | SS | 977"
+      - "[vless] 8ms US · VLESS · clashmeta · 0A48842D"
+      - "[trojan] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 8ms 🌀 CYBERPORTAL | White Keys #649 t.me/rjsxrd"
+      - "[vmess] 8ms US · VMESS · clashnode · EE3BC135"
+      - "[ss] 8ms SHADOWSOCKS | @PulseConfigs | 55169c"
+      - "[vmess] 8ms 8 | 🇺🇸 | 173.232.186.24 | 59ms | 0.0Mbps"
+      - "[trojan] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 9ms SHADOWSOCKS | @PulseConfigs | 4a4e6c"
+      - "[ss] 9ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
+      - "[ss] 9ms 🌀 CYBERPORTAL | White Keys #714 t.me/rjsxrd"
+      - "[ss] 9ms [✅]"
+      - "[vless] 9ms [🇺🇸]t.me/ConfigsHub`"
+      - "[ss] 9ms [✅] #2"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 9ms 🌀 CYBERPORTAL | White Keys #819 t.me/rjsxrd"
+      - "[ss] 9ms [✅] #3"
+      - "[vless] 10ms 美国_1223194987 t.me/rjsxrd"
+      - "[ss] 10ms 🇺🇸 [314.2ms +/-1ms] 4Mohsen-c312f1678c"
+      - "[vless] 10ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vmess] 12ms US · VMESS · clashmeta · D55FC9C3"
+      - "[vless] 13ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 13ms [✅]"
+      - "[ss] 13ms SHADOWSOCKS | @PulseConfigs | 91cb08"
+      - "[vless] 14ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 14ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[ss] 14ms [✅]"
+      - "[vless] 15ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[vmess] 17ms 🇺🇸 United States-5117"
+      - "[vmess] 18ms US · VMESS · clashmeta · B02FCC94"
+      - "[ss] 18ms [✅]"
+      - "[ss] 18ms [✅] #2"
+      - "[vless] 19ms ProxyRift 131"
+      - "[vmess] 19ms US · VMESS · clashnode · 19D65C0B"
+      - "[vmess] 19ms US 🇺🇸 | @Raydikalx | 808BE1"
+      - "[vmess] 19ms US 🇺🇸 | @jojo_config | 66919B"
+      - "[vless] 19ms 🌀 CYBERPORTAL | Extended WL | 🇺🇸 США #29 t.me/rj"
+      - "[ss] 19ms [✅]"
+      - "[vmess] 19ms US · VMESS · clashmeta · 0B83879A"
+      - "[ss] 19ms 🇺🇸 [298.2ms +/-1ms] 4Kian-d98651045e"
+      - "[vmess] 19ms US · VMESS · clashnode · B1B070D8"
+      - "[vmess] 19ms US · VMESS · clashmeta · 499112FA"
+      - "[vmess] 19ms US · VMESS · clashmeta · 007EB95B"
+      - "[ss] 19ms [✅] #2"
+      - "[vmess] 19ms US · VMESS · clashmeta · 60502E13"
+      - "[ss] 19ms [✅] #3"
+      - "[ss] 19ms 🇺🇸 [284.9ms +/-0ms] 4FreeIran-1697b68c09"
+      - "[ss] 19ms [✅] #4"
+      - "[ss] 20ms hamedp71::🇺🇸"
+      - "[vless] 20ms 🇺🇸 @CAA_V2ray | TS"
+      - "[ss] 20ms SHADOWSOCKS | @PulseConfigs | c9c355"
+      - "[ss] 20ms [✅]"
+      - "[ss] 20ms [✅] #2"
+      - "[ss] 20ms [✅] #3"
+      - "[ss] 20ms [✅] #4"
+      - "[vless] 21ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vmess] 21ms US · VMESS · clashnode · 81F1572F"
+      - "[ss] 21ms [✅]"
+      - "[vmess] 21ms ☕️ CNTCafé¹²³ • 🇨🇦 Canada"
+      - "[ss] 21ms [✅] #2"
+      - "[ss] 21ms [✅] #3"
+      - "[ss] 21ms [✅] #4"
+      - "[ss] 21ms [✅] #5"
+      - "[ss] 21ms [✅] #6"
+      - "[vmess] 22ms [✅] [🇺🇸 US] VMess-tcp | src:0xradikal-all | 101m"
+      - "[vmess] 22ms CA · VMESS · clashmeta · 004BCB71"
+      - "[ss] 22ms SHADOWSOCKS | @PulseConfigs | c6d4bf"
+      - "[ss] 22ms [✅]"
+      - "[ss] 22ms [✅] #2"
+      - "[ss] 22ms [✅] #3"
+      - "[ss] 22ms [✅] #4"
+      - "[ss] 22ms [✅] #5"
+      - "[ss] 22ms [✅] #6"
+      - "[vmess] 23ms ☕️ CNTCafé⁷² • 🇨🇦 Canada"
+      - "[ss] 23ms [✅]"
+      - "[ss] 23ms [✅] #2"
+      - "[ss] 23ms [✅] #3"
       - "[hysteria2] UDP未测 ⚡"
       - "[hysteria2] UDP未测 ⚡ #2"
       - "[hysteria2] UDP未测 ⚡ #3"
@@ -2845,6 +2825,7 @@ proxy-groups:
       - "[hysteria2] UDP未测 ⚡ #7"
       - "[hysteria2] UDP未测 ⚡ #8"
       - "[hysteria2] UDP未测 ⚡ #9"
+      - "[hysteria2] UDP未测 🇺🇸 [321.2ms +/-6ms] hysteria2-2209555992"
       - "[hysteria2] UDP未测 ⚡ #10"
       - "[hysteria2] UDP未测 ⚡ #11"
       - "[hysteria2] UDP未测 ⚡ #12"
@@ -2855,7 +2836,6 @@ proxy-groups:
       - "[hysteria2] UDP未测 ⚡ #17"
       - "[hysteria2] UDP未测 ⚡ #18"
       - "[hysteria2] UDP未测 ⚡ #19"
-      - "[hysteria2] UDP未测 ⚡ #20"
 rules:
   - DOMAIN-SUFFIX,youtube.com,YouTube
   - DOMAIN-SUFFIX,googlevideo.com,YouTube
