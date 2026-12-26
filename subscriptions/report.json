@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-25T09:06:36.709289+00:00",
+  "generated_at_utc": "2026-12-26T08:44:49.917112+00:00",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt",
       "status": 200,
-      "parsed": 273,
-      "unique_new": 273,
+      "parsed": 274,
+      "unique_new": 274,
       "error": null
     },
     {
@@ -18,15 +18,15 @@
     {
       "url": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs",
       "status": 200,
-      "parsed": 198,
-      "unique_new": 87,
+      "parsed": 201,
+      "unique_new": 91,
       "error": null
     },
     {
       "url": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt",
       "status": 200,
-      "parsed": 147,
-      "unique_new": 131,
+      "parsed": 108,
+      "unique_new": 94,
       "error": null
     },
     {
@@ -38,10 +38,10 @@
     }
   ],
   "totals": {
-    "parsed": 913,
-    "unique_after_dedupe": 755,
-    "tested": 755,
-    "tcp_reachable": 564,
+    "parsed": 878,
+    "unique_after_dedupe": 723,
+    "tested": 723,
+    "tcp_reachable": 533,
     "kept": 200,
     "kept_tcp": 180,
     "kept_udp_untested": 20
@@ -59,156 +59,20 @@
   ],
   "nodes": [
     {
-      "name": "[vless] 5ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping",
-      "protocol": "vless",
-      "server": "151.101.64.155",
-      "port": 80,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[ss] 5ms SHADOWSOCKS | @PulseConfigs | 9b2396",
-      "protocol": "ss",
-      "server": "185.230.230.18",
-      "port": 19999,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 5ms ZZ · VLESS · au1rxx-v2ray · 0F44F9E6",
-      "protocol": "vless",
-      "server": "104.18.94.107",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vless] 5ms @Hope_Net-join-us-on-Telegram",
-      "protocol": "vless",
-      "server": "151.101.128.155",
-      "port": 80,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 5ms @Hope_Net-join-us-on-Telegram`",
-      "protocol": "vless",
-      "server": "151.101.130.228",
-      "port": 80,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 5ms US · VLESS · clashnode · 0C5D30FB",
-      "protocol": "vless",
-      "server": "154.197.64.252",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[ss] 5ms US",
-      "protocol": "ss",
-      "server": "67.220.95.227",
-      "port": 19999,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 5ms US · VLESS · clashnode · 0FC0018B",
-      "protocol": "vless",
-      "server": "172.67.74.177",
-      "port": 2083,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vless] 5ms [🇺🇸]t.me/ConfigsHub`",
-      "protocol": "vless",
-      "server": "151.101.3.8",
-      "port": 80,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 5ms 🇺🇸",
-      "protocol": "vless",
-      "server": "5.161.18.186",
-      "port": 443,
-      "latency_ms": 5,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms DE",
-      "protocol": "vless",
-      "server": "188.114.99.137",
-      "port": 2083,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vmess] 6ms telegram 🍀 DailyV2ry",
-      "protocol": "vmess",
-      "server": "172.67.183.220",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vmess] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
-      "protocol": "vmess",
-      "server": "172.67.179.199",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 6ms US · VLESS · clashnode · 17C86FFE",
-      "protocol": "vless",
-      "server": "104.16.250.250",
-      "port": 8443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[trojan] 6ms [🇨🇦]t.me/ConfigsHub`",
-      "protocol": "trojan",
-      "server": "172.67.204.22",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms [🇨🇦]t.me/ConfigsHub` #2",
-      "protocol": "trojan",
-      "server": "104.21.58.135",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[trojan] 6ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United",
-      "protocol": "trojan",
-      "server": "141.101.121.163",
-      "port": 2053,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 6ms US · VLESS · clashnode · 00944E62",
-      "protocol": "vless",
-      "server": "104.18.89.52",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
       "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
       "protocol": "vless",
-      "server": "104.18.41.190",
-      "port": 8443,
+      "server": "104.26.12.54",
+      "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 6ms US · VLESS · clashnode · 1D4BDDFA",
+      "protocol": "vless",
+      "server": "185.18.250.2",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
       "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2",
@@ -227,14 +91,6 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 6ms US · VLESS · clashmeta · 2E86A570",
-      "protocol": "vless",
-      "server": "185.18.250.2",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
       "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p",
       "protocol": "vless",
       "server": "45.67.215.117",
@@ -243,9 +99,17 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 6ms ZZ · VLESS · au1rxx-v2ray · 0B7A50B7",
+      "name": "[vless] 6ms ZZ · VLESS · au1rxx-v2ray · 07B4778F",
       "protocol": "vless",
-      "server": "162.159.152.81",
+      "server": "104.19.149.171",
+      "port": 443,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 6ms US · VLESS · clashnode · 7FC651E2",
+      "protocol": "vless",
+      "server": "188.114.98.0",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
@@ -267,116 +131,36 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 6ms US · VLESS · clashnode · 04E1451E",
+      "name": "[vless] 6ms US · VLESS · clashnode · 3B78B3D5",
       "protocol": "vless",
-      "server": "162.159.228.255",
+      "server": "45.135.235.255",
       "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[ss] 6ms [✅]",
-      "protocol": "ss",
-      "server": "216.106.176.197",
-      "port": 19999,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms 🇺🇸",
+      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #2",
       "protocol": "vless",
-      "server": "5.161.16.83",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms 29🍀@oneclickvpnkeys",
-      "protocol": "vless",
-      "server": "63.141.128.209",
-      "port": 443,
+      "server": "172.67.187.18",
+      "port": 2087,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[ss] 6ms SHADOWSOCKS | @PulseConfigs | 85860a",
-      "protocol": "ss",
-      "server": "45.86.51.18",
-      "port": 19999,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 6ms US",
-      "protocol": "ss",
-      "server": "172.111.38.61",
-      "port": 19999,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms ☕️ CNTCafé⁷² • 🇺🇸 USA",
+      "name": "[vless] 6ms US · VLESS · clashnode · 2E86A570",
       "protocol": "vless",
-      "server": "47.253.226.114",
+      "server": "185.18.250.2",
       "port": 443,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
-    },
-    {
-      "name": "[ss] 6ms 🇺🇸 [315.0ms +/-1ms] @Nexus_Panell",
-      "protocol": "ss",
-      "server": "172.111.38.94",
-      "port": 19999,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms [🇺🇸]t.me/ConfigsHub`",
-      "protocol": "vless",
-      "server": "205.233.181.174",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[ss] 6ms SHADOWSOCKS | @PulseConfigs | 720fa3",
-      "protocol": "ss",
-      "server": "23.154.136.130",
-      "port": 19999,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 6ms [🇺🇸]t.me/ConfigsHub` #2",
-      "protocol": "vless",
-      "server": "199.34.228.162",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[ss] 6ms [✅] #2",
-      "protocol": "ss",
-      "server": "23.154.136.86",
-      "port": 19999,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
       "name": "[vless] 6ms telegram",
       "protocol": "vless",
-      "server": "104.17.147.22",
-      "port": 2053,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 6ms US · VLESS · clashnode · 07872E42",
-      "protocol": "vless",
-      "server": "154.197.64.252",
+      "server": "104.17.199.61",
       "port": 443,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
       "name": "[vless] 6ms @V2ray1_Ng",
@@ -387,7 +171,7 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #2",
+      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #3",
       "protocol": "vless",
       "server": "104.26.15.85",
       "port": 8080,
@@ -395,7 +179,23 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 6ms US · VLESS · clashnode · 0B742C3A",
+      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram`",
+      "protocol": "vless",
+      "server": "173.245.59.100",
+      "port": 2095,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 6ms US · VLESS · clashnode · 8A364EA0",
+      "protocol": "vless",
+      "server": "104.21.1.150",
+      "port": 2087,
+      "latency_ms": 6,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 6ms US · VLESS · clashnode · 9852C503",
       "protocol": "vless",
       "server": "188.114.98.0",
       "port": 443,
@@ -404,54 +204,6 @@
     },
     {
       "name": "[vless] 6ms [🇨🇦]t.me/ConfigsHub`",
-      "protocol": "vless",
-      "server": "188.114.96.1",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #3",
-      "protocol": "vless",
-      "server": "154.92.9.151",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #4",
-      "protocol": "vless",
-      "server": "209.208.227.239",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram #5",
-      "protocol": "vless",
-      "server": "104.17.147.22",
-      "port": 8880,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 6ms @meli_proxyy",
-      "protocol": "vless",
-      "server": "162.159.1.33",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 6ms @meli_proxyy`",
-      "protocol": "vless",
-      "server": "104.21.73.239",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 6ms [🇨🇦]t.me/ConfigsHub` #2",
       "protocol": "vless",
       "server": "172.67.161.104",
       "port": 443,
@@ -467,52 +219,20 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vmess] 6ms US · VMESS · clashnode · 48B6A5B5",
-      "protocol": "vmess",
-      "server": "104.18.37.116",
-      "port": 80,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vless] 6ms [🇨🇦]t.me/ConfigsHub` #3",
-      "protocol": "vless",
-      "server": "151.101.64.155",
-      "port": 80,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 6ms @Hope_Net-join-us-on-Telegram`",
-      "protocol": "vless",
-      "server": "104.26.14.16",
-      "port": 2096,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
       "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5",
       "protocol": "vless",
-      "server": "104.17.147.22",
-      "port": 8443,
+      "server": "104.27.125.158",
+      "port": 443,
       "latency_ms": 6,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 6ms US · VLESS · clashnode · 148855CD",
+      "name": "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #6",
       "protocol": "vless",
-      "server": "8.6.112.0",
+      "server": "162.159.153.2",
       "port": 443,
       "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vmess] 6ms US · VMESS · clashnode · 7F5B01A5",
-      "protocol": "vmess",
-      "server": "188.114.97.6",
-      "port": 80,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
       "name": "[ss] 6ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p",
@@ -523,14 +243,6 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 6ms ZZ · VLESS · clashstair · 2F3EB137",
-      "protocol": "vless",
-      "server": "104.18.94.238",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
       "name": "[ss] 6ms @Hope_Net-join-us-on-Telegram",
       "protocol": "ss",
       "server": "172.67.187.18",
@@ -539,42 +251,26 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vmess] 6ms US · VMESS · clashnode · 7FED4163",
-      "protocol": "vmess",
-      "server": "104.17.0.1",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vless] 6ms US · VLESS · clashnode · 1691CA76",
+      "name": "[vless] 7ms [🛜]",
       "protocol": "vless",
-      "server": "104.19.250.20",
-      "port": 443,
-      "latency_ms": 6,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vmess] 6ms US 🇺🇸 | @Raydikalx | CD665D",
-      "protocol": "vmess",
-      "server": "38.86.135.183",
-      "port": 1270,
-      "latency_ms": 6,
+      "server": "188.114.99.137",
+      "port": 2083,
+      "latency_ms": 7,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[trojan] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
+      "name": "[trojan] 7ms [🇨🇦]t.me/ConfigsHub`",
       "protocol": "trojan",
-      "server": "172.67.200.238",
+      "server": "172.67.204.22",
       "port": 443,
       "latency_ms": 7,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
-      "protocol": "vless",
-      "server": "162.159.10.162",
-      "port": 2086,
+      "name": "[trojan] 7ms [🇨🇦]t.me/ConfigsHub` #2",
+      "protocol": "trojan",
+      "server": "104.21.58.135",
+      "port": 443,
       "latency_ms": 7,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
@@ -587,26 +283,66 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 7ms US · VLESS · clashnode · 009B5E05",
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram`",
       "protocol": "vless",
-      "server": "154.197.64.252",
-      "port": 443,
-      "latency_ms": 7,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2",
-      "protocol": "vless",
-      "server": "104.26.12.54",
+      "server": "172.66.44.126",
       "port": 443,
       "latency_ms": 7,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram`",
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram` #2",
       "protocol": "vless",
       "server": "154.83.2.61",
       "port": 8443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms US · VLESS · clashnode · 7A42A95F",
+      "protocol": "vless",
+      "server": "185.18.250.2",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 7ms 29🍀@oneclickvpnkeys",
+      "protocol": "vless",
+      "server": "63.141.128.209",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms [🇺🇸]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "199.34.228.162",
+      "port": 443,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms telegram",
+      "protocol": "vless",
+      "server": "104.17.147.22",
+      "port": 2053,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "vless",
+      "server": "185.148.104.13",
+      "port": 80,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 7ms [🇨🇦]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "172.67.204.75",
+      "port": 443,
       "latency_ms": 7,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
@@ -619,9 +355,9 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram",
+      "name": "[vless] 7ms [🇨🇦]t.me/ConfigsHub` #2",
       "protocol": "vless",
-      "server": "199.34.228.67",
+      "server": "188.114.96.1",
       "port": 443,
       "latency_ms": 7,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
@@ -629,168 +365,224 @@
     {
       "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram #2",
       "protocol": "vless",
-      "server": "104.26.14.85",
-      "port": 8080,
+      "server": "154.92.9.151",
+      "port": 443,
       "latency_ms": 7,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[ss] 7ms 🌀 CYBERPORTAL | White Keys #842 t.me/rjsxrd",
-      "protocol": "ss",
-      "server": "15.204.247.244",
-      "port": 4444,
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram #3",
+      "protocol": "vless",
+      "server": "209.208.227.239",
+      "port": 443,
       "latency_ms": 7,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 8ms 🇺🇸",
+      "name": "[vless] 7ms @Hope_Net-join-us-on-Telegram` #3",
       "protocol": "vless",
-      "server": "5.161.29.23",
+      "server": "104.26.14.16",
+      "port": 2096,
+      "latency_ms": 7,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vmess] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
+      "protocol": "vmess",
+      "server": "172.67.179.199",
       "port": 443,
       "latency_ms": 8,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 8ms US · VLESS · clashnode · 87EEF8CB",
+      "protocol": "vless",
+      "server": "185.18.250.2",
+      "port": 443,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa",
+      "protocol": "vless",
+      "server": "185.133.35.242",
+      "port": 443,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
+      "protocol": "vless",
+      "server": "104.18.41.190",
+      "port": 8443,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 8ms [🇨🇦]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "172.67.200.11",
+      "port": 443,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 8ms [🇺🇸]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "205.233.181.174",
+      "port": 443,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
       "name": "[vless] 8ms @Hope_Net-join-us-on-Telegram`",
       "protocol": "vless",
-      "server": "172.66.44.126",
+      "server": "154.92.9.176",
       "port": 443,
       "latency_ms": 8,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[ss] 8ms 🇺🇸",
-      "protocol": "ss",
-      "server": "142.202.49.107",
-      "port": 19999,
-      "latency_ms": 8,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 8ms ☕️ CNTCafé¹¹⁴ • 🇯🇵 Japan",
+      "name": "[vless] 8ms US · VLESS · clashnode · 9390E850",
       "protocol": "vless",
-      "server": "188.114.98.0",
+      "server": "185.18.250.2",
       "port": 443,
       "latency_ms": 8,
-      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 8ms [🇨🇦]t.me/ConfigsHub` #2",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 2083,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 8ms ZZ · VLESS · au1rxx-v2ray · 18054FCE",
+      "protocol": "vless",
+      "server": "188.114.99.137",
+      "port": 443,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
       "name": "[vless] 8ms @Hope_Net-join-us-on-Telegram",
       "protocol": "vless",
-      "server": "185.148.104.13",
-      "port": 80,
+      "server": "104.17.147.22",
+      "port": 8880,
       "latency_ms": 8,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 9ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa",
+      "name": "[vless] 8ms @meli_proxyy",
       "protocol": "vless",
-      "server": "185.133.35.242",
+      "server": "162.159.1.33",
       "port": 443,
-      "latency_ms": 9,
+      "latency_ms": 8,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 9ms [🇨🇦]t.me/ConfigsHub`",
+      "name": "[vless] 8ms @Hope_Net-join-us-on-Telegram #2",
       "protocol": "vless",
-      "server": "172.67.200.11",
+      "server": "199.34.228.67",
       "port": 443,
-      "latency_ms": 9,
+      "latency_ms": 8,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[ss] 9ms shadowsocks-2175252747",
+      "name": "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2",
+      "protocol": "vless",
+      "server": "104.17.147.22",
+      "port": 8443,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 8ms 29🍀@oneclickvpnkeys",
       "protocol": "ss",
-      "server": "216.106.176.123",
+      "server": "63.141.128.209",
+      "port": 443,
+      "latency_ms": 8,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 9ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
+      "protocol": "vless",
+      "server": "162.159.10.162",
+      "port": 2086,
+      "latency_ms": 9,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 9ms US · VLESS · clashnode · 844712B6",
+      "protocol": "vless",
+      "server": "185.18.250.2",
+      "port": 443,
+      "latency_ms": 9,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[ss] 9ms shadowsocks-2179486710",
+      "protocol": "ss",
+      "server": "38.128.66.21",
       "port": 19999,
       "latency_ms": 9,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 9ms @Hope_Net-join-us-on-Telegram`",
-      "protocol": "vless",
-      "server": "154.92.9.176",
-      "port": 443,
-      "latency_ms": 9,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 9ms ZZ · VLESS · au1rxx-v2ray · 16C63D5B",
-      "protocol": "vless",
-      "server": "104.17.139.125",
-      "port": 443,
-      "latency_ms": 9,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vless] 9ms US · VLESS · clashnode · 106B6ACB",
-      "protocol": "vless",
-      "server": "172.67.251.133",
-      "port": 443,
-      "latency_ms": 9,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vless] 9ms US · VLESS · clashnode · 12827791",
-      "protocol": "vless",
-      "server": "172.66.47.56",
-      "port": 443,
-      "latency_ms": 9,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[ss] 9ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping",
+      "name": "[ss] 9ms 🇺🇸 @CAA_V2ray | TS",
       "protocol": "ss",
+      "server": "38.114.121.152",
+      "port": 19999,
+      "latency_ms": 9,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 9ms [🇨🇦]t.me/ConfigsHub`",
+      "protocol": "vless",
       "server": "151.101.64.155",
       "port": 80,
       "latency_ms": 9,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[ss] 9ms 🇺🇸 [SS] США #3938 | РосТуннель t.me/rjsxrd",
-      "protocol": "ss",
-      "server": "40.160.86.43",
-      "port": 8388,
+      "name": "[vless] 9ms @Hope_Net-join-us-on-Telegram",
+      "protocol": "vless",
+      "server": "104.26.14.85",
+      "port": 8080,
       "latency_ms": 9,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 10ms @Hope_Net-join-us-on-Telegram",
-      "protocol": "vless",
-      "server": "151.101.2.165",
-      "port": 80,
-      "latency_ms": 10,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 10ms telegram",
-      "protocol": "vless",
-      "server": "104.17.199.61",
+      "name": "[vmess] 10ms telegram 🍀 DailyV2ry",
+      "protocol": "vmess",
+      "server": "172.67.183.220",
       "port": 443,
       "latency_ms": 10,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[ss] 10ms 🇳🇴 AetrisVPN",
-      "protocol": "ss",
-      "server": "142.202.49.80",
-      "port": 19999,
-      "latency_ms": 10,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 10ms [🇨🇦]t.me/ConfigsHub`",
-      "protocol": "vless",
-      "server": "172.67.204.75",
+      "name": "[trojan] 10ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
+      "protocol": "trojan",
+      "server": "172.67.200.238",
       "port": 443,
       "latency_ms": 10,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 10ms US · VLESS · clashnode · 0B30DEAA",
-      "protocol": "vless",
-      "server": "104.18.39.50",
-      "port": 2096,
+      "name": "[vmess] 10ms US · VMESS · clashnode · C9D2333A",
+      "protocol": "vmess",
+      "server": "162.251.61.62",
+      "port": 1270,
+      "latency_ms": 10,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 10ms US · VMESS · radikal · 12B416F4",
+      "protocol": "vmess",
+      "server": "216.152.155.195",
+      "port": 1270,
       "latency_ms": 10,
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
@@ -803,487 +595,439 @@
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 10ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2",
+      "name": "[vless] 11ms US · VLESS · clashnode · 320DDE17",
       "protocol": "vless",
-      "server": "162.159.153.2",
+      "server": "104.25.140.242",
       "port": 443,
-      "latency_ms": 10,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+      "latency_ms": 11,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[vless] 11ms @Hope_Net-join-us-on-Telegram",
+      "name": "[ss] 11ms 🇺🇸",
+      "protocol": "ss",
+      "server": "162.251.60.125",
+      "port": 19999,
+      "latency_ms": 11,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 11ms @Hope_Net-join-us-on-Telegram`",
       "protocol": "vless",
-      "server": "151.101.2.133",
+      "server": "151.101.130.228",
       "port": 80,
       "latency_ms": 11,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 11ms @Hope_Net-join-us-on-Telegram #2",
-      "protocol": "vless",
-      "server": "172.67.187.18",
-      "port": 2087,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 11ms US · VLESS · clashnode · 04C68627",
-      "protocol": "vless",
-      "server": "188.114.98.0",
-      "port": 443,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vmess] 11ms ☕️ CNTCafé¹²⁰ • 🇺🇸 USA",
+      "name": "[vmess] 11ms US · VMESS · clashmeta · 8067DB95",
       "protocol": "vmess",
-      "server": "67.220.95.3",
-      "port": 18000,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
-    },
-    {
-      "name": "[ss] 11ms SHADOWSOCKS | @PulseConfigs | bfdeb2",
-      "protocol": "ss",
-      "server": "169.197.141.74",
-      "port": 19999,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 11ms SHADOWSOCKS | @PulseConfigs | 55169c",
-      "protocol": "ss",
-      "server": "185.155.103.209",
-      "port": 19999,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 11ms 🇺🇸 [319.8ms +/-1ms] 4Mohsen-8e0fa98d04",
-      "protocol": "ss",
-      "server": "38.91.100.50",
-      "port": 19999,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 11ms 🇺🇸 [SS] США #2132 | РосТуннель t.me/rjsxrd",
-      "protocol": "ss",
-      "server": "38.91.100.39",
-      "port": 19999,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 11ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
-      "protocol": "vless",
-      "server": "104.27.125.158",
-      "port": 443,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[ss] 11ms 29🍀@oneclickvpnkeys",
-      "protocol": "ss",
-      "server": "63.141.128.209",
-      "port": 443,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vmess] 11ms US · VMESS · ts-sf-v2ray · 7C1641B0",
-      "protocol": "vmess",
-      "server": "104.21.57.84",
-      "port": 8443,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[ss] 11ms [✅]",
-      "protocol": "ss",
-      "server": "38.91.101.220",
-      "port": 19999,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 11ms 🇺🇸",
-      "protocol": "ss",
-      "server": "38.99.82.160",
-      "port": 19999,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 11ms 🇪🇺 AetrisVPN t.me/rjsxrd",
-      "protocol": "ss",
-      "server": "167.17.69.214",
-      "port": 19999,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 11ms US",
-      "protocol": "ss",
-      "server": "176.116.33.9",
-      "port": 19999,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 11ms 🇮🇳 [SS] Индия #6947 | РосТуннель t.me/rjsxrd",
-      "protocol": "ss",
-      "server": "167.17.69.217",
-      "port": 19999,
-      "latency_ms": 11,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vmess] 11ms @filembad",
-      "protocol": "vmess",
-      "server": "216.106.183.18",
+      "server": "38.64.138.190",
       "port": 1270,
       "latency_ms": 11,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 11ms @meli_proxyy`",
+      "protocol": "vless",
+      "server": "104.21.73.239",
+      "port": 443,
+      "latency_ms": 11,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[trojan] 12ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United",
+      "protocol": "trojan",
+      "server": "141.101.121.163",
+      "port": 2053,
+      "latency_ms": 12,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 12ms 🇺🇸 @CAA_V2ray | TS",
+      "protocol": "ss",
+      "server": "38.64.138.224",
+      "port": 19999,
+      "latency_ms": 12,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 12ms 🇺🇸 USA-Vless-[@BS1388] #83",
-      "protocol": "vless",
-      "server": "199.195.254.136",
-      "port": 27393,
+      "name": "[ss] 12ms 🇺🇸 [SS] США #3286 | РосТуннель t.me/rjsxrd",
+      "protocol": "ss",
+      "server": "38.83.113.51",
+      "port": 19999,
       "latency_ms": 12,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 12ms 🇺🇸",
+      "protocol": "ss",
+      "server": "162.251.60.93",
+      "port": 19999,
+      "latency_ms": 12,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 12ms US · VMESS · radikal · 128D14E6",
+      "protocol": "vmess",
+      "server": "67.220.73.139",
+      "port": 1270,
+      "latency_ms": 12,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
       "name": "[vless] 12ms [🇨🇦]t.me/ConfigsHub`",
       "protocol": "vless",
       "server": "www.speedtest.net",
-      "port": 80,
+      "port": 2096,
       "latency_ms": 12,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 12ms @Hope_Net-join-us-on-Telegram`",
-      "protocol": "vless",
-      "server": "173.245.59.100",
-      "port": 2095,
-      "latency_ms": 12,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 12ms [🇨🇦]t.me/ConfigsHub` #2",
-      "protocol": "vless",
-      "server": "www.speedtest.net",
-      "port": 2083,
-      "latency_ms": 12,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[ss] 12ms SHADOWSOCKS | @PulseConfigs | 6f2f66",
+      "name": "[ss] 13ms shadowsocks-2205942992",
       "protocol": "ss",
-      "server": "193.151.163.18",
+      "server": "216.152.155.89",
       "port": 19999,
-      "latency_ms": 12,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 12ms US",
-      "protocol": "ss",
-      "server": "173.232.186.18",
-      "port": 19999,
-      "latency_ms": 12,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 12ms [✅]",
-      "protocol": "ss",
-      "server": "142.202.48.28",
-      "port": 19999,
-      "latency_ms": 12,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vmess] 12ms US · VMESS · clashmeta · D66F9DC3",
-      "protocol": "vmess",
-      "server": "169.197.141.137",
-      "port": 1270,
-      "latency_ms": 12,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[ss] 12ms 140 | 🇺🇸 | 67.220.85.8:19999 | 8ms | 342.3Mbps",
-      "protocol": "ss",
-      "server": "67.220.85.8",
-      "port": 19999,
-      "latency_ms": 12,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vmess] 13ms ProxyRift 137",
-      "protocol": "vmess",
-      "server": "193.151.161.15",
-      "port": 11371,
       "latency_ms": 13,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 14ms US · VLESS · clashnode · 0950EBB8",
+      "name": "[vless] 13ms @Hope_Net-join-us-on-Telegram",
       "protocol": "vless",
-      "server": "104.16.244.34",
-      "port": 2053,
+      "server": "151.101.128.155",
+      "port": 80,
+      "latency_ms": 13,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 146055A0",
+      "protocol": "vmess",
+      "server": "173.232.182.125",
+      "port": 1270,
       "latency_ms": 14,
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[vless] 14ms [🇨🇦]t.me/ConfigsHub`",
+      "name": "[vless] 14ms @Hope_Net-join-us-on-Telegram",
       "protocol": "vless",
-      "server": "www.speedtest.net",
-      "port": 2096,
+      "server": "151.101.2.133",
+      "port": 80,
       "latency_ms": 14,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vmess] 15ms US 🇺🇸 | @Raydikalx | 2763E1",
-      "protocol": "vmess",
-      "server": "173.232.186.24",
-      "port": 11371,
-      "latency_ms": 15,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+      "name": "[vless] 14ms @Hope_Net-join-us-on-Telegram #2",
+      "protocol": "vless",
+      "server": "151.101.2.165",
+      "port": 80,
+      "latency_ms": 14,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vmess] 15ms ☕️ CNTCafé¹²⁷ • 🇺🇸 USA",
-      "protocol": "vmess",
-      "server": "67.220.85.46",
-      "port": 18000,
-      "latency_ms": 15,
-      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
-    },
-    {
-      "name": "[ss] 15ms SHADOWSOCKS | @PulseConfigs | 4a4e6c",
+      "name": "[ss] 14ms shadowsocks-2185170275",
       "protocol": "ss",
-      "server": "185.155.103.9",
+      "server": "167.88.62.206",
       "port": 19999,
-      "latency_ms": 15,
+      "latency_ms": 14,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 15ms 🇪🇺 AetrisVPN",
+      "name": "[ss] 14ms [✅]",
       "protocol": "ss",
-      "server": "142.202.48.39",
+      "server": "167.88.62.4",
       "port": 19999,
-      "latency_ms": 15,
+      "latency_ms": 14,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 14ms US-065 US_575 1.3MB/s A004-260618 [738265f71195]",
+      "protocol": "ss",
+      "server": "38.68.134.64",
+      "port": 19999,
+      "latency_ms": 14,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 14ms SHADOWSOCKS | @PulseConfigs | 0ffee4",
+      "protocol": "ss",
+      "server": "38.68.134.29",
+      "port": 19999,
+      "latency_ms": 14,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 14ms @Hope_Net-join-us-on-Telegram #3",
+      "protocol": "vless",
+      "server": "151.101.0.155",
+      "port": 80,
+      "latency_ms": 14,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 14ms [🇺🇸]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "151.101.3.8",
+      "port": 80,
+      "latency_ms": 14,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 14ms 🇺🇸",
+      "protocol": "ss",
+      "server": "162.211.120.107",
+      "port": 19999,
+      "latency_ms": 14,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 14ms 🇺🇸 [322.5ms +/-1ms] shadowsocks-2200069459",
+      "protocol": "ss",
+      "server": "38.68.135.114",
+      "port": 19999,
+      "latency_ms": 14,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 14ms [✅] #2",
+      "protocol": "ss",
+      "server": "38.68.135.153",
+      "port": 19999,
+      "latency_ms": 14,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 15ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping",
+      "protocol": "vless",
+      "server": "151.101.64.155",
+      "port": 80,
+      "latency_ms": 15,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vless] 15ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
+      "protocol": "vless",
+      "server": "chance.ns.cloudflare.com",
+      "port": 80,
+      "latency_ms": 15,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
       "name": "[ss] 15ms [✅]",
       "protocol": "ss",
-      "server": "67.220.85.240",
+      "server": "148.72.132.153",
       "port": 19999,
       "latency_ms": 15,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 15ms 🇺🇸 AetrisVPN",
+      "name": "[ss] 15ms US",
       "protocol": "ss",
-      "server": "67.220.95.130",
+      "server": "173.232.182.144",
       "port": 19999,
       "latency_ms": 15,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 15ms shadowsocks-2178649085",
-      "protocol": "ss",
-      "server": "192.154.254.18",
-      "port": 19999,
-      "latency_ms": 15,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vmess] 16ms 🇺🇸 United States-5117",
+      "name": "[vmess] 15ms ZZ · VMESS · au1rxx-v2ray · 02179E3B",
       "protocol": "vmess",
-      "server": "elma.ns.cloudflare.com",
-      "port": 2087,
-      "latency_ms": 16,
+      "server": "173.232.182.123",
+      "port": 11371,
+      "latency_ms": 15,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vmess] 15ms US · VMESS · clashmeta · 0905400F",
+      "protocol": "vmess",
+      "server": "140.150.199.34",
+      "port": 1270,
+      "latency_ms": 15,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[ss] 15ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping",
+      "protocol": "ss",
+      "server": "151.101.64.155",
+      "port": 80,
+      "latency_ms": 15,
       "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
     },
     {
-      "name": "[vless] 16ms US · VLESS · clashnode · 11EEC299",
-      "protocol": "vless",
-      "server": "www.hcaptcha.com",
-      "port": 80,
+      "name": "[ss] 15ms 🇺🇸",
+      "protocol": "ss",
+      "server": "69.30.254.115",
+      "port": 19999,
+      "latency_ms": 15,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 16ms US · VMESS · clashnode · 03CAF890",
+      "protocol": "vmess",
+      "server": "openai.com",
+      "port": 443,
       "latency_ms": 16,
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[ss] 16ms [✅]",
+      "name": "[ss] 16ms 🇺🇸 [295.2ms +/-4ms] 4FreeIran-91e4f59c52",
       "protocol": "ss",
-      "server": "66.163.123.48",
+      "server": "38.18.231.123",
       "port": 19999,
       "latency_ms": 16,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 16ms 🌀 CYBERPORTAL | White Keys #605 t.me/rjsxrd",
-      "protocol": "ss",
-      "server": "169.197.141.238",
-      "port": 19999,
-      "latency_ms": 16,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vmess] 16ms US 🇺🇸 | @jojo_config | 46DAE9",
-      "protocol": "vmess",
-      "server": "64.50.179.6",
-      "port": 11371,
-      "latency_ms": 16,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 17ms 🌀 CYBERPORTAL | White Keys #649 t.me/rjsxrd",
-      "protocol": "ss",
-      "server": "38.91.101.116",
-      "port": 19999,
-      "latency_ms": 17,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 17ms @Hope_Net-join-us-on-Telegram",
+      "name": "[vless] 17ms 🇺🇸",
       "protocol": "vless",
-      "server": "151.101.0.155",
-      "port": 80,
+      "server": "207.244.243.12",
+      "port": 443,
       "latency_ms": 17,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
       "name": "[ss] 17ms [✅]",
       "protocol": "ss",
-      "server": "66.163.123.123",
+      "server": "199.189.85.67",
       "port": 19999,
       "latency_ms": 17,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 17ms SHADOWSOCKS | @PulseConfigs | 91cb08",
+      "name": "[ss] 17ms 🇺🇸",
       "protocol": "ss",
-      "server": "152.233.17.98",
+      "server": "148.72.133.96",
       "port": 19999,
       "latency_ms": 17,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 18ms [🇨🇦]t.me/ConfigsHub`",
-      "protocol": "vless",
-      "server": "www.speedtest.net",
-      "port": 2052,
-      "latency_ms": 18,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[ss] 18ms 🇺🇸",
-      "protocol": "ss",
-      "server": "38.99.82.131",
-      "port": 19999,
-      "latency_ms": 18,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
       "name": "[ss] 18ms [✅]",
       "protocol": "ss",
-      "server": "31.56.102.36",
+      "server": "148.72.132.151",
       "port": 19999,
       "latency_ms": 18,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 19ms 🇺🇸US_1653|1.1MB/s|A004-260618",
+      "name": "[ss] 18ms 🔒Pr0xySh4rk🦈[SS][38][🇺🇸][503.4Mbps][102ms]",
       "protocol": "ss",
-      "server": "216.106.183.133",
+      "server": "108.181.88.2",
+      "port": 443,
+      "latency_ms": 18,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 18ms 🇺🇸",
+      "protocol": "ss",
+      "server": "109.104.152.88",
+      "port": 19999,
+      "latency_ms": 18,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 18ms 🇺🇸 SkyBit-160_2026-12-24_10-28-59",
+      "protocol": "vmess",
+      "server": "66.185.30.186",
+      "port": 1270,
+      "latency_ms": 18,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 19ms ZZ · VMESS · ts-sf-v2ray · 2A60331A",
+      "protocol": "vmess",
+      "server": "157.254.251.17",
+      "port": 1270,
+      "latency_ms": 19,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 19ms [🇨🇦]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 80,
+      "latency_ms": 19,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 19ms 🇺🇸",
+      "protocol": "ss",
+      "server": "67.220.71.124",
       "port": 19999,
       "latency_ms": 19,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 20ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:",
-      "protocol": "vless",
-      "server": "chance.ns.cloudflare.com",
-      "port": 80,
-      "latency_ms": 20,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[ss] 20ms SHADOWSOCKS | @PulseConfigs | fe239e",
+      "name": "[ss] 20ms SHADOWSOCKS | @PulseConfigs | efb6d0",
       "protocol": "ss",
-      "server": "149.40.57.138",
+      "server": "178.93.212.189",
       "port": 19999,
       "latency_ms": 20,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 21ms @meli_proxyy",
-      "protocol": "vless",
-      "server": "speedtest.net",
-      "port": 80,
-      "latency_ms": 21,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 21ms telegram",
-      "protocol": "vless",
-      "server": "www.speedtest.net",
-      "port": 2053,
-      "latency_ms": 21,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[vless] 21ms [🇨🇦]t.me/ConfigsHub`",
-      "protocol": "vless",
-      "server": "www.speedtest.net",
-      "port": 443,
-      "latency_ms": 21,
-      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
-    },
-    {
-      "name": "[ss] 21ms SHADOWSOCKS | @PulseConfigs | 24da24",
+      "name": "[ss] 20ms 🇺🇸 @CAA_V2ray | TS",
       "protocol": "ss",
-      "server": "158.173.16.9",
+      "server": "173.208.209.34",
+      "port": 19999,
+      "latency_ms": 20,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 21ms US",
+      "protocol": "ss",
+      "server": "173.232.182.54",
       "port": 19999,
       "latency_ms": 21,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vmess] 22ms US · VMESS · clashnode · 0B83879A",
-      "protocol": "vmess",
-      "server": "162.251.61.225",
-      "port": 1270,
+      "name": "[ss] 21ms [✅]",
+      "protocol": "ss",
+      "server": "157.254.251.9",
+      "port": 19999,
+      "latency_ms": 21,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 22ms 🇺🇸",
+      "protocol": "ss",
+      "server": "67.220.73.178",
+      "port": 19999,
+      "latency_ms": 22,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 22ms CA · VLESS · clashmeta · 02780C14",
+      "protocol": "vless",
+      "server": "155.138.156.13",
+      "port": 8443,
       "latency_ms": 22,
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[vmess] 22ms US 🇺🇸 | @Raydikalx | 808BE1",
-      "protocol": "vmess",
-      "server": "38.83.113.86",
-      "port": 1270,
-      "latency_ms": 22,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[ss] 22ms shadowsocks-2179486710",
+      "name": "[ss] 22ms shadowsocks-2174909815",
       "protocol": "ss",
-      "server": "38.128.66.21",
+      "server": "216.152.155.211",
       "port": 19999,
       "latency_ms": 22,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 22ms [✅]",
+      "name": "[ss] 22ms 🇺🇸 US 289",
       "protocol": "ss",
-      "server": "162.251.60.93",
+      "server": "162.251.61.16",
       "port": 19999,
       "latency_ms": 22,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 22ms [✅] #2",
+      "name": "[ss] 22ms 🇦🇲 AetrisVPN",
+      "protocol": "ss",
+      "server": "216.106.178.221",
+      "port": 19999,
+      "latency_ms": 22,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 22ms 🇺🇸 #2",
       "protocol": "ss",
       "server": "162.251.61.239",
       "port": 19999,
@@ -1291,73 +1035,81 @@
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vless] 22ms @Ariston_ch-188ms",
+      "name": "[vless] 22ms [🇨🇦]t.me/ConfigsHub`",
       "protocol": "vless",
-      "server": "198.46.187.31",
-      "port": 52001,
+      "server": "www.speedtest.net",
+      "port": 443,
+      "latency_ms": 22,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 22ms [✅]",
+      "protocol": "ss",
+      "server": "173.249.164.45",
+      "port": 19999,
       "latency_ms": 22,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vmess] 23ms US · VMESS · clashnode · 60502E13",
-      "protocol": "vmess",
-      "server": "38.64.138.196",
-      "port": 1270,
-      "latency_ms": 23,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[vmess] 23ms US 🇺🇸 | @jojo_config | 66919B",
-      "protocol": "vmess",
-      "server": "38.64.138.119",
-      "port": 1270,
-      "latency_ms": 23,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vmess] 23ms [✅] [🇺🇸 US] VMess-tcp | src:0xradikal-all | 101m",
-      "protocol": "vmess",
-      "server": "176.116.32.6",
-      "port": 11371,
-      "latency_ms": 23,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vmess] 23ms US · VMESS · clashmeta · 007EB95B",
-      "protocol": "vmess",
-      "server": "38.64.138.6",
-      "port": 1270,
-      "latency_ms": 23,
-      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
-    },
-    {
-      "name": "[ss] 23ms [✅]",
+      "name": "[ss] 22ms US",
       "protocol": "ss",
-      "server": "38.64.138.135",
+      "server": "139.64.165.174",
       "port": 19999,
-      "latency_ms": 23,
+      "latency_ms": 22,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 23ms 🇺🇸 [298.2ms +/-1ms] 4Kian-d98651045e",
+      "name": "[ss] 22ms SHADOWSOCKS | @PulseConfigs | 782295",
       "protocol": "ss",
-      "server": "38.83.113.52",
+      "server": "76.9.109.81",
       "port": 19999,
-      "latency_ms": 23,
+      "latency_ms": 22,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 23ms [✅] #2",
+      "name": "[ss] 22ms shadowsocks-2213886464",
       "protocol": "ss",
-      "server": "216.106.178.169",
+      "server": "173.249.164.9",
       "port": 19999,
+      "latency_ms": 22,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 22ms SHADOWSOCKS | @PulseConfigs | a859aa",
+      "protocol": "ss",
+      "server": "76.9.109.18",
+      "port": 19999,
+      "latency_ms": 22,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 22ms shadowsocks-2169787311",
+      "protocol": "ss",
+      "server": "92.113.194.9",
+      "port": 19999,
+      "latency_ms": 22,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 22ms 🇺🇸 [305.7ms +/-2ms] shadowsocks-2178649170",
+      "protocol": "ss",
+      "server": "139.64.165.125",
+      "port": 19999,
+      "latency_ms": 22,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 23ms 🇺🇸",
+      "protocol": "vless",
+      "server": "216.106.176.28",
+      "port": 52014,
       "latency_ms": 23,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vmess] 23ms US · VMESS · clashmeta · 499112FA",
+      "name": "[vmess] 23ms ZZ · VMESS · ts-sf-v2ray · 2F94A849",
       "protocol": "vmess",
-      "server": "38.128.66.83",
+      "server": "178.93.212.170",
       "port": 1270,
       "latency_ms": 23,
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
@@ -1365,137 +1117,385 @@
     {
       "name": "[ss] 23ms 🇺🇸 @CAA_V2ray | TS",
       "protocol": "ss",
-      "server": "38.128.66.157",
+      "server": "38.64.138.121",
       "port": 19999,
       "latency_ms": 23,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 23ms 🌀 CYBERPORTAL | White Keys #588 t.me/rjsxrd",
+      "name": "[ss] 23ms shadowsocks-2179486734",
       "protocol": "ss",
-      "server": "162.251.61.5",
+      "server": "38.114.121.35",
       "port": 19999,
       "latency_ms": 23,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 23ms [✅] #3",
-      "protocol": "ss",
-      "server": "149.88.105.194",
-      "port": 19999,
+      "name": "[vmess] 23ms US · VMESS · radikal · 0DF0C112",
+      "protocol": "vmess",
+      "server": "38.128.66.70",
+      "port": 1270,
       "latency_ms": 23,
-      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
-    },
-    {
-      "name": "[vless] 24ms CA · VLESS · clashnode · 02780C14",
-      "protocol": "vless",
-      "server": "155.138.156.13",
-      "port": 8443,
-      "latency_ms": 24,
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[vmess] 24ms ☕️ CNTCafé¹²⁴ • 🇨🇦 Canada",
+      "name": "[vmess] 23ms US · VMESS · radikal · 0E914E91",
       "protocol": "vmess",
-      "server": "134.195.196.211",
-      "port": 18000,
-      "latency_ms": 24,
-      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
+      "server": "38.64.138.173",
+      "port": 1270,
+      "latency_ms": 23,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[ss] 24ms [✅]",
+      "name": "[vmess] 23ms US · VMESS · clashmeta · 0B83879A",
+      "protocol": "vmess",
+      "server": "162.251.61.225",
+      "port": 1270,
+      "latency_ms": 23,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[ss] 23ms shadowsocks-2175252776",
       "protocol": "ss",
-      "server": "162.251.60.117",
+      "server": "92.113.194.18",
       "port": 19999,
-      "latency_ms": 24,
+      "latency_ms": 23,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 24ms SHADOWSOCKS | @PulseConfigs | efb6d0",
+      "name": "[ss] 23ms shadowsocks-2181825019",
       "protocol": "ss",
-      "server": "178.93.212.189",
+      "server": "66.185.30.132",
       "port": 19999,
-      "latency_ms": 24,
+      "latency_ms": 23,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vmess] 24ms CA · VMESS · clashmeta · 004BCB71",
+      "name": "[vmess] 24ms ZZ · VMESS · au1rxx-v2ray · 0471CA6C",
       "protocol": "vmess",
-      "server": "178.93.212.159",
+      "server": "76.9.109.15",
       "port": 11371,
       "latency_ms": 24,
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[vmess] 25ms ☕️ CNTCafé⁶⁸ • 🇨🇦 Canada",
-      "protocol": "vmess",
-      "server": "23.162.200.198",
-      "port": 18000,
-      "latency_ms": 25,
-      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
-    },
-    {
-      "name": "[ss] 25ms hamedp71::🇺🇸",
-      "protocol": "ss",
-      "server": "67.220.73.247",
+      "name": "[vless] 24ms 🇺🇸 USA-Vless-[@BS1388] #125",
+      "protocol": "vless",
+      "server": "5.161.16.83",
       "port": 443,
-      "latency_ms": 25,
+      "latency_ms": 24,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[vmess] 25ms US · VMESS · clashmeta · B02FCC94",
+      "name": "[vless] 24ms 🇺🇸 [390.6ms +/-1ms] vless-2169300458",
+      "protocol": "vless",
+      "server": "5.161.29.23",
+      "port": 443,
+      "latency_ms": 24,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 24ms [6297][US][0][SS][None][ext_raw.githubuserconten",
+      "protocol": "ss",
+      "server": "67.220.73.247",
+      "port": 443,
+      "latency_ms": 24,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 24ms US · VMESS · radikal · 0D29CF91",
       "protocol": "vmess",
-      "server": "67.220.73.211",
+      "server": "67.220.95.24",
+      "port": 1270,
+      "latency_ms": 24,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 24ms telegram",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 2053,
+      "latency_ms": 24,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 24ms shadowsocks-2181825003",
+      "protocol": "ss",
+      "server": "139.64.164.118",
+      "port": 19999,
+      "latency_ms": 24,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 24ms shadowsocks-2174909764",
+      "protocol": "ss",
+      "server": "139.64.164.90",
+      "port": 19999,
+      "latency_ms": 24,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 25ms US · VMESS · radikal · 07928606",
+      "protocol": "vmess",
+      "server": "139.64.165.116",
       "port": 1270,
       "latency_ms": 25,
       "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
     },
     {
-      "name": "[ss] 25ms [✅]",
+      "name": "[ss] 25ms SHADOWSOCKS | @PulseConfigs | 85860a",
       "protocol": "ss",
-      "server": "67.220.73.178",
+      "server": "45.86.51.18",
       "port": 19999,
       "latency_ms": 25,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 25ms 🇺🇸 [280.3ms +/-5ms] @proxy_online_net",
+      "name": "[ss] 25ms 🌀 CYBERPORTAL | White Keys #43 t.me/rjsxrd",
       "protocol": "ss",
-      "server": "216.152.155.199",
+      "server": "38.83.113.67",
       "port": 19999,
       "latency_ms": 25,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 25ms SHADOWSOCKS | @PulseConfigs | e0d787",
+      "name": "[ss] 25ms US",
       "protocol": "ss",
-      "server": "62.169.132.209",
+      "server": "38.128.66.19",
       "port": 19999,
       "latency_ms": 25,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 25ms SHADOWSOCKS | @PulseConfigs | 5e3010",
+      "name": "[vless] 25ms [🇨🇦]t.me/ConfigsHub`",
+      "protocol": "vless",
+      "server": "www.speedtest.net",
+      "port": 2052,
+      "latency_ms": 25,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[vmess] 25ms US · VMESS · radikal · 0D5389DB",
+      "protocol": "vmess",
+      "server": "67.220.73.115",
+      "port": 1270,
+      "latency_ms": 25,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[ss] 25ms 🇺🇸 [309.2ms +/-7ms] 4Sarina-865d789652",
       "protocol": "ss",
-      "server": "40.27.216.63",
+      "server": "66.163.114.236",
       "port": 19999,
       "latency_ms": 25,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 25ms SHADOWSOCKS | @PulseConfigs | c6d4bf",
-      "protocol": "ss",
-      "server": "62.169.132.9",
-      "port": 19999,
+      "name": "[vmess] 25ms ZZ · VMESS · au1rxx-v2ray · 0DCC6020",
+      "protocol": "vmess",
+      "server": "178.93.212.143",
+      "port": 1270,
+      "latency_ms": 25,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 25ms 🇺🇸",
+      "protocol": "vless",
+      "server": "5.161.18.186",
+      "port": 443,
       "latency_ms": 25,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
-      "name": "[ss] 26ms 🇺🇸 US 296",
+      "name": "[vmess] 26ms US 🇺🇸 | @Raydikalx | CD665D",
+      "protocol": "vmess",
+      "server": "38.86.135.183",
+      "port": 1270,
+      "latency_ms": 26,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 26ms [11344][US][0][SS][None][vpn_tehran][2026-11-05]",
       "protocol": "ss",
-      "server": "38.114.121.171",
+      "server": "216.106.178.169",
       "port": 19999,
       "latency_ms": 26,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 26ms US · VMESS · radikal · 1320CAE7",
+      "protocol": "vmess",
+      "server": "38.107.226.17",
+      "port": 1270,
+      "latency_ms": 26,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[vless] 26ms 🇺🇸 USA-Vless-[@BS1388] #144",
+      "protocol": "vless",
+      "server": "198.46.187.31",
+      "port": 52001,
+      "latency_ms": 26,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 27ms 🇺🇸 United States-5117",
+      "protocol": "vmess",
+      "server": "elma.ns.cloudflare.com",
+      "port": 2087,
+      "latency_ms": 27,
+      "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt"
+    },
+    {
+      "name": "[ss] 27ms 🇺🇸",
+      "protocol": "ss",
+      "server": "67.220.95.227",
+      "port": 19999,
+      "latency_ms": 27,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 27ms SHADOWSOCKS | @PulseConfigs | 9b2396",
+      "protocol": "ss",
+      "server": "185.230.230.18",
+      "port": 19999,
+      "latency_ms": 27,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 27ms ☕️ CNTCafé⁷⁰ • 🇺🇸 USA",
+      "protocol": "vless",
+      "server": "47.253.226.114",
+      "port": 443,
+      "latency_ms": 27,
+      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
+    },
+    {
+      "name": "[vmess] 27ms US · VMESS · clashmeta · 499112FA",
+      "protocol": "vmess",
+      "server": "38.128.66.83",
+      "port": 1270,
+      "latency_ms": 27,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 4a4e6c",
+      "protocol": "ss",
+      "server": "185.155.103.9",
+      "port": 19999,
+      "latency_ms": 28,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 28ms ☕️ CNTCafé¹²¹ • 🇺🇸 USA",
+      "protocol": "vmess",
+      "server": "67.220.85.46",
+      "port": 18000,
+      "latency_ms": 28,
+      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
+    },
+    {
+      "name": "[vless] 29ms 🇺🇸",
+      "protocol": "vless",
+      "server": "154.40.137.87",
+      "port": 443,
+      "latency_ms": 29,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vmess] 29ms US 🇺🇸 | @Raydikalx | 2763E1",
+      "protocol": "vmess",
+      "server": "173.232.186.24",
+      "port": 11371,
+      "latency_ms": 29,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 29ms SHADOWSOCKS | @PulseConfigs | 55169c",
+      "protocol": "ss",
+      "server": "185.155.103.209",
+      "port": 19999,
+      "latency_ms": 29,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 29ms 🇪🇺 AetrisVPN t.me/rjsxrd",
+      "protocol": "ss",
+      "server": "167.17.69.214",
+      "port": 19999,
+      "latency_ms": 29,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 29ms 🇺🇸",
+      "protocol": "ss",
+      "server": "142.202.48.28",
+      "port": 19999,
+      "latency_ms": 29,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 29ms ☕️ CNTCafé¹¹⁸ • 🇺🇸 USA",
+      "protocol": "ss",
+      "server": "198.98.53.130",
+      "port": 443,
+      "latency_ms": 29,
+      "source": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs"
+    },
+    {
+      "name": "[vmess] 29ms US · VMESS · clashmeta · 0054D054",
+      "protocol": "vmess",
+      "server": "68.67.199.251",
+      "port": 1270,
+      "latency_ms": 29,
+      "source": "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt"
+    },
+    {
+      "name": "[ss] 29ms shadowsocks-2174233272",
+      "protocol": "ss",
+      "server": "68.67.199.126",
+      "port": 19999,
+      "latency_ms": 29,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 29ms 🇺🇸 Rose | 🇺🇸 US | SS | 394",
+      "protocol": "ss",
+      "server": "67.220.85.84",
+      "port": 19999,
+      "latency_ms": 29,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 29ms SHADOWSOCKS | @PulseConfigs | b09e30",
+      "protocol": "ss",
+      "server": "38.22.17.129",
+      "port": 19999,
+      "latency_ms": 29,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 30ms [✅]",
+      "protocol": "ss",
+      "server": "67.220.85.240",
+      "port": 19999,
+      "latency_ms": 30,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[ss] 30ms 🇺🇸",
+      "protocol": "ss",
+      "server": "15.204.247.244",
+      "port": 4444,
+      "latency_ms": 30,
+      "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
+    },
+    {
+      "name": "[vless] 30ms 🇺🇸",
+      "protocol": "vless",
+      "server": "34.31.250.243",
+      "port": 49202,
+      "latency_ms": 30,
       "source": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/lite.txt"
     },
     {
