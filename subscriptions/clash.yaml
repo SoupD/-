@@ -1,5 +1,5 @@
 # 免费节点订阅（Clash / Mihomo）— 由 GitHub Actions 自动生成
-# 生成时间（UTC）：2026-12-27 08:55:50
+# 生成时间（UTC）：2026-12-28 09:53:48
 # 注意：节点来自公开免费源，TCP 测速不保证 YouTube/TikTok 解锁；勿登录重要账号。
 mixed-port: 7890
 allow-lan: false
@@ -7,205 +7,64 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-  - name: "[vmess] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-    type: vmess
-    server: "172.67.179.199"
+  - name: "[ss] 1ms US-113 US_1735 1.3MB/s M003-260806 [b68d4fffdcc4"
+    type: ss
+    server: "67.220.95.127"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 1ms @Hope_Net-join-us-on-Telegram"
+    type: vless
+    server: "151.101.2.133"
+    port: 80
+    uuid: "efd25cc8-2e64-49c3-8e0f-9ac758d5a0e3"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Join--HAJIMAMADVPN?ed=80"
+      headers:
+        Host: "snappfood.com"
+  - name: "[ss] 1ms 29🍀@oneclickvpnkeys"
+    type: ss
+    server: "63.141.128.209"
     port: 443
-    uuid: "edbb1059-1633-4271-b66e-ed4fba47a1bf"
+    cipher: "vӾ;}u{4ןǾm"
+    password: "{m:Ƿ"
+    udp: true
+  - name: "[vmess] 2ms US · VMESS · radikal · 29940C8D"
+    type: vmess
+    server: "38.107.226.5"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "linde06.indiavideo.sbs"
-    network: ws
-    ws-opts:
-      path: "/linkws"
-      headers:
-        Host: "linde06.indiavideo.sbs"
-  - name: "[trojan] 6ms [🇨🇦]t.me/ConfigsHub`"
-    type: trojan
-    server: "104.21.58.135"
-    port: 443
-    password: "89c1aea7-4d0d-4013-b663-0f94a3e6bdbd"
-    udp: true
-    sni: "sanjose01.818185.xyz"
-    network: ws
-    ws-opts:
-      path: "/T5yZBrY2Qkg2cThJQeJb"
-      headers:
-        Host: "sanjose01.818185.xyz"
-  - name: "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
+    servername: "xmfhlpy.com"
+  - name: "[vless] 2ms US · VLESS · clashnode · 005F1F2C"
     type: vless
-    server: "185.133.35.242"
+    server: "100.62.176.71"
     port: 443
-    uuid: "06e4425e-a8cb-4b63-929f-2105604ab0a9"
+    uuid: "61d7b154-0477-475c-9a3c-bb5947ffad55"
     udp: true
     tls: true
-    servername: "vb.ylks0033.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/?ed=2560"
-      headers:
-        Host: "vb.ylks0033.dpdns.org"
-  - name: "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-    type: vless
-    server: "104.16.209.110"
-    port: 443
-    uuid: "10d9df89-9a20-4110-9711-bca119490ee9"
-    udp: true
-    tls: true
-    servername: "masaleini.mahsaamini.dpdns.org"
-    client-fingerprint: "random"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "masaleini.mahsaamini.dpdns.org"
-  - name: "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-    type: vless
-    server: "172.67.204.84"
-    port: 2053
-    uuid: "99333609-167f-4750-ab63-34cfa27c723a"
-    udp: true
-    tls: true
-    servername: "all18.kikforwindows.com"
-    network: ws
-    ws-opts:
-      path: "/containers/de"
-      headers:
-        Host: "all18.kikforwindows.com"
-  - name: "[vless] 6ms @Hope_Net-join-us-on-Telegram"
-    type: vless
-    server: "154.92.9.1"
-    port: 443
-    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
-    udp: true
-    tls: true
-    servername: "digitalscientificresearchgroup.ir"
-    network: ws
-    ws-opts:
-      path: "/Telegram@V2ray_Alpha"
-      headers:
-        Host: "digitalscientificresearchgroup.ir"
-  - name: "[vless] 6ms 29🍀@oneclickvpnkeys"
-    type: vless
-    server: "63.141.128.209"
-    port: 443
-    uuid: "55520747-311e-4015-83ce-be46e2060ce3"
-    udp: true
-    tls: true
-    servername: "vb.bgm2024.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ss.vs2024.us.kgflow=-udp443"
-      headers:
-        Host: "vb.bgm2024.dpdns.org"
-  - name: "[vless] 6ms [🇺🇸]t.me/ConfigsHub`"
-    type: vless
-    server: "205.233.181.174"
-    port: 443
-    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
-    udp: true
-    tls: true
-    servername: "digitalscientificresearchgroup.ir"
-    network: ws
-    ws-opts:
-      path: "/Telegram@V2ray_Alpha"
-      headers:
-        Host: "digitalscientificresearchgroup.ir"
-  - name: "[vless] 6ms @V2ray1_Ng"
-    type: vless
-    server: "66.179.48.46"
-    port: 443
-    uuid: "a3c075ab-51cd-4947-e8a4-aad55e19bec2"
-    udp: true
-    tls: true
-    servername: "hy2.xiaozi.cc.ua"
+    servername: "aws26-31bb.ir-learn.com"
     client-fingerprint: "chrome"
     network: ws
     ws-opts:
-      path: "/lzjjj"
-      headers:
-        Host: "hy2.xiaozi.cc.ua"
-  - name: "[vless] 6ms @Hope_Net-join-us-on-Telegram`"
-    type: vless
-    server: "173.245.59.100"
-    port: 2095
-    uuid: "f87a5cb2-8ab9-40a2-f90e-a87bbd2933e4"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam?ed=2048"
-      headers:
-        Host: "www.speedtest.net.isv.spEedtest5.sOckschanGert.ir."
-  - name: "[vless] 6ms @Hope_Net-join-us-on-Telegram` #2"
-    type: vless
-    server: "154.92.9.176"
-    port: 443
-    uuid: "ec8a65ad-aafc-4095-9b8c-ea10890ca629"
+      path: "/Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g"
+  - name: "[vmess] 2ms US · VMESS · radikal · 2E3234C9"
+    type: vmess
+    server: "142.202.49.105"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
-    servername: "rakhsh.4972616e.xyz"
-    network: ws
-    ws-opts:
-      path: "/Javid-SHAH-KingRezaPahlavi/?ed=2560flow=-udp443flow=-udp443flow=-udp443"
-      headers:
-        Host: "rakhsh.4972616e.xyz"
-  - name: "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
-    type: vless
-    server: "172.67.204.75"
-    port: 443
-    uuid: "89c1aea7-4d0d-4013-b663-0f94a3e6bdbd"
-    udp: true
-    tls: true
-    servername: "sanjose-dy.818185.xyz"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/oLdow5owANhO1cThJQeJb"
-      headers:
-        Host: "sanjose-dy.818185.xyz"
-  - name: "[vless] 6ms [🇨🇦]t.me/ConfigsHub` #2"
-    type: vless
-    server: "188.114.96.1"
-    port: 443
-    uuid: "4bdab609-92da-4c23-b993-bbcb8caf2b03"
-    udp: true
-    tls: true
-    servername: "r9ihm85sq4egopelgbfjgeigbox2dd4ljfouocj8eewswjghmtfuhrdl1agzy7s.2mievr34.workers.Dev"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "r9ihm85sq4egopelgbfjgeigbox2dd4ljfouocj8eewswjghmtfuhrdl1agzy7s.2mievr34.workers.Dev"
-  - name: "[vless] 6ms @Hope_Net-join-us-on-Telegram #2"
-    type: vless
-    server: "154.92.9.151"
-    port: 443
-    uuid: "ec8a65ad-aafc-4095-9b8c-ea10890ca629"
-    udp: true
-    tls: true
-    servername: "rakhsh.4972616e.xyz"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "rakhsh.4972616e.xyz"
-  - name: "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-    type: vless
-    server: "104.27.125.158"
-    port: 443
-    uuid: "1e5599e3-325c-49fa-a6c7-675e314a0d99"
-    udp: true
-    tls: true
-    servername: "in4s.pqvip.top"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "in4s.pqvip.top"
-  - name: "[vmess] 7ms telegram 🍀 DailyV2ry"
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 2ms telegram 🍀 DailyV2ry"
     type: vmess
     server: "172.67.183.220"
     port: 443
@@ -220,32 +79,100 @@ proxies:
       path: "/linkws"
       headers:
         Host: "jahfkjha.cfd"
-  - name: "[vless] 7ms ZZ · VLESS · au1rxx-v2ray · 1091F2F8"
-    type: vless
-    server: "104.17.70.206"
-    port: 8443
-    uuid: "bb92a111-892e-48a9-ab64-18e263edd643"
+  - name: "[vmess] 2ms US-047 US_2006 1.1MB/s B007-260618 [ea614aea86ba"
+    type: vmess
+    server: "185.230.230.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
-    servername: "freenettunneling.sahanwickraramasinghe.tech"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "freenettunneling.sahanwickraramasinghe.tech"
-  - name: "[trojan] 7ms [🇨🇦]t.me/ConfigsHub`"
-    type: trojan
-    server: "172.67.204.22"
-    port: 443
-    password: "4d04b30c-ef7b-4a07-8f9e-f581ec171f8a"
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 2ms US · VMESS · radikal · 239C0193"
+    type: vmess
+    server: "45.86.51.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    sni: "US7-08.890602.xyZ"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: vmess
+    server: "172.67.179.199"
+    port: 443
+    uuid: "edbb1059-1633-4271-b66e-ed4fba47a1bf"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "linde06.indiavideo.sbs"
     network: ws
     ws-opts:
-      path: "/Zseq8mE8wMzbGFtV"
+      path: "/linkws"
       headers:
-        Host: "us7-08.890602.xyz"
-  - name: "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+        Host: "linde06.indiavideo.sbs"
+  - name: "[vmess] 2ms US · VMESS · radikal · 25DDBD63"
+    type: vmess
+    server: "142.202.49.106"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 2ms ZZ · VLESS · au1rxx-v2ray · 048FF4D9"
+    type: vless
+    server: "104.21.33.59"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "[trojan] 2ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
+    type: trojan
+    server: "141.101.121.163"
+    port: 2053
+    password: "c65dbe85-354d-4892-909d-2b288830ee37"
+    udp: true
+    sni: "1744156312.speed.baxsab.china.nicchina.pp.ua"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "m3u8"
+  - name: "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: vless
+    server: "162.159.10.162"
+    port: 2086
+    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Telegram@mtmvpn"
+      headers:
+        Host: "5-55sfjslf.ifenxiang.cfd"
+  - name: "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
+    type: vless
+    server: "185.133.35.242"
+    port: 443
+    uuid: "06e4425e-a8cb-4b63-929f-2105604ab0a9"
+    udp: true
+    tls: true
+    servername: "vb.ylks0033.dpdns.org"
+    network: ws
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "vb.ylks0033.dpdns.org"
+  - name: "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
     type: vless
     server: "185.16.110.111"
     port: 443
@@ -258,7 +185,659 @@ proxies:
       path: "/?ed=2560"
       headers:
         Host: "vb.ylks0033.dpdns.org"
-  - name: "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+  - name: "[ss] 2ms 🇺🇸 美国 (United States) 212 - xiaohe"
+    type: ss
+    server: "216.106.176.197"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 2ms ZZ · VMESS · clashstair · D4C19940"
+    type: vmess
+    server: "38.86.135.39"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+    type: vless
+    server: "151.101.64.155"
+    port: 80
+    uuid: "71f8991c-e1a8-46fc-8fb2-b04367f831c1"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/-LiV2ry@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6?ed=2048"
+      headers:
+        Host: "irancell.net."
+  - name: "[ss] 2ms 🇺🇸 美国 (United States) 86 - xiaohe"
+    type: ss
+    server: "216.106.176.109"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 2ms 🇺🇸 [303.5ms +/-7ms] 4Mohsen-613ca8bb1e"
+    type: ss
+    server: "45.86.51.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram`"
+    type: vless
+    server: "172.66.44.126"
+    port: 443
+    uuid: "8757944c-6128-4959-a982-7d336a51e2a3"
+    udp: true
+    tls: true
+    servername: "bESTIivpn.paGEs.dEV"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "bestiivpn.pages.dev"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram"
+    type: vless
+    server: "151.101.2.165"
+    port: 80
+    uuid: "d0e46bca-5f5b-4b10-82e9-2a6bef1e9f1b"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Channel----MTMVPN----MTMVPN---MTMVPN---MTMVPN---MTMVPN----PROXY_MTM----PROXY_MTM----PROXY_MTM---MTMVPN---MTMVPN---MTMVPN?ed=2048"
+      headers:
+        Host: "mt.acvs.ir"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram` #2"
+    type: vless
+    server: "154.83.2.61"
+    port: 8443
+    uuid: "d6b8011a-c725-435a-9fec-bf6d3530392c"
+    udp: true
+    tls: true
+    servername: "vlee.amclubs.rr.nu"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vlee.amclubs.rr.nu"
+  - name: "[vless] 2ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "172.67.200.11"
+    port: 443
+    uuid: "d67cfeaf-b277-44ac-ab99-9dd02a7c5299"
+    udp: true
+    tls: true
+    servername: "Hu9L7.890606.XyZ"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/jAcfFDEOj85lz42MdhsCLV"
+      headers:
+        Host: "Hu9L7.890606.XyZ"
+  - name: "[ss] 2ms shadowsocks-2179486741"
+    type: ss
+    server: "172.111.38.61"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 2ms 29🍀@oneclickvpnkeys"
+    type: vless
+    server: "63.141.128.209"
+    port: 443
+    uuid: "55520747-311e-4015-83ce-be46e2060ce3"
+    udp: true
+    tls: true
+    servername: "vb.bgm2024.dpdns.org"
+    network: ws
+    ws-opts:
+      path: "/ss.vs2024.us.kgflow=-udp443"
+      headers:
+        Host: "vb.bgm2024.dpdns.org"
+  - name: "[vless] 2ms [🇺🇸]t.me/ConfigsHub`"
+    type: vless
+    server: "205.233.181.174"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    tls: true
+    servername: "digitalscientificresearchgroup.ir"
+    network: ws
+    ws-opts:
+      path: "/Telegram@V2ray_Alpha"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 2ms [🇺🇸]t.me/ConfigsHub` #2"
+    type: vless
+    server: "199.34.228.162"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    tls: true
+    servername: "digitalscientificresearchgroup.ir"
+    network: ws
+    ws-opts:
+      path: "/Telegram@V2ray_Alpha"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #2"
+    type: vless
+    server: "151.101.128.155"
+    port: 80
+    uuid: "ffffa97f-516f-4df9-a951-deee216d7988"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vipfast_7.com"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram` #3"
+    type: vless
+    server: "151.101.130.228"
+    port: 80
+    uuid: "0f38c3a9-e0c0-47ba-c619-0f16933f1d18"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/olem/ws?ed=1024"
+      headers:
+        Host: "foffmelo.com"
+  - name: "[vless] 2ms telegram"
+    type: vless
+    server: "104.17.147.22"
+    port: 2053
+    uuid: "288aa4ff-4484-4c58-8258-b79b0374c1ce"
+    udp: true
+    tls: true
+    servername: "netpie.ddns-ip.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Telegram-NetPie?ed=512"
+      headers:
+        Host: "netpie.ddns-ip.net"
+  - name: "[vless] 2ms telegram #2"
+    type: vless
+    server: "104.17.199.61"
+    port: 443
+    uuid: "41e606c4-c9bb-42a3-9601-55e9ff6f706a"
+    udp: true
+    tls: true
+    servername: "calm-bonus-748d.jixosey717.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "calm-bonus-748d.jixosey717.workers.dev"
+  - name: "[vless] 2ms @V2ray1_Ng"
+    type: vless
+    server: "66.179.48.46"
+    port: 443
+    uuid: "a3c075ab-51cd-4947-e8a4-aad55e19bec2"
+    udp: true
+    tls: true
+    servername: "hy2.xiaozi.cc.ua"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/lzjjj"
+      headers:
+        Host: "hy2.xiaozi.cc.ua"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #3"
+    type: vless
+    server: "104.26.15.85"
+    port: 8080
+    uuid: "0eb83f3e-7b95-427a-8952-abedfca1869f"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "QW.VU6d72nt9y.zULaiR.orG."
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #4"
+    type: vless
+    server: "185.148.104.13"
+    port: 80
+    uuid: "12595a4f-6dfb-481a-90ad-feb483e88f2d"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@vistav2ray---@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vist"
+      headers:
+        Host: "vista.elmahstyle.kavehsanaatco.site."
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram` #4"
+    type: vless
+    server: "173.245.59.100"
+    port: 2095
+    uuid: "f87a5cb2-8ab9-40a2-f90e-a87bbd2933e4"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam----@XpnTeam?ed=2048"
+      headers:
+        Host: "www.speedtest.net.isv.spEedtest5.sOckschanGert.ir."
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #5"
+    type: vless
+    server: "151.101.0.155"
+    port: 80
+    uuid: "84f93722-ced5-4447-bd0e-74c3658227b1"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Channel----MTMVPN----MTMVPN---MTMVPN---MTMVPN---MTMVPN----PROXY_MTM----PROXY_MTM----PROXY_MTM---MTMVPN---MTMVPN---MTMVPN?ed=2048"
+      headers:
+        Host: "mt.acvs.ir"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram` #5"
+    type: vless
+    server: "154.92.9.176"
+    port: 443
+    uuid: "ec8a65ad-aafc-4095-9b8c-ea10890ca629"
+    udp: true
+    tls: true
+    servername: "rakhsh.4972616e.xyz"
+    network: ws
+    ws-opts:
+      path: "/Javid-SHAH-KingRezaPahlavi/?ed=2560flow=-udp443flow=-udp443flow=-udp443"
+      headers:
+        Host: "rakhsh.4972616e.xyz"
+  - name: "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #2"
+    type: vless
+    server: "172.67.204.75"
+    port: 443
+    uuid: "89c1aea7-4d0d-4013-b663-0f94a3e6bdbd"
+    udp: true
+    tls: true
+    servername: "sanjose-dy.818185.xyz"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/oLdow5owANhO1cThJQeJb"
+      headers:
+        Host: "sanjose-dy.818185.xyz"
+  - name: "[vmess] 2ms ☕️ CNTCafé¹²⁷ • 🇺🇸 USA"
+    type: vmess
+    server: "67.220.95.3"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "aes-128-gcm"
+    udp: true
+  - name: "[vless] 2ms [🏁]t.me/ConfigsHub`"
+    type: vless
+    server: "154.92.9.2"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    tls: true
+    servername: "digitalscientificresearchgroup.ir"
+    network: ws
+    ws-opts:
+      path: "/Telegram@V2ray_Alpha"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #3"
+    type: vless
+    server: "188.114.96.1"
+    port: 443
+    uuid: "4bdab609-92da-4c23-b993-bbcb8caf2b03"
+    udp: true
+    tls: true
+    servername: "r9ihm85sq4egopelgbfjgeigbox2dd4ljfouocj8eewswjghmtfuhrdl1agzy7s.2mievr34.workers.Dev"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "r9ihm85sq4egopelgbfjgeigbox2dd4ljfouocj8eewswjghmtfuhrdl1agzy7s.2mievr34.workers.Dev"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #6"
+    type: vless
+    server: "154.92.9.151"
+    port: 443
+    uuid: "ec8a65ad-aafc-4095-9b8c-ea10890ca629"
+    udp: true
+    tls: true
+    servername: "rakhsh.4972616e.xyz"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "rakhsh.4972616e.xyz"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #7"
+    type: vless
+    server: "209.208.227.239"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #8"
+    type: vless
+    server: "104.17.147.22"
+    port: 8880
+    uuid: "e716c78a-c031-4ee4-b32a-25d6475ed1f1"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "join.VPNCUSTOMIZE.iran.ir.arvancloud.ir.nett.ddns-ip.net."
+  - name: "[vless] 2ms @meli_proxyy"
+    type: vless
+    server: "162.159.1.33"
+    port: 443
+    uuid: "15298f41-e80b-463a-b85b-0c903258a1c8"
+    udp: true
+    tls: true
+    servername: "cr7.medicaltreatment.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cr7.medicaltreatment.ir"
+  - name: "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #4"
+    type: vless
+    server: "172.67.161.104"
+    port: 443
+    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
+    udp: true
+    tls: true
+    servername: "5-55sfjslf.ifenxiang.cfd"
+    client-fingerprint: "random"
+    network: ws
+    ws-opts:
+      path: "/?ed=#TELEGRAM-MARAMBASHI_MARAMBASHI?ed=512"
+      headers:
+        Host: "5-55sfjslf.ifenxiang.cfd"
+  - name: "[vless] 2ms [🏁]t.me/ConfigsHub` #2"
+    type: vless
+    server: "45.131.5.253"
+    port: 80
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "Telegram🇨🇳@WangCai2/?ed=2560"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #5"
+    type: vless
+    server: "151.101.64.155"
+    port: 80
+    uuid: "82d6a4ae-cd34-4734-a499-22d742e0561c"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/-LiV2ry@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6?ed=2048"
+      headers:
+        Host: "irancell.net."
+  - name: "[vless] 2ms [🇺🇸]t.me/ConfigsHub` #3"
+    type: vless
+    server: "151.101.3.8"
+    port: 80
+    uuid: "0361c535-81aa-4f2e-b3ff-9f49c30eb03f"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@vistav2ray---@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray?ed=2048"
+      headers:
+        Host: "onlineshoppardis.com"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #9"
+    type: vless
+    server: "199.34.228.67"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    tls: true
+    servername: "digitalscientificresearchgroup.ir"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram` #6"
+    type: vless
+    server: "104.26.14.16"
+    port: 2096
+    uuid: "35fff34b-37f5-41fd-8252-aeef568b4684"
+    udp: true
+    tls: true
+    servername: "rEDzOnE.MirAcLehEaRTbIt.ICu"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/2096/@V2RayyNGVpn"
+      headers:
+        Host: "rEDzOnE.MirAcLehEaRTbIt.ICu"
+  - name: "[vless] 2ms @Hope_Net-join-us-on-Telegram #10"
+    type: vless
+    server: "104.26.14.85"
+    port: 8080
+    uuid: "0eb83f3e-7b95-427a-8952-abedfca1869f"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "QW.VU6d72nt9y.zULaiR.orG."
+  - name: "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+    type: vless
+    server: "162.159.153.2"
+    port: 443
+    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
+    udp: true
+    tls: true
+    servername: "5-55sfjslf.ifenxiang.cfd"
+    client-fingerprint: "random"
+    network: ws
+    ws-opts:
+      path: "/Telegram@proxy_mtm/?ed=2560"
+      headers:
+        Host: "5-55sfjslf.ifenxiang.cfd"
+  - name: "[vless] 2ms 🇺🇸 美国 (United States) 30 - xiaohe"
+    type: vless
+    server: "5.161.29.23"
+    port: 443
+    uuid: "cdb5ab76-8610-45d9-b22d-dbb351e2b135"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.python.org"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk"
+      short-id: "f79125b987dc2e81"
+  - name: "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
+    type: vless
+    server: "104.27.125.158"
+    port: 443
+    uuid: "1e5599e3-325c-49fa-a6c7-675e314a0d99"
+    udp: true
+    tls: true
+    servername: "in4s.pqvip.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "in4s.pqvip.top"
+  - name: "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 9b2396"
+    type: ss
+    server: "185.230.230.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
+    type: vless
+    server: "162.159.153.2"
+    port: 443
+    uuid: "d6b8011a-c725-435a-9fec-bf6d3530392c"
+    udp: true
+    tls: true
+    servername: "vlee.amclubs.nyc.mn"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/Telegram@V2ray_Alpha/?ed=2560"
+      headers:
+        Host: "vlee.amclubs.nyc.mn"
+  - name: "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5"
+    type: vless
+    server: "104.17.147.22"
+    port: 8443
+    uuid: "838f5273-5d2d-4630-a0f5-9cc8e4aef4d6"
+    udp: true
+    tls: true
+    servername: "MdLoXlYg.rIcKtMoUsE.InFo"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "MdLoXlYg.rIcKtMoUsE.InFo"
+  - name: "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+    type: ss
+    server: "151.101.64.155"
+    port: 80
+    cipher: "W\\Z"
+    password: "}ϼ}oN7W5"
+    udp: true
+  - name: "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+    type: ss
+    server: "45.67.215.117"
+    port: 443
+    cipher: "vӾ;}u{4ןǾm"
+    password: "{m:Ƿ"
+    udp: true
+  - name: "[ss] 2ms @Hope_Net-join-us-on-Telegram"
+    type: ss
+    server: "172.67.187.18"
+    port: 2087
+    cipher: "{"
+    password: "kM{5_x߇"
+    udp: true
+  - name: "[ss] 2ms US-050 US_901 855KB/s B007-260618 [a05469d95d63]"
+    type: ss
+    server: "142.202.49.80"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 2ms shadowsocks-2174909831"
+    type: ss
+    server: "38.107.226.37"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 2ms 🇺🇸 [289.1ms +/-2ms] 4Mohsen-79eeb7a5e6"
+    type: ss
+    server: "45.86.51.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 2ms 🇺🇸"
+    type: ss
+    server: "142.202.49.107"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 2ms 🇺🇸 美国 (United States) 88 - xiaohe"
+    type: ss
+    server: "38.107.226.140"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 2ms US-003 US_1721 874KB/s B007-260618 [494325c624e2"
+    type: ss
+    server: "38.86.135.35"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 3ms US · VMESS · clashnode · 2E5E6016"
+    type: vmess
+    server: "142.202.49.69"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 3ms US · VMESS · radikal · 1320CAE7"
+    type: vmess
+    server: "38.107.226.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[trojan] 3ms [🇨🇦]t.me/ConfigsHub`"
+    type: trojan
+    server: "104.21.58.135"
+    port: 443
+    password: "89c1aea7-4d0d-4013-b663-0f94a3e6bdbd"
+    udp: true
+    sni: "sanjose01.818185.xyz"
+    network: ws
+    ws-opts:
+      path: "/T5yZBrY2Qkg2cThJQeJb"
+      headers:
+        Host: "sanjose01.818185.xyz"
+  - name: "[trojan] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: trojan
+    server: "172.67.200.238"
+    port: 443
+    password: "2fec7227-9abe-46f2-af18-78302b836c45"
+    udp: true
+    sni: "3s.890689.xyz"
+    network: ws
+    ws-opts:
+      path: "/XjTi1NYwi9A2bckpqdDoAgkondVWl"
+      headers:
+        Host: "3s.890689.xyz"
+  - name: "[ss] 3ms 🇺🇸"
+    type: ss
+    server: "23.154.136.104"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 3ms US-062 美国_1227193555"
+    type: vless
+    server: "5.161.16.83"
+    port: 443
+    uuid: "d2147855-9cea-445e-9e04-16e29f5cdbdb"
+    udp: true
+    tls: true
+    servername: "www.oracle.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4"
+      short-id: "bec997b2f7"
+  - name: "[ss] 3ms US-032 US(AzadNet.t.me)"
+    type: ss
+    server: "67.220.95.227"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
     type: vless
     server: "104.18.41.190"
     port: 8443
@@ -272,7 +851,41 @@ proxies:
       path: "/?ed=2560"
       headers:
         Host: "5-55sfjslf.ifenxiang.cfd"
-  - name: "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+  - name: "[ss] 3ms 🇺🇸 United States · Washington · bbcc6940"
+    type: ss
+    server: "172.111.38.151"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+    type: vless
+    server: "104.16.209.110"
+    port: 443
+    uuid: "10d9df89-9a20-4110-9711-bca119490ee9"
+    udp: true
+    tls: true
+    servername: "masaleini.mahsaamini.dpdns.org"
+    client-fingerprint: "random"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "masaleini.mahsaamini.dpdns.org"
+  - name: "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
+    type: vless
+    server: "172.67.204.84"
+    port: 2053
+    uuid: "99333609-167f-4750-ab63-34cfa27c723a"
+    udp: true
+    tls: true
+    servername: "all18.kikforwindows.com"
+    network: ws
+    ws-opts:
+      path: "/containers/de"
+      headers:
+        Host: "all18.kikforwindows.com"
+  - name: "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
     type: vless
     server: "45.67.215.117"
     port: 443
@@ -282,18 +895,14 @@ proxies:
     network: ws
     ws-opts:
       path: "/"
-  - name: "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-    type: vless
-    server: "188.114.96.3"
-    port: 8080
-    uuid: "08c41e17-9d1c-4d4a-9edc-242d3d71c1ac"
+  - name: "[ss] 3ms [10568][US][0][SS][None][ext_raw.githubuserconte"
+    type: ss
+    server: "23.154.136.130"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    network: ws
-    ws-opts:
-      path: "/z5lsHF5zQrd1rJDr"
-      headers:
-        Host: "order.fortgift.ir"
-  - name: "[vless] 7ms @Hope_Net-join-us-on-Telegram"
+  - name: "[vless] 3ms @Hope_Net-join-us-on-Telegram"
     type: vless
     server: "172.67.187.18"
     port: 2087
@@ -308,132 +917,19 @@ proxies:
       path: "/prx11"
       headers:
         Host: "panel.proxystore11.news"
-  - name: "[vless] 7ms @Hope_Net-join-us-on-Telegram`"
+  - name: "[vless] 3ms ☕️ CNTCafé⁶⁹ • 🇺🇸 USA"
     type: vless
-    server: "154.83.2.61"
-    port: 8443
-    uuid: "d6b8011a-c725-435a-9fec-bf6d3530392c"
-    udp: true
-    tls: true
-    servername: "vlee.amclubs.rr.nu"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vlee.amclubs.rr.nu"
-  - name: "[vless] 7ms [🇺🇸]t.me/ConfigsHub`"
-    type: vless
-    server: "199.34.228.162"
+    server: "47.253.226.114"
     port: 443
-    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
     udp: true
+    flow: "xtls-rprx-vision"
     tls: true
-    servername: "digitalscientificresearchgroup.ir"
-    network: ws
-    ws-opts:
-      path: "/Telegram@V2ray_Alpha"
-      headers:
-        Host: "digitalscientificresearchgroup.ir"
-  - name: "[vless] 7ms telegram"
-    type: vless
-    server: "104.17.147.22"
-    port: 2053
-    uuid: "288aa4ff-4484-4c58-8258-b79b0374c1ce"
-    udp: true
-    tls: true
-    servername: "netpie.ddns-ip.net"
+    servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/Telegram-NetPie?ed=512"
-      headers:
-        Host: "netpie.ddns-ip.net"
-  - name: "[vless] 7ms telegram #2"
-    type: vless
-    server: "104.17.199.61"
-    port: 443
-    uuid: "41e606c4-c9bb-42a3-9601-55e9ff6f706a"
-    udp: true
-    tls: true
-    servername: "calm-bonus-748d.jixosey717.workers.dev"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "calm-bonus-748d.jixosey717.workers.dev"
-  - name: "[vless] 7ms @Hope_Net-join-us-on-Telegram #2"
-    type: vless
-    server: "104.26.15.85"
-    port: 8080
-    uuid: "0eb83f3e-7b95-427a-8952-abedfca1869f"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "QW.VU6d72nt9y.zULaiR.orG."
-  - name: "[vless] 7ms @Hope_Net-join-us-on-Telegram #3"
-    type: vless
-    server: "185.148.104.13"
-    port: 80
-    uuid: "12595a4f-6dfb-481a-90ad-feb483e88f2d"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/@vistav2ray---@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vist"
-      headers:
-        Host: "vista.elmahstyle.kavehsanaatco.site."
-  - name: "[vless] 7ms [🏁]t.me/ConfigsHub`"
-    type: vless
-    server: "154.92.9.2"
-    port: 443
-    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
-    udp: true
-    tls: true
-    servername: "digitalscientificresearchgroup.ir"
-    network: ws
-    ws-opts:
-      path: "/Telegram@V2ray_Alpha"
-      headers:
-        Host: "digitalscientificresearchgroup.ir"
-  - name: "[vless] 7ms @Hope_Net-join-us-on-Telegram #4"
-    type: vless
-    server: "209.208.227.239"
-    port: 443
-    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "digitalscientificresearchgroup.ir"
-  - name: "[vless] 7ms @Hope_Net-join-us-on-Telegram #5"
-    type: vless
-    server: "104.17.147.22"
-    port: 8880
-    uuid: "e716c78a-c031-4ee4-b32a-25d6475ed1f1"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "join.VPNCUSTOMIZE.iran.ir.arvancloud.ir.nett.ddns-ip.net."
-  - name: "[vless] 7ms @meli_proxyy"
-    type: vless
-    server: "162.159.1.33"
-    port: 443
-    uuid: "15298f41-e80b-463a-b85b-0c903258a1c8"
-    udp: true
-    tls: true
-    servername: "cr7.medicaltreatment.ir"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "cr7.medicaltreatment.ir"
-  - name: "[vless] 7ms @meli_proxyy`"
+    reality-opts:
+      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+  - name: "[vless] 3ms @meli_proxyy`"
     type: vless
     server: "104.21.73.239"
     port: 443
@@ -447,117 +943,37 @@ proxies:
       path: "/Telegram@AstroVPN_Official"
       headers:
         Host: "digitalscientificresearchgroup.ir"
-  - name: "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
+  - name: "[vless] 3ms @Ariston_ch-242ms"
     type: vless
-    server: "172.67.161.104"
+    server: "140.174.186.5"
     port: 443
-    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
+    uuid: "80183e62-bbbf-44bc-bf61-b668f0e4bbb4"
     udp: true
     tls: true
-    servername: "5-55sfjslf.ifenxiang.cfd"
-    client-fingerprint: "random"
-    network: ws
-    ws-opts:
-      path: "/?ed=#TELEGRAM-MARAMBASHI_MARAMBASHI?ed=512"
-      headers:
-        Host: "5-55sfjslf.ifenxiang.cfd"
-  - name: "[vless] 7ms [🏁]t.me/ConfigsHub` #2"
-    type: vless
-    server: "45.131.5.253"
-    port: 80
-    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "Telegram🇨🇳@WangCai2/?ed=2560"
-      headers:
-        Host: "digitalscientificresearchgroup.ir"
-  - name: "[vless] 7ms @Hope_Net-join-us-on-Telegram #6"
-    type: vless
-    server: "104.26.14.85"
-    port: 8080
-    uuid: "0eb83f3e-7b95-427a-8952-abedfca1869f"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "QW.VU6d72nt9y.zULaiR.orG."
-  - name: "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-    type: vless
-    server: "162.159.153.2"
-    port: 443
-    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
-    udp: true
-    tls: true
-    servername: "5-55sfjslf.ifenxiang.cfd"
-    client-fingerprint: "random"
-    network: ws
-    ws-opts:
-      path: "/Telegram@proxy_mtm/?ed=2560"
-      headers:
-        Host: "5-55sfjslf.ifenxiang.cfd"
-  - name: "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
-    type: vless
-    server: "162.159.153.2"
-    port: 443
-    uuid: "d6b8011a-c725-435a-9fec-bf6d3530392c"
-    udp: true
-    tls: true
-    servername: "vlee.amclubs.nyc.mn"
-    client-fingerprint: "randomized"
-    network: ws
-    ws-opts:
-      path: "/Telegram@V2ray_Alpha/?ed=2560"
-      headers:
-        Host: "vlee.amclubs.nyc.mn"
-  - name: "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5"
-    type: vless
-    server: "104.17.147.22"
-    port: 8443
-    uuid: "838f5273-5d2d-4630-a0f5-9cc8e4aef4d6"
-    udp: true
-    tls: true
-    servername: "MdLoXlYg.rIcKtMoUsE.InFo"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "MdLoXlYg.rIcKtMoUsE.InFo"
-  - name: "[ss] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "q02Pca5OGdTkcpCAKds1EjHX49pnnDABufY5vbdRJ2U"
+      short-id: "f26d7bf37d722479"
+  - name: "[ss] 3ms 🇺🇸 美国 (United States) 217 - xiaohe"
     type: ss
-    server: "45.67.215.117"
+    server: "38.86.135.38"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[trojan] 4ms [🇨🇦]t.me/ConfigsHub`"
+    type: trojan
+    server: "172.67.204.22"
     port: 443
-    cipher: "vӾ;}u{4ןǾm"
-    password: "{m:Ƿ"
+    password: "4d04b30c-ef7b-4a07-8f9e-f581ec171f8a"
     udp: true
-  - name: "[ss] 7ms @Hope_Net-join-us-on-Telegram"
-    type: ss
-    server: "172.67.187.18"
-    port: 2087
-    cipher: "{"
-    password: "kM{5_x߇"
-    udp: true
-  - name: "[ss] 7ms 29🍀@oneclickvpnkeys"
-    type: ss
-    server: "63.141.128.209"
-    port: 443
-    cipher: "vӾ;}u{4ןǾm"
-    password: "{m:Ƿ"
-    udp: true
-  - name: "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-    type: vless
-    server: "162.159.10.162"
-    port: 2086
-    uuid: "59860b15-b2d9-47f9-9b92-81bd1639fcc5"
-    udp: true
+    sni: "US7-08.890602.xyZ"
     network: ws
     ws-opts:
-      path: "/Telegram@mtmvpn"
+      path: "/Zseq8mE8wMzbGFtV"
       headers:
-        Host: "5-55sfjslf.ifenxiang.cfd"
-  - name: "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+        Host: "us7-08.890602.xyz"
+  - name: "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
     type: vless
     server: "104.26.12.54"
     port: 443
@@ -571,893 +987,14 @@ proxies:
       path: "/?ed=2560"
       headers:
         Host: "5-55sfjslf.ifenxiang.cfd"
-  - name: "[vless] 8ms @Hope_Net-join-us-on-Telegram`"
-    type: vless
-    server: "172.66.44.126"
-    port: 443
-    uuid: "8757944c-6128-4959-a982-7d336a51e2a3"
-    udp: true
-    tls: true
-    servername: "bESTIivpn.paGEs.dEV"
-    client-fingerprint: "randomized"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "bestiivpn.pages.dev"
-  - name: "[vless] 8ms @Hope_Net-join-us-on-Telegram"
-    type: vless
-    server: "199.34.228.67"
-    port: 443
-    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
-    udp: true
-    tls: true
-    servername: "digitalscientificresearchgroup.ir"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "digitalscientificresearchgroup.ir"
-  - name: "[vless] 8ms @Hope_Net-join-us-on-Telegram` #2"
-    type: vless
-    server: "104.26.14.16"
-    port: 2096
-    uuid: "35fff34b-37f5-41fd-8252-aeef568b4684"
-    udp: true
-    tls: true
-    servername: "rEDzOnE.MirAcLehEaRTbIt.ICu"
-    client-fingerprint: "randomized"
-    network: ws
-    ws-opts:
-      path: "/2096/@V2RayyNGVpn"
-      headers:
-        Host: "rEDzOnE.MirAcLehEaRTbIt.ICu"
-  - name: "[trojan] 9ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-    type: trojan
-    server: "172.67.200.238"
-    port: 443
-    password: "2fec7227-9abe-46f2-af18-78302b836c45"
-    udp: true
-    sni: "3s.890689.xyz"
-    network: ws
-    ws-opts:
-      path: "/XjTi1NYwi9A2bckpqdDoAgkondVWl"
-      headers:
-        Host: "3s.890689.xyz"
-  - name: "[ss] 9ms 🇺🇸 [324.8ms +/-12ms] 🇺🇸"
+  - name: "[ss] 5ms 🇺🇸 [312.8ms +/-2ms] 4Nika-7a667fd929"
     type: ss
-    server: "38.64.138.108"
-    port: 19999
+    server: "40.160.86.43"
+    port: 8388
     cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    password: "itzvpn@321"
     udp: true
-  - name: "[vless] 9ms @Hope_Net-join-us-on-Telegram"
-    type: vless
-    server: "151.101.2.165"
-    port: 80
-    uuid: "d0e46bca-5f5b-4b10-82e9-2a6bef1e9f1b"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/Channel----MTMVPN----MTMVPN---MTMVPN---MTMVPN---MTMVPN----PROXY_MTM----PROXY_MTM----PROXY_MTM---MTMVPN---MTMVPN---MTMVPN?ed=2048"
-      headers:
-        Host: "mt.acvs.ir"
-  - name: "[vless] 9ms @Hope_Net-join-us-on-Telegram #2"
-    type: vless
-    server: "151.101.128.155"
-    port: 80
-    uuid: "ffffa97f-516f-4df9-a951-deee216d7988"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vipfast_7.com"
-  - name: "[vless] 9ms @Hope_Net-join-us-on-Telegram #3"
-    type: vless
-    server: "151.101.0.155"
-    port: 80
-    uuid: "84f93722-ced5-4447-bd0e-74c3658227b1"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/Channel----MTMVPN----MTMVPN---MTMVPN---MTMVPN---MTMVPN----PROXY_MTM----PROXY_MTM----PROXY_MTM---MTMVPN---MTMVPN---MTMVPN?ed=2048"
-      headers:
-        Host: "mt.acvs.ir"
-  - name: "[ss] 10ms 🇺🇸 [259.7ms +/-6ms] 4FreeIran-fe9738dc53"
-    type: ss
-    server: "216.106.178.234"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 11ms 🇺🇸 US 173"
-    type: ss
-    server: "216.152.155.89"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 11ms @Hope_Net-join-us-on-Telegram"
-    type: vless
-    server: "151.101.2.133"
-    port: 80
-    uuid: "efd25cc8-2e64-49c3-8e0f-9ac758d5a0e3"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/Join--HAJIMAMADVPN?ed=80"
-      headers:
-        Host: "snappfood.com"
-  - name: "[vless] 11ms [🇨🇦]t.me/ConfigsHub`"
-    type: vless
-    server: "172.67.200.11"
-    port: 443
-    uuid: "d67cfeaf-b277-44ac-ab99-9dd02a7c5299"
-    udp: true
-    tls: true
-    servername: "Hu9L7.890606.XyZ"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/jAcfFDEOj85lz42MdhsCLV"
-      headers:
-        Host: "Hu9L7.890606.XyZ"
-  - name: "[vless] 11ms @Hope_Net-join-us-on-Telegram`"
-    type: vless
-    server: "151.101.130.228"
-    port: 80
-    uuid: "0f38c3a9-e0c0-47ba-c619-0f16933f1d18"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/olem/ws?ed=1024"
-      headers:
-        Host: "foffmelo.com"
-  - name: "[vless] 11ms [🇨🇦]t.me/ConfigsHub` #2"
-    type: vless
-    server: "www.speedtest.net"
-    port: 80
-    uuid: "4d775975-4e89-46af-8947-ecafdfa26530"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy?ed=2048"
-      headers:
-        Host: "Www.speedtest.net.speedtest2.cfd."
-  - name: "[ss] 11ms 🇺🇸"
-    type: ss
-    server: "162.251.61.225"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 11ms [🇨🇦]t.me/ConfigsHub` #3"
-    type: vless
-    server: "www.speedtest.net"
-    port: 2096
-    uuid: "dca00ac0-050b-42f8-ad56-ededaeaef2e7"
-    udp: true
-    tls: true
-    servername: "wi.filmekade.site"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/telegram----------------v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---------------v2ryNG01---v2ryNG01--v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---v2ryNG01---v2ryNG01v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---v2ryNG01---v2ryNG01?ed=2048"
-      headers:
-        Host: "wi.filmekade.site"
-  - name: "[vless] 12ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-    type: vless
-    server: "151.101.64.155"
-    port: 80
-    uuid: "71f8991c-e1a8-46fc-8fb2-b04367f831c1"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/-LiV2ry@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6?ed=2048"
-      headers:
-        Host: "irancell.net."
-  - name: "[ss] 12ms shadowsocks-2179486783"
-    type: ss
-    server: "162.251.60.93"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 13ms shadowsocks-2179486734"
-    type: ss
-    server: "38.114.121.35"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 14ms shadowsocks-2178649076"
-    type: ss
-    server: "38.64.138.103"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 14ms shadowsocks-2174909826"
-    type: ss
-    server: "173.232.182.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 14ms 🌀 CYBERPORTAL | White Keys #912 t.me/rjsxrd"
-    type: ss
-    server: "173.232.182.153"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 04A11D52"
-    type: vmess
-    server: "173.232.182.96"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 14ms shadowsocks-2174909848"
-    type: ss
-    server: "38.68.134.239"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 14ms 🇺🇸 [267.2ms +/-2ms] shadowsocks-2178648945"
-    type: ss
-    server: "148.72.132.155"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 14ms SHADOWSOCKS | @PulseConfigs | 5d4096"
-    type: ss
-    server: "167.88.62.69"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 13BC2B17"
-    type: vmess
-    server: "173.232.182.161"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 14ms 🇺🇸 [287.4ms +/-12ms] 4FreeIran-91e4f59c52"
-    type: ss
-    server: "38.18.231.123"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 14ms [🇨🇦]t.me/ConfigsHub`"
-    type: vless
-    server: "151.101.64.155"
-    port: 80
-    uuid: "82d6a4ae-cd34-4734-a499-22d742e0561c"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/-LiV2ry@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6?ed=2048"
-      headers:
-        Host: "irancell.net."
-  - name: "[vless] 14ms [🇺🇸]t.me/ConfigsHub`"
-    type: vless
-    server: "151.101.3.8"
-    port: 80
-    uuid: "0361c535-81aa-4f2e-b3ff-9f49c30eb03f"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/@vistav2ray---@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray----@vistav2ray?ed=2048"
-      headers:
-        Host: "onlineshoppardis.com"
-  - name: "[ss] 15ms 🇺🇸 [277.3ms +/-2ms] Telegram"
-    type: ss
-    server: "148.72.132.154"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 15ms SHADOWSOCKS | @PulseConfigs | 28dfd6"
-    type: ss
-    server: "38.68.134.94"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 15ms US · VMESS · clashmeta · 03C0F6E1"
-    type: vmess
-    server: "173.232.182.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 15ms 🇺🇸 [334.1ms +/-2ms] shadowsocks-2175252715"
-    type: ss
-    server: "162.251.60.125"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 15ms 🇺🇸 [267.4ms +/-1ms] 4Sarina-22cf75049f"
-    type: ss
-    server: "199.189.85.67"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 15ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-    type: ss
-    server: "151.101.64.155"
-    port: 80
-    cipher: "W\\Z"
-    password: "}ϼ}oN7W5"
-    udp: true
-  - name: "[ss] 15ms 🇺🇸 [322.5ms +/-1ms] shadowsocks-2200069459"
-    type: ss
-    server: "38.68.135.114"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 15ms 🇺🇸"
-    type: ss
-    server: "162.211.120.107"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 16ms shadowsocks-2174909849"
-    type: ss
-    server: "167.88.62.120"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 16ms [🇨🇦]t.me/ConfigsHub`"
-    type: vless
-    server: "www.speedtest.net"
-    port: 2052
-    uuid: "9c22197f-05b5-4748-9904-401b269ee460"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/@Maznet--@MAZNET--@Maznet--@MAZNET--@Maznet--@MAZNET--@Maznet--@MAZNET--@Maznet--@MAZNET?ed=2048"
-      headers:
-        Host: "Www.speedtest.net.mahdijamkaran.online."
-  - name: "[ss] 16ms 🇺🇸"
-    type: ss
-    server: "109.104.152.88"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 16ms 🔒Pr0xySh4rk🦈[SS][38][🇺🇸][503.4Mbps][102ms]"
-    type: ss
-    server: "108.181.88.2"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "6yzcGxLalx0T"
-    udp: true
-  - name: "[ss] 16ms 🇺🇸 [269.0ms +/-0ms] 4Jadi-81054f93b9"
-    type: ss
-    server: "204.12.213.66"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 17ms ZZ · VMESS · au1rxx-v2ray · 563964B5"
-    type: vmess
-    server: "173.232.182.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[trojan] 17ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
-    type: trojan
-    server: "141.101.121.163"
-    port: 2053
-    password: "c65dbe85-354d-4892-909d-2b288830ee37"
-    udp: true
-    sni: "1744156312.speed.baxsab.china.nicchina.pp.ua"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "m3u8"
-  - name: "[vmess] 17ms US · VMESS · clashmeta · 0905400F"
-    type: vmess
-    server: "140.150.199.34"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[vless] 17ms telegram"
-    type: vless
-    server: "www.speedtest.net"
-    port: 2053
-    uuid: "c2f690dc-6187-48a8-aa8b-b75d43d11df4"
-    udp: true
-    tls: true
-    servername: "app15.appdatanew2025g.lat"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "app15.appdatanew2025g.lat"
-  - name: "[ss] 17ms 🇺🇸 [275.0ms +/-1ms] shadowsocks-2205943002"
-    type: ss
-    server: "148.72.133.96"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 17ms 🇺🇸 @CAA_V2ray | TS"
-    type: ss
-    server: "173.208.209.34"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 17ms [✅]"
-    type: ss
-    server: "208.110.83.234"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 18ms US · VMESS · ts-sf-v2ray · 3BADC996"
-    type: vmess
-    server: "173.232.182.80"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 18ms [11542][US][0][SS][None][ext_raw.githubuserconte"
-    type: ss
-    server: "67.220.67.172"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 18ms 🇺🇸"
-    type: ss
-    server: "69.30.254.115"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 19ms 🇺🇸 SkyBit-160_2026-12-24_10-28-59"
-    type: vmess
-    server: "66.185.30.186"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[vless] 19ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-    type: vless
-    server: "chance.ns.cloudflare.com"
-    port: 80
-    uuid: "9fdc6f83-bfbd-40dd-8e4e-1678ee20351c"
-    udp: true
-    tls: true
-    servername: "fari24.clodmolt3.com"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/wss"
-      headers:
-        Host: "fari24.clodmolt3.com"
-  - name: "[vless] 19ms [🇺🇸]t.me/ConfigsHub`"
-    type: vless
-    server: "hajlab.ucdavis.edu"
-    port: 80
-    uuid: "4e118336-5ab5-441e-8824-5f37b3ff54a9"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy?ed=2048"
-      headers:
-        Host: "joinshhproxybedeeeeeee.ir"
-  - name: "[ss] 19ms 🇺🇸 @CAA_V2ray | TS"
-    type: ss
-    server: "67.220.67.32"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 20ms [🇨🇦]t.me/ConfigsHub`"
-    type: vless
-    server: "www.speedtest.net"
-    port: 443
-    uuid: "5e1306ff-3ffa-4166-89ab-1a06ff42eca6"
-    udp: true
-    tls: true
-    servername: "www.speedtest.net.www.google.com.bing.com.visa.com.tls.htr.ddns-ip.net"
-    network: ws
-    ws-opts:
-      path: "/Telegram-XV2ry2?ed=512"
-      headers:
-        Host: "www.speedtest.net.www.google.com.bing.com.visa.com.tls.htr.ddns-ip.net"
-  - name: "[ss] 21ms 🇺🇸 Rose | 🇺🇸 US | SS | 1204"
-    type: ss
-    server: "207.210.125.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 21ms 🇺🇸 US 181"
-    type: ss
-    server: "173.249.164.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 04741E07"
-    type: vmess
-    server: "173.232.182.114"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 2230CB87"
-    type: vmess
-    server: "173.232.182.78"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 22ms 🇺🇸"
-    type: ss
-    server: "67.220.73.147"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 0FF5B2B5"
-    type: vmess
-    server: "173.232.182.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 22ms shadowsocks-2174909850"
-    type: ss
-    server: "139.64.164.78"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 22ms [✅]"
-    type: ss
-    server: "38.68.135.153"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 22ms 🇺🇸 [261.8ms +/-10ms] US"
-    type: ss
-    server: "173.249.164.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 22ms 🇺🇸 [260.1ms +/-4ms] 4FreeIran-11cc088c09"
-    type: ss
-    server: "92.113.194.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 23ms CA · VLESS · clashmeta · 02780C14"
-    type: vless
-    server: "155.138.156.13"
-    port: 8443
-    uuid: "75689fde-9424-4005-aece-5718bb202b8a"
-    udp: true
-    tls: true
-    servername: "lfk45ky1.zibayeman.com"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "lfk45ky1.zibayeman.com"
-  - name: "[ss] 23ms 🇺🇸 SkyBit-47_2026-12-25_13-15-14"
-    type: ss
-    server: "216.106.178.251"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 23ms US-199 US_1038 1.2MB/s A004-260618 [a56523986231"
-    type: ss
-    server: "67.220.73.222"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 23ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-    type: vless
-    server: "hajlab.ucdavis.edu"
-    port: 80
-    uuid: "dda234c9-a38d-4091-8fba-4c023e2fa622"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy?ed=2048"
-      headers:
-        Host: "joinshhproxybedeeeeeee.ir"
-  - name: "[ss] 23ms 🌀 CYBERPORTAL | White Keys #895 t.me/rjsxrd"
-    type: ss
-    server: "38.83.113.86"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 23ms US · VMESS · ts-sf-v2ray · 44A9A411"
-    type: vmess
-    server: "173.232.182.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 06CF3B6C"
-    type: vmess
-    server: "173.232.182.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[vmess] 23ms US · VMESS · freeclashnode · DC1EB4AD"
-    type: vmess
-    server: "38.64.138.148"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 23ms SHADOWSOCKS | @PulseConfigs | 70dedc"
-    type: ss
-    server: "76.9.109.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 10B8A724"
-    type: vmess
-    server: "139.64.164.3"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 117CD5B1"
-    type: vmess
-    server: "38.128.66.249"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 23ms 🇺🇸 [254.6ms +/-0ms] 4Sarina-865d789652"
-    type: ss
-    server: "66.163.114.236"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 23ms shadowsocks-2181825003"
-    type: ss
-    server: "139.64.164.118"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 23ms 🇺🇸 [348.1ms +/-1ms] shadowsocks-2174909844"
-    type: ss
-    server: "139.64.165.174"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 23ms shadowsocks-2181825018"
-    type: ss
-    server: "139.64.165.116"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 24ms US · VMESS · freeclashnode · 2E5E6016"
-    type: vmess
-    server: "142.202.49.69"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[vmess] 24ms US · VMESS · clashmeta · B02FCC94"
-    type: vmess
-    server: "67.220.73.211"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 24ms 🇺🇸 US 289"
-    type: ss
-    server: "162.251.61.16"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 24ms SHADOWSOCKS | @PulseConfigs | e37f21"
-    type: ss
-    server: "76.9.109.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 24ms 🇺🇸"
-    type: ss
-    server: "67.220.71.53"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 24ms shadowsocks-2172650402"
-    type: ss
-    server: "67.220.71.124"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 24ms shadowsocks-2169787311"
-    type: ss
-    server: "92.113.194.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 24ms US-003 US_1721 874KB/s B007-260618 [494325c624e2"
-    type: ss
-    server: "38.86.135.35"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 25ms 🇺🇸 USA-Vless-[@BS1388] #159"
-    type: vless
-    server: "154.40.137.87"
-    port: 443
-    uuid: "48b0e993-c3a4-4f7e-a771-36c64095fb0e"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng"
-      short-id: "93923204863bd5bd"
-  - name: "[vmess] 25ms 🇺🇸 United States-5117"
-    type: vmess
-    server: "elma.ns.cloudflare.com"
-    port: 2087
-    uuid: "2a3263e2-891c-4446-b474-a8c63acb6e25"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "1fdSNA119228928OpS2smTaB228aAsDDsd1ea114420273180.1-senator.info"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "/"
-  - name: "[vmess] 25ms US 🇺🇸 | @Raydikalx | 4B6512"
-    type: vmess
-    server: "185.230.230.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 25ms shadowsocks-2174909815"
-    type: ss
-    server: "216.152.155.211"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 25ms 🇺🇸 US 161"
-    type: ss
-    server: "38.114.121.152"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 25ms US-231 US_754 1.2MB/s F003-260618 [bec973194cc6]"
-    type: ss
-    server: "38.91.100.21"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 25ms 🇺🇸 US 147"
-    type: ss
-    server: "38.83.113.52"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 25ms ZZ · VMESS · ts-sf-v2ray · 3AEAC36C"
-    type: vmess
-    server: "178.93.212.170"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 26ms US-213 US_307 1.1MB/s M003-260806 [1b6991f9bd6c]"
-    type: ss
-    server: "169.197.141.74"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 26ms [🇨🇦]t.me/ConfigsHub`"
+  - name: "[vless] 5ms [🇨🇦]t.me/ConfigsHub`"
     type: vless
     server: "www.speedtest.net"
     port: 2083
@@ -1471,7 +1008,746 @@ proxies:
       path: "/telegram----------------v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---------------v2ryNG01---v2ryNG01--v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---v2ryNG01---v2ryNG01v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---v2ryNG01---v2ryNG01?ed=2048"
       headers:
         Host: "mahdipok.filmekade.site"
-  - name: "[vless] 26ms 🇺🇸 USA-Vless-[@BS1388] #181"
+  - name: "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "www.speedtest.net"
+    port: 2052
+    uuid: "9c22197f-05b5-4748-9904-401b269ee460"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@Maznet--@MAZNET--@Maznet--@MAZNET--@Maznet--@MAZNET--@Maznet--@MAZNET--@Maznet--@MAZNET?ed=2048"
+      headers:
+        Host: "Www.speedtest.net.mahdijamkaran.online."
+  - name: "[ss] 6ms [✅]"
+    type: ss
+    server: "142.202.48.12"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 6ms 🇺🇸 美国 (United States) 80 - xiaohe"
+    type: ss
+    server: "142.202.48.28"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 7ms US · VMESS · clashnode · 7486DBF7"
+    type: vmess
+    server: "38.91.101.238"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 7ms US · VMESS · radikal · 2FAF8A4D"
+    type: vmess
+    server: "38.91.100.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 7ms US · VMESS · radikal · 12783911"
+    type: vmess
+    server: "216.106.183.123"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 7ms US · VMESS · clashnode · DAB53C3A"
+    type: vmess
+    server: "169.197.141.169"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: vless
+    server: "188.114.96.3"
+    port: 8080
+    uuid: "08c41e17-9d1c-4d4a-9edc-242d3d71c1ac"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/z5lsHF5zQrd1rJDr"
+      headers:
+        Host: "order.fortgift.ir"
+  - name: "[vless] 7ms @Hope_Net-join-us-on-Telegram"
+    type: vless
+    server: "154.92.9.1"
+    port: 443
+    uuid: "4088e698-69fd-4d15-98bc-f1fe4c071642"
+    udp: true
+    tls: true
+    servername: "digitalscientificresearchgroup.ir"
+    network: ws
+    ws-opts:
+      path: "/Telegram@V2ray_Alpha"
+      headers:
+        Host: "digitalscientificresearchgroup.ir"
+  - name: "[ss] 7ms 🇺🇸 [294.1ms +/-8ms] shadowsocks-2178649205"
+    type: ss
+    server: "185.155.103.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms US-215 US_893 1.1MB/s A004-260618 [25e65a9b6acf]"
+    type: ss
+    server: "38.99.82.160"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
+    type: ss
+    server: "193.151.163.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 7ms [🇺🇸]t.me/ConfigsHub`"
+    type: vless
+    server: "hajlab.ucdavis.edu"
+    port: 80
+    uuid: "4e118336-5ab5-441e-8824-5f37b3ff54a9"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy?ed=2048"
+      headers:
+        Host: "joinshhproxybedeeeeeee.ir"
+  - name: "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "www.speedtest.net"
+    port: 443
+    uuid: "5e1306ff-3ffa-4166-89ab-1a06ff42eca6"
+    udp: true
+    tls: true
+    servername: "www.speedtest.net.www.google.com.bing.com.visa.com.tls.htr.ddns-ip.net"
+    network: ws
+    ws-opts:
+      path: "/Telegram-XV2ry2?ed=512"
+      headers:
+        Host: "www.speedtest.net.www.google.com.bing.com.visa.com.tls.htr.ddns-ip.net"
+  - name: "[ss] 7ms 🇺🇸 [298.4ms +/-1ms] 4Kian-9dd21c5cb9"
+    type: ss
+    server: "185.155.103.209"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 7ms ☕️ CNTCafé¹³⁶ • 🇺🇸 USA"
+    type: vmess
+    server: "67.220.85.46"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "[vmess] 7ms US 🇺🇸 | @Raydikalx | 2763E1"
+    type: vmess
+    server: "173.232.186.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 7ms shadowsocks-2178648826"
+    type: ss
+    server: "176.116.33.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 🇺🇸US_1653|1.1MB/s|A004-260618"
+    type: ss
+    server: "216.106.183.133"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 🇺🇸 @CAA_V2ray | TS"
+    type: ss
+    server: "67.220.85.8"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms shadowsocks-2178649029"
+    type: ss
+    server: "66.163.123.106"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 🇺🇸 美国 (United States) 226 - xiaohe"
+    type: ss
+    server: "38.91.100.50"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 🇺🇸"
+    type: ss
+    server: "38.99.82.131"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 🇺🇸 美国 (United States) 81 - xiaohe"
+    type: ss
+    server: "38.91.100.146"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 🇺🇸 美国 (United States) 69 - xiaohe"
+    type: ss
+    server: "66.163.123.48"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 🇺🇸 Rose | 🇺🇸 US | SS | 394"
+    type: ss
+    server: "67.220.85.84"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 🇺🇸US_1517|795KB/s|M003-260806 [1b9755b3a2d6]"
+    type: ss
+    server: "38.91.101.220"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 🇺🇸 United States · New York · 874dffe6"
+    type: ss
+    server: "167.17.69.217"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms US-205 US_1543 1.2MB/s A004-260618 [5f2a6ed33883"
+    type: ss
+    server: "216.152.149.172"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms shadowsocks-2174909774"
+    type: ss
+    server: "38.91.101.15"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 7ms 🌀 CYBERPORTAL | White Keys #1366 t.me/rjsxrd"
+    type: ss
+    server: "167.17.69.247"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 8ms US · VMESS · clashnode · EE3BC135"
+    type: vmess
+    server: "169.197.141.37"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 8ms US · VMESS · radikal · 2EAC57B4"
+    type: vmess
+    server: "38.91.101.225"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 8ms @meli_proxyy"
+    type: vless
+    server: "speedtest.net"
+    port: 80
+    uuid: "0f38c3a9-e0c0-47ba-c619-0f16933f1d18"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/olem/ws?ed=1024"
+      headers:
+        Host: "foffmelo.com"
+  - name: "[ss] 8ms shadowsocks-2179486727"
+    type: ss
+    server: "169.197.141.238"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 8ms [source-claimed] [socket:passed] [🇺🇸 US] SS | sr"
+    type: ss
+    server: "169.197.141.193"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 8ms telegram"
+    type: vless
+    server: "www.speedtest.net"
+    port: 2053
+    uuid: "c2f690dc-6187-48a8-aa8b-b75d43d11df4"
+    udp: true
+    tls: true
+    servername: "app15.appdatanew2025g.lat"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "app15.appdatanew2025g.lat"
+  - name: "[vless] 8ms US · VLESS · clashnode · 04AFD912"
+    type: vless
+    server: "www.upwork.com"
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
+    udp: true
+    tls: true
+    servername: "xx.jimobenpao.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "xx.jimobenpao.com"
+  - name: "[ss] 8ms ☕️ CNTCafé¹¹⁵ • 🇺🇸 USA"
+    type: ss
+    server: "198.98.53.130"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "eDfN7SODQceIOmIAbtJJtK"
+    udp: true
+  - name: "[ss] 8ms [11368][US][0][SS][None][ext_raw.githubuserconte"
+    type: ss
+    server: "216.152.149.158"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 8ms shadowsocks-2176858595"
+    type: ss
+    server: "173.232.186.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 9ms 🇺🇸 United States-5117"
+    type: vmess
+    server: "elma.ns.cloudflare.com"
+    port: 2087
+    uuid: "2a3263e2-891c-4446-b474-a8c63acb6e25"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "1fdSNA119228928OpS2smTaB228aAsDDsd1ea114420273180.1-senator.info"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "/"
+  - name: "[vmess] 9ms ProxyRift 137"
+    type: vmess
+    server: "193.151.161.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 9ms US 🇺🇸 | @Raydikalx | 1E1808"
+    type: vmess
+    server: "193.151.163.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vless] 9ms [🇨🇦]t.me/ConfigsHub`"
+    type: vless
+    server: "www.speedtest.net"
+    port: 80
+    uuid: "4d775975-4e89-46af-8947-ecafdfa26530"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy----@Shh_Proxy?ed=2048"
+      headers:
+        Host: "Www.speedtest.net.speedtest2.cfd."
+  - name: "[vless] 9ms [🇨🇦]t.me/ConfigsHub` #2"
+    type: vless
+    server: "www.speedtest.net"
+    port: 2096
+    uuid: "dca00ac0-050b-42f8-ad56-ededaeaef2e7"
+    udp: true
+    tls: true
+    servername: "wi.filmekade.site"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/telegram----------------v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---------------v2ryNG01---v2ryNG01--v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---v2ryNG01---v2ryNG01v2ryNG01----v2ryNG01----v2ryNG01---v2ryNG01---v2ryNG01---v2ryNG01?ed=2048"
+      headers:
+        Host: "wi.filmekade.site"
+  - name: "[vmess] 9ms US · VMESS · ts-sf-v2ray · 53D40C66"
+    type: vmess
+    server: "openai.com"
+    port: 443
+    uuid: "e6b39bae-ee37-4565-b8af-8bb35189013b"
+    alterId: 0
+    cipher: "aes-128-gcm"
+    udp: true
+    tls: true
+    servername: "raising-brunette-pointing-orbit.trycloudflare.com"
+    network: ws
+    ws-opts:
+      path: "/e6b39bae-ee37-4565-b8af-8bb35189013b-vmess"
+      headers:
+        Host: "raising-brunette-pointing-orbit.trycloudflare.com"
+  - name: "[vmess] 9ms US · VMESS · radikal · 0C170CC3"
+    type: vmess
+    server: "florida-secret-amazing-roll.trycloudflare.com"
+    port: 443
+    uuid: "430a785b-5eaf-42a8-83c0-7f08aa42639a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "florida-secret-amazing-roll.trycloudflare.com"
+    network: ws
+    ws-opts:
+      path: "/430a785b-5eaf-42a8-83c0-7f08aa42639a-vm"
+      headers:
+        Host: "florida-secret-amazing-roll.trycloudflare.com"
+  - name: "[vless] 10ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+    type: vless
+    server: "chance.ns.cloudflare.com"
+    port: 80
+    uuid: "9fdc6f83-bfbd-40dd-8e4e-1678ee20351c"
+    udp: true
+    tls: true
+    servername: "fari24.clodmolt3.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/wss"
+      headers:
+        Host: "fari24.clodmolt3.com"
+  - name: "[ss] 11ms 🇺🇸US_634|1.0MB/s|F003-260618 [58405279a875]"
+    type: ss
+    server: "68.233.32.20"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 12ms US · VMESS · clashnode · D55FC9C3"
+    type: vmess
+    server: "68.233.32.20"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 12ms SHADOWSOCKS | @PulseConfigs | 91cb08"
+    type: ss
+    server: "152.233.17.98"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 13ms shadowsocks-2172055610"
+    type: ss
+    server: "152.233.17.88"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 13ms US 🇺🇸 | @jojo_config | 46DAE9"
+    type: vmess
+    server: "64.50.179.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 13ms 🇺🇸 [315.3ms +/-1ms] 4Sarina-6f6286a61b"
+    type: ss
+    server: "31.56.102.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 14ms 🇺🇸 [316.6ms +/-5ms] 4Sarina-ce60a8a2de"
+    type: ss
+    server: "31.56.102.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 15ms ☕️ CNTCafé¹²⁴ • 🇨🇦 Canada"
+    type: ss
+    server: "51.222.12.127"
+    port: 445
+    cipher: "aes-256-gcm"
+    password: "zDNVedRFPQexG9v"
+    udp: true
+  - name: "[ss] 16ms shadowsocks-2178649085"
+    type: ss
+    server: "192.154.254.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 17ms CA · VLESS · clashnode · 02780C14"
+    type: vless
+    server: "155.138.156.13"
+    port: 8443
+    uuid: "75689fde-9424-4005-aece-5718bb202b8a"
+    udp: true
+    tls: true
+    servername: "lfk45ky1.zibayeman.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "lfk45ky1.zibayeman.com"
+  - name: "[ss] 17ms SHADOWSOCKS | @PulseConfigs | 24da24"
+    type: ss
+    server: "158.173.16.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 18ms 🇺🇸 [237.9ms +/-2ms] 4Kian-afd1156ace"
+    type: ss
+    server: "67.220.73.184"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 18ms shadowsocks-2174909778"
+    type: ss
+    server: "38.83.113.67"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vmess] 19ms US · VMESS · radikal · 10862BD1"
+    type: vmess
+    server: "38.64.138.149"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 19ms US · VMESS · radikal · 30577626"
+    type: vmess
+    server: "67.220.73.211"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 19ms US · VMESS · radikal · 128D14E6"
+    type: vmess
+    server: "67.220.73.139"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 19ms US · VMESS · radikal · 2A1DC8FB"
+    type: vmess
+    server: "67.220.73.222"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 19ms US · VMESS · radikal · 05BE8E08"
+    type: vmess
+    server: "38.128.66.241"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 19ms US · VMESS · clashnode · DC1EB4AD"
+    type: vmess
+    server: "38.64.138.148"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[vmess] 19ms US · VMESS · radikal · 2F13FE9D"
+    type: vmess
+    server: "38.64.138.217"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "[ss] 19ms 🇺🇸 [340.6ms +/-2ms] 4FreeIran-a36d16ba33"
+    type: ss
+    server: "38.128.66.19"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms shadowsocks-2179486783"
+    type: ss
+    server: "162.251.60.93"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms 🇺🇸 [268.6ms +/-5ms] 4Mohsen-f368a4a327"
+    type: ss
+    server: "38.114.121.145"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms 🇺🇸 [297.0ms +/-1ms] 4FreeIran-5a33216c94"
+    type: ss
+    server: "216.106.178.238"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms 🇺🇸 [257.4ms +/-2ms] 4Nika-2d2db9dd65"
+    type: ss
+    server: "38.64.138.121"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms 🇺🇸 [270.0ms +/-31ms] 4Mohsen-f82e2b7f2a"
+    type: ss
+    server: "67.220.73.222"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms Rose | SS | 129"
+    type: ss
+    server: "38.64.138.108"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms shadowsocks-2174909869"
+    type: ss
+    server: "216.152.155.204"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms Rose | SS | 76"
+    type: ss
+    server: "38.128.66.160"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms 🇺🇸 US 161"
+    type: ss
+    server: "38.114.121.152"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms 🇺🇸 [303.6ms +/-6ms] shadowsocks-1957196928"
+    type: ss
+    server: "216.106.178.169"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms shadowsocks-2179486670"
+    type: ss
+    server: "45.129.133.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms 🇺🇸 [237.5ms +/-0ms] 4Kian-d98651045e"
+    type: ss
+    server: "38.83.113.52"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms 🇺🇸 US 289"
+    type: ss
+    server: "162.251.61.16"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms 🇺🇸 [252.0ms +/-10ms] 4Mohsen-13674f4d4e"
+    type: ss
+    server: "216.152.155.210"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[ss] 19ms [source-claimed] [socket:passed] [🇺🇸 US] SS | sr"
+    type: ss
+    server: "162.251.61.239"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 19ms @Ariston_ch-267ms"
     type: vless
     server: "198.46.187.31"
     port: 52001
@@ -1484,292 +1760,33 @@ proxies:
     reality-opts:
       public-key: "BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis"
       short-id: "ef48b69e71f89afb"
-  - name: "[vless] 26ms 🇺🇸 [386.7ms +/-7ms] vless-2208147672"
+  - name: "[ss] 19ms shadowsocks-2174909743"
+    type: ss
+    server: "149.88.105.198"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "[vless] 20ms 🇺🇸"
     type: vless
-    server: "34.31.250.243"
-    port: 49202
-    uuid: "65cce62b-c419-4c6b-9471-7f909217ac49"
+    server: "82.148.230.249"
+    port: 443
+    uuid: "308e77f3-497c-44e9-bdd7-fef91bde53ac"
     udp: true
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "apple.com"
+    servername: "www.apple.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI"
-      short-id: "404101ae"
-  - name: "[ss] 27ms SHADOWSOCKS | @PulseConfigs | 55169c"
+      public-key: "zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8"
+      short-id: "ae003b493b7cb759"
+  - name: "[ss] 20ms shadowsocks-2178648819"
     type: ss
-    server: "185.155.103.209"
+    server: "40.27.216.54"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "[ss] 27ms 🇺🇸 US 144"
-    type: ss
-    server: "38.128.66.160"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 27ms 🇺🇸 @CAA_V2ray | TS"
-    type: ss
-    server: "67.220.95.227"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 27ms US · VMESS · clashmeta · 01C70FF0"
-    type: vmess
-    server: "38.128.66.212"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[vless] 27ms 🇺🇸 [417.8ms +/-2ms] vless-2169260287"
-    type: vless
-    server: "5.161.16.83"
-    port: 443
-    uuid: "d2147855-9cea-445e-9e04-16e29f5cdbdb"
-    udp: true
-    tls: true
-    servername: "www.oracle.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4"
-      short-id: "bec997b2f7"
-  - name: "[ss] 27ms US-058 US_630 1.2MB/s A004-260618 [fbd42f8d4d7e]"
-    type: ss
-    server: "216.106.176.109"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 27ms US-252 US_1291 1.1MB/s A004-260618 [5490771b87e4"
-    type: ss
-    server: "216.106.183.123"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 28ms US 🇺🇸 | @Raydikalx | 2763E1"
-    type: vmess
-    server: "173.232.186.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 4a4e6c"
-    type: ss
-    server: "185.155.103.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
-    type: ss
-    server: "193.151.163.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 28ms shadowsocks-2176858595"
-    type: ss
-    server: "173.232.186.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 28ms ☕️ CNTCafé⁶⁹ • 🇺🇸 USA"
-    type: vless
-    server: "47.253.226.114"
-    port: 443
-    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
-  - name: "[ss] 28ms [✅]"
-    type: ss
-    server: "67.220.85.240"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 28ms ☕️ CNTCafé¹³⁶ • 🇺🇸 USA"
-    type: vmess
-    server: "67.220.85.46"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "[vless] 28ms 🇺🇸"
-    type: vless
-    server: "207.244.243.12"
-    port: 443
-    uuid: "a33f9fb8-51bb-46d0-8d3a-6b54fdc15943"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg"
-      short-id: "d5f348390b201e86"
-  - name: "[vless] 28ms 🇺🇸 #2"
-    type: vless
-    server: "5.161.18.186"
-    port: 443
-    uuid: "3c86ce8d-764e-4268-8271-2b6315919a4c"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.ya.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
-      short-id: "82ac653a007b1ae8"
-  - name: "[ss] 29ms [✅]"
-    type: ss
-    server: "142.202.48.12"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 29ms US-243 US_1797 1.2MB/s A004-260618 [f5f8ff3db20b"
-    type: ss
-    server: "167.17.69.214"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 29ms shadowsocks-2178649029"
-    type: ss
-    server: "66.163.123.106"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 29ms shadowsocks-2172055602"
-    type: ss
-    server: "172.111.36.189"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vless] 30ms 🇺🇸 [296.2ms +/-1ms] vless-2169490182"
-    type: vless
-    server: "5.161.29.23"
-    port: 443
-    uuid: "cdb5ab76-8610-45d9-b22d-dbb351e2b135"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.python.org"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk"
-      short-id: "f79125b987dc2e81"
-  - name: "[vless] 30ms US · VLESS · clashmeta · 005F1F2C"
-    type: vless
-    server: "100.62.176.71"
-    port: 443
-    uuid: "61d7b154-0477-475c-9a3c-bb5947ffad55"
-    udp: true
-    tls: true
-    servername: "aws26-31bb.ir-learn.com"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g"
-  - name: "[ss] 30ms shadowsocks-2178648826"
-    type: ss
-    server: "176.116.33.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 30ms SHADOWSOCKS | @PulseConfigs | daaeed"
-    type: ss
-    server: "172.111.36.151"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 30ms 🇺🇸US_1653|1.1MB/s|A004-260618"
-    type: ss
-    server: "216.106.183.133"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 31ms US-147 US_4 1.1MB/s B006-260618 [dab5aaba0964]"
-    type: ss
-    server: "40.160.86.43"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-    udp: true
-  - name: "[ss] 31ms 🇺🇸 [244.4ms +/-2ms] US"
-    type: ss
-    server: "38.128.66.19"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 31ms SHADOWSOCKS | @PulseConfigs | 1070d0"
-    type: ss
-    server: "157.254.251.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[ss] 31ms US"
-    type: ss
-    server: "207.210.125.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "[vmess] 32ms 🇺🇸 United States · Ashburn · 4a74ca33"
-    type: vmess
-    server: "67.220.95.49"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[vmess] 32ms US · VMESS · freeclashnode · D55FC9C3"
-    type: vmess
-    server: "68.233.32.20"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "[vmess] 32ms US 🇺🇸 | @jojo_config | 46DAE9"
-    type: vmess
-    server: "64.50.179.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
   - name: "[hysteria2] UDP未测 ⚡"
     type: hysteria2
     server: "91.99.225.11"
@@ -1930,186 +1947,186 @@ proxy-groups:
       - "自动测速"
       - "YouTube"
       - "TikTok"
-      - "[vmess] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[trojan] 6ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 6ms 29🍀@oneclickvpnkeys"
-      - "[vless] 6ms [🇺🇸]t.me/ConfigsHub`"
-      - "[vless] 6ms @V2ray1_Ng"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[ss] 1ms US-113 US_1735 1.3MB/s M003-260806 [b68d4fffdcc4"
+      - "[vless] 1ms @Hope_Net-join-us-on-Telegram"
+      - "[ss] 1ms 29🍀@oneclickvpnkeys"
+      - "[vmess] 2ms US · VMESS · radikal · 29940C8D"
+      - "[vless] 2ms US · VLESS · clashnode · 005F1F2C"
+      - "[vmess] 2ms US · VMESS · radikal · 2E3234C9"
+      - "[vmess] 2ms telegram 🍀 DailyV2ry"
+      - "[vmess] 2ms US-047 US_2006 1.1MB/s B007-260618 [ea614aea86ba"
+      - "[vmess] 2ms US · VMESS · radikal · 239C0193"
+      - "[vmess] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vmess] 2ms US · VMESS · radikal · 25DDBD63"
+      - "[vless] 2ms ZZ · VLESS · au1rxx-v2ray · 048FF4D9"
+      - "[trojan] 2ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[ss] 2ms 🇺🇸 美国 (United States) 212 - xiaohe"
+      - "[vmess] 2ms ZZ · VMESS · clashstair · D4C19940"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 🇺🇸 美国 (United States) 86 - xiaohe"
+      - "[ss] 2ms 🇺🇸 [303.5ms +/-7ms] 4Mohsen-613ca8bb1e"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 2ms shadowsocks-2179486741"
+      - "[vless] 2ms 29🍀@oneclickvpnkeys"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub` #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #3"
+      - "[vless] 2ms telegram"
+      - "[vless] 2ms telegram #2"
+      - "[vless] 2ms @V2ray1_Ng"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #5"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #5"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 2ms ☕️ CNTCafé¹²⁷ • 🇺🇸 USA"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #8"
+      - "[vless] 2ms @meli_proxyy"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #4"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub` #2"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #5"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #9"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #10"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[vless] 2ms 🇺🇸 美国 (United States) 30 - xiaohe"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 9b2396"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[ss] 2ms US-050 US_901 855KB/s B007-260618 [a05469d95d63]"
+      - "[ss] 2ms shadowsocks-2174909831"
+      - "[ss] 2ms 🇺🇸 [289.1ms +/-2ms] 4Mohsen-79eeb7a5e6"
+      - "[ss] 2ms 🇺🇸"
+      - "[ss] 2ms 🇺🇸 美国 (United States) 88 - xiaohe"
+      - "[ss] 2ms US-003 US_1721 874KB/s B007-260618 [494325c624e2"
+      - "[vmess] 3ms US · VMESS · clashnode · 2E5E6016"
+      - "[vmess] 3ms US · VMESS · radikal · 1320CAE7"
+      - "[trojan] 3ms [🇨🇦]t.me/ConfigsHub`"
+      - "[trojan] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 3ms 🇺🇸"
+      - "[vless] 3ms US-062 美国_1227193555"
+      - "[ss] 3ms US-032 US(AzadNet.t.me)"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 3ms 🇺🇸 United States · Washington · bbcc6940"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 3ms [10568][US][0][SS][None][ext_raw.githubuserconte"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms ☕️ CNTCafé⁶⁹ • 🇺🇸 USA"
+      - "[vless] 3ms @meli_proxyy`"
+      - "[vless] 3ms @Ariston_ch-242ms"
+      - "[ss] 3ms 🇺🇸 美国 (United States) 217 - xiaohe"
+      - "[trojan] 4ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 5ms 🇺🇸 [312.8ms +/-2ms] 4Nika-7a667fd929"
+      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub`"
       - "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 6ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vmess] 7ms telegram 🍀 DailyV2ry"
-      - "[vless] 7ms ZZ · VLESS · au1rxx-v2ray · 1091F2F8"
-      - "[trojan] 7ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[ss] 6ms [✅]"
+      - "[ss] 6ms 🇺🇸 美国 (United States) 80 - xiaohe"
+      - "[vmess] 7ms US · VMESS · clashnode · 7486DBF7"
+      - "[vmess] 7ms US · VMESS · radikal · 2FAF8A4D"
+      - "[vmess] 7ms US · VMESS · radikal · 12783911"
+      - "[vmess] 7ms US · VMESS · clashnode · DAB53C3A"
       - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
       - "[vless] 7ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram`"
+      - "[ss] 7ms 🇺🇸 [294.1ms +/-8ms] shadowsocks-2178649205"
+      - "[ss] 7ms US-215 US_893 1.1MB/s A004-260618 [25e65a9b6acf]"
+      - "[ss] 7ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
       - "[vless] 7ms [🇺🇸]t.me/ConfigsHub`"
-      - "[vless] 7ms telegram"
-      - "[vless] 7ms telegram #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #3"
-      - "[vless] 7ms [🏁]t.me/ConfigsHub`"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #4"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #5"
-      - "[vless] 7ms @meli_proxyy"
-      - "[vless] 7ms @meli_proxyy`"
       - "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 7ms [🏁]t.me/ConfigsHub` #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #6"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5"
-      - "[ss] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[ss] 7ms @Hope_Net-join-us-on-Telegram"
-      - "[ss] 7ms 29🍀@oneclickvpnkeys"
-      - "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram` #2"
-      - "[trojan] 9ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[ss] 9ms 🇺🇸 [324.8ms +/-12ms] 🇺🇸"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram #3"
-      - "[ss] 10ms 🇺🇸 [259.7ms +/-6ms] 4FreeIran-fe9738dc53"
-      - "[ss] 11ms 🇺🇸 US 173"
-      - "[vless] 11ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 11ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[ss] 11ms 🇺🇸"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub` #3"
-      - "[vless] 12ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 12ms shadowsocks-2179486783"
-      - "[ss] 13ms shadowsocks-2179486734"
-      - "[ss] 14ms shadowsocks-2178649076"
-      - "[ss] 14ms shadowsocks-2174909826"
-      - "[ss] 14ms 🌀 CYBERPORTAL | White Keys #912 t.me/rjsxrd"
-      - "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 04A11D52"
-      - "[ss] 14ms shadowsocks-2174909848"
-      - "[ss] 14ms 🇺🇸 [267.2ms +/-2ms] shadowsocks-2178648945"
-      - "[ss] 14ms SHADOWSOCKS | @PulseConfigs | 5d4096"
-      - "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 13BC2B17"
-      - "[ss] 14ms 🇺🇸 [287.4ms +/-12ms] 4FreeIran-91e4f59c52"
-      - "[vless] 14ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 14ms [🇺🇸]t.me/ConfigsHub`"
-      - "[ss] 15ms 🇺🇸 [277.3ms +/-2ms] Telegram"
-      - "[ss] 15ms SHADOWSOCKS | @PulseConfigs | 28dfd6"
-      - "[vmess] 15ms US · VMESS · clashmeta · 03C0F6E1"
-      - "[ss] 15ms 🇺🇸 [334.1ms +/-2ms] shadowsocks-2175252715"
-      - "[ss] 15ms 🇺🇸 [267.4ms +/-1ms] 4Sarina-22cf75049f"
-      - "[ss] 15ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 15ms 🇺🇸 [322.5ms +/-1ms] shadowsocks-2200069459"
-      - "[ss] 15ms 🇺🇸"
-      - "[ss] 16ms shadowsocks-2174909849"
-      - "[vless] 16ms [🇨🇦]t.me/ConfigsHub`"
-      - "[ss] 16ms 🇺🇸"
-      - "[ss] 16ms 🔒Pr0xySh4rk🦈[SS][38][🇺🇸][503.4Mbps][102ms]"
-      - "[ss] 16ms 🇺🇸 [269.0ms +/-0ms] 4Jadi-81054f93b9"
-      - "[vmess] 17ms ZZ · VMESS · au1rxx-v2ray · 563964B5"
-      - "[trojan] 17ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
-      - "[vmess] 17ms US · VMESS · clashmeta · 0905400F"
-      - "[vless] 17ms telegram"
-      - "[ss] 17ms 🇺🇸 [275.0ms +/-1ms] shadowsocks-2205943002"
-      - "[ss] 17ms 🇺🇸 @CAA_V2ray | TS"
-      - "[ss] 17ms [✅]"
-      - "[vmess] 18ms US · VMESS · ts-sf-v2ray · 3BADC996"
-      - "[ss] 18ms [11542][US][0][SS][None][ext_raw.githubuserconte"
-      - "[ss] 18ms 🇺🇸"
-      - "[vmess] 19ms 🇺🇸 SkyBit-160_2026-12-24_10-28-59"
-      - "[vless] 19ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 19ms [🇺🇸]t.me/ConfigsHub`"
-      - "[ss] 19ms 🇺🇸 @CAA_V2ray | TS"
-      - "[vless] 20ms [🇨🇦]t.me/ConfigsHub`"
-      - "[ss] 21ms 🇺🇸 Rose | 🇺🇸 US | SS | 1204"
-      - "[ss] 21ms 🇺🇸 US 181"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 04741E07"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 2230CB87"
-      - "[ss] 22ms 🇺🇸"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 0FF5B2B5"
-      - "[ss] 22ms shadowsocks-2174909850"
-      - "[ss] 22ms [✅]"
-      - "[ss] 22ms 🇺🇸 [261.8ms +/-10ms] US"
-      - "[ss] 22ms 🇺🇸 [260.1ms +/-4ms] 4FreeIran-11cc088c09"
-      - "[vless] 23ms CA · VLESS · clashmeta · 02780C14"
-      - "[ss] 23ms 🇺🇸 SkyBit-47_2026-12-25_13-15-14"
-      - "[ss] 23ms US-199 US_1038 1.2MB/s A004-260618 [a56523986231"
-      - "[vless] 23ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 23ms 🌀 CYBERPORTAL | White Keys #895 t.me/rjsxrd"
-      - "[vmess] 23ms US · VMESS · ts-sf-v2ray · 44A9A411"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 06CF3B6C"
-      - "[vmess] 23ms US · VMESS · freeclashnode · DC1EB4AD"
-      - "[ss] 23ms SHADOWSOCKS | @PulseConfigs | 70dedc"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 10B8A724"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 117CD5B1"
-      - "[ss] 23ms 🇺🇸 [254.6ms +/-0ms] 4Sarina-865d789652"
-      - "[ss] 23ms shadowsocks-2181825003"
-      - "[ss] 23ms 🇺🇸 [348.1ms +/-1ms] shadowsocks-2174909844"
-      - "[ss] 23ms shadowsocks-2181825018"
-      - "[vmess] 24ms US · VMESS · freeclashnode · 2E5E6016"
-      - "[vmess] 24ms US · VMESS · clashmeta · B02FCC94"
-      - "[ss] 24ms 🇺🇸 US 289"
-      - "[ss] 24ms SHADOWSOCKS | @PulseConfigs | e37f21"
-      - "[ss] 24ms 🇺🇸"
-      - "[ss] 24ms shadowsocks-2172650402"
-      - "[ss] 24ms shadowsocks-2169787311"
-      - "[ss] 24ms US-003 US_1721 874KB/s B007-260618 [494325c624e2"
-      - "[vless] 25ms 🇺🇸 USA-Vless-[@BS1388] #159"
-      - "[vmess] 25ms 🇺🇸 United States-5117"
-      - "[vmess] 25ms US 🇺🇸 | @Raydikalx | 4B6512"
-      - "[ss] 25ms shadowsocks-2174909815"
-      - "[ss] 25ms 🇺🇸 US 161"
-      - "[ss] 25ms US-231 US_754 1.2MB/s F003-260618 [bec973194cc6]"
-      - "[ss] 25ms 🇺🇸 US 147"
-      - "[vmess] 25ms ZZ · VMESS · ts-sf-v2ray · 3AEAC36C"
-      - "[ss] 26ms US-213 US_307 1.1MB/s M003-260806 [1b6991f9bd6c]"
-      - "[vless] 26ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 26ms 🇺🇸 USA-Vless-[@BS1388] #181"
-      - "[vless] 26ms 🇺🇸 [386.7ms +/-7ms] vless-2208147672"
-      - "[ss] 27ms SHADOWSOCKS | @PulseConfigs | 55169c"
-      - "[ss] 27ms 🇺🇸 US 144"
-      - "[ss] 27ms 🇺🇸 @CAA_V2ray | TS"
-      - "[vmess] 27ms US · VMESS · clashmeta · 01C70FF0"
-      - "[vless] 27ms 🇺🇸 [417.8ms +/-2ms] vless-2169260287"
-      - "[ss] 27ms US-058 US_630 1.2MB/s A004-260618 [fbd42f8d4d7e]"
-      - "[ss] 27ms US-252 US_1291 1.1MB/s A004-260618 [5490771b87e4"
-      - "[vmess] 28ms US 🇺🇸 | @Raydikalx | 2763E1"
-      - "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 4a4e6c"
-      - "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
-      - "[ss] 28ms shadowsocks-2176858595"
-      - "[vless] 28ms ☕️ CNTCafé⁶⁹ • 🇺🇸 USA"
-      - "[ss] 28ms [✅]"
-      - "[vmess] 28ms ☕️ CNTCafé¹³⁶ • 🇺🇸 USA"
-      - "[vless] 28ms 🇺🇸"
-      - "[vless] 28ms 🇺🇸 #2"
-      - "[ss] 29ms [✅]"
-      - "[ss] 29ms US-243 US_1797 1.2MB/s A004-260618 [f5f8ff3db20b"
-      - "[ss] 29ms shadowsocks-2178649029"
-      - "[ss] 29ms shadowsocks-2172055602"
-      - "[vless] 30ms 🇺🇸 [296.2ms +/-1ms] vless-2169490182"
-      - "[vless] 30ms US · VLESS · clashmeta · 005F1F2C"
-      - "[ss] 30ms shadowsocks-2178648826"
-      - "[ss] 30ms SHADOWSOCKS | @PulseConfigs | daaeed"
-      - "[ss] 30ms 🇺🇸US_1653|1.1MB/s|A004-260618"
-      - "[ss] 31ms US-147 US_4 1.1MB/s B006-260618 [dab5aaba0964]"
-      - "[ss] 31ms 🇺🇸 [244.4ms +/-2ms] US"
-      - "[ss] 31ms SHADOWSOCKS | @PulseConfigs | 1070d0"
-      - "[ss] 31ms US"
-      - "[vmess] 32ms 🇺🇸 United States · Ashburn · 4a74ca33"
-      - "[vmess] 32ms US · VMESS · freeclashnode · D55FC9C3"
-      - "[vmess] 32ms US 🇺🇸 | @jojo_config | 46DAE9"
+      - "[ss] 7ms 🇺🇸 [298.4ms +/-1ms] 4Kian-9dd21c5cb9"
+      - "[vmess] 7ms ☕️ CNTCafé¹³⁶ • 🇺🇸 USA"
+      - "[vmess] 7ms US 🇺🇸 | @Raydikalx | 2763E1"
+      - "[ss] 7ms shadowsocks-2178648826"
+      - "[ss] 7ms 🇺🇸US_1653|1.1MB/s|A004-260618"
+      - "[ss] 7ms 🇺🇸 @CAA_V2ray | TS"
+      - "[ss] 7ms shadowsocks-2178649029"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 226 - xiaohe"
+      - "[ss] 7ms 🇺🇸"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 81 - xiaohe"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 69 - xiaohe"
+      - "[ss] 7ms 🇺🇸 Rose | 🇺🇸 US | SS | 394"
+      - "[ss] 7ms 🇺🇸US_1517|795KB/s|M003-260806 [1b9755b3a2d6]"
+      - "[ss] 7ms 🇺🇸 United States · New York · 874dffe6"
+      - "[ss] 7ms US-205 US_1543 1.2MB/s A004-260618 [5f2a6ed33883"
+      - "[ss] 7ms shadowsocks-2174909774"
+      - "[ss] 7ms 🌀 CYBERPORTAL | White Keys #1366 t.me/rjsxrd"
+      - "[vmess] 8ms US · VMESS · clashnode · EE3BC135"
+      - "[vmess] 8ms US · VMESS · radikal · 2EAC57B4"
+      - "[vless] 8ms @meli_proxyy"
+      - "[ss] 8ms shadowsocks-2179486727"
+      - "[ss] 8ms [source-claimed] [socket:passed] [🇺🇸 US] SS | sr"
+      - "[vless] 8ms telegram"
+      - "[vless] 8ms US · VLESS · clashnode · 04AFD912"
+      - "[ss] 8ms ☕️ CNTCafé¹¹⁵ • 🇺🇸 USA"
+      - "[ss] 8ms [11368][US][0][SS][None][ext_raw.githubuserconte"
+      - "[ss] 8ms shadowsocks-2176858595"
+      - "[vmess] 9ms 🇺🇸 United States-5117"
+      - "[vmess] 9ms ProxyRift 137"
+      - "[vmess] 9ms US 🇺🇸 | @Raydikalx | 1E1808"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 9ms US · VMESS · ts-sf-v2ray · 53D40C66"
+      - "[vmess] 9ms US · VMESS · radikal · 0C170CC3"
+      - "[vless] 10ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 11ms 🇺🇸US_634|1.0MB/s|F003-260618 [58405279a875]"
+      - "[vmess] 12ms US · VMESS · clashnode · D55FC9C3"
+      - "[ss] 12ms SHADOWSOCKS | @PulseConfigs | 91cb08"
+      - "[ss] 13ms shadowsocks-2172055610"
+      - "[vmess] 13ms US 🇺🇸 | @jojo_config | 46DAE9"
+      - "[ss] 13ms 🇺🇸 [315.3ms +/-1ms] 4Sarina-6f6286a61b"
+      - "[ss] 14ms 🇺🇸 [316.6ms +/-5ms] 4Sarina-ce60a8a2de"
+      - "[ss] 15ms ☕️ CNTCafé¹²⁴ • 🇨🇦 Canada"
+      - "[ss] 16ms shadowsocks-2178649085"
+      - "[vless] 17ms CA · VLESS · clashnode · 02780C14"
+      - "[ss] 17ms SHADOWSOCKS | @PulseConfigs | 24da24"
+      - "[ss] 18ms 🇺🇸 [237.9ms +/-2ms] 4Kian-afd1156ace"
+      - "[ss] 18ms shadowsocks-2174909778"
+      - "[vmess] 19ms US · VMESS · radikal · 10862BD1"
+      - "[vmess] 19ms US · VMESS · radikal · 30577626"
+      - "[vmess] 19ms US · VMESS · radikal · 128D14E6"
+      - "[vmess] 19ms US · VMESS · radikal · 2A1DC8FB"
+      - "[vmess] 19ms US · VMESS · radikal · 05BE8E08"
+      - "[vmess] 19ms US · VMESS · clashnode · DC1EB4AD"
+      - "[vmess] 19ms US · VMESS · radikal · 2F13FE9D"
+      - "[ss] 19ms 🇺🇸 [340.6ms +/-2ms] 4FreeIran-a36d16ba33"
+      - "[ss] 19ms shadowsocks-2179486783"
+      - "[ss] 19ms 🇺🇸 [268.6ms +/-5ms] 4Mohsen-f368a4a327"
+      - "[ss] 19ms 🇺🇸 [297.0ms +/-1ms] 4FreeIran-5a33216c94"
+      - "[ss] 19ms 🇺🇸 [257.4ms +/-2ms] 4Nika-2d2db9dd65"
+      - "[ss] 19ms 🇺🇸 [270.0ms +/-31ms] 4Mohsen-f82e2b7f2a"
+      - "[ss] 19ms Rose | SS | 129"
+      - "[ss] 19ms shadowsocks-2174909869"
+      - "[ss] 19ms Rose | SS | 76"
+      - "[ss] 19ms 🇺🇸 US 161"
+      - "[ss] 19ms 🇺🇸 [303.6ms +/-6ms] shadowsocks-1957196928"
+      - "[ss] 19ms shadowsocks-2179486670"
+      - "[ss] 19ms 🇺🇸 [237.5ms +/-0ms] 4Kian-d98651045e"
+      - "[ss] 19ms 🇺🇸 US 289"
+      - "[ss] 19ms 🇺🇸 [252.0ms +/-10ms] 4Mohsen-13674f4d4e"
+      - "[ss] 19ms [source-claimed] [socket:passed] [🇺🇸 US] SS | sr"
+      - "[vless] 19ms @Ariston_ch-267ms"
+      - "[ss] 19ms shadowsocks-2174909743"
+      - "[vless] 20ms 🇺🇸"
+      - "[ss] 20ms shadowsocks-2178648819"
       - "[hysteria2] UDP未测 ⚡"
       - "[hysteria2] UDP未测 ⚡ #2"
       - "[hysteria2] UDP未测 ⚡ #3"
@@ -2137,186 +2154,186 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "[vmess] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[trojan] 6ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 6ms 29🍀@oneclickvpnkeys"
-      - "[vless] 6ms [🇺🇸]t.me/ConfigsHub`"
-      - "[vless] 6ms @V2ray1_Ng"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[ss] 1ms US-113 US_1735 1.3MB/s M003-260806 [b68d4fffdcc4"
+      - "[vless] 1ms @Hope_Net-join-us-on-Telegram"
+      - "[ss] 1ms 29🍀@oneclickvpnkeys"
+      - "[vmess] 2ms US · VMESS · radikal · 29940C8D"
+      - "[vless] 2ms US · VLESS · clashnode · 005F1F2C"
+      - "[vmess] 2ms US · VMESS · radikal · 2E3234C9"
+      - "[vmess] 2ms telegram 🍀 DailyV2ry"
+      - "[vmess] 2ms US-047 US_2006 1.1MB/s B007-260618 [ea614aea86ba"
+      - "[vmess] 2ms US · VMESS · radikal · 239C0193"
+      - "[vmess] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vmess] 2ms US · VMESS · radikal · 25DDBD63"
+      - "[vless] 2ms ZZ · VLESS · au1rxx-v2ray · 048FF4D9"
+      - "[trojan] 2ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[ss] 2ms 🇺🇸 美国 (United States) 212 - xiaohe"
+      - "[vmess] 2ms ZZ · VMESS · clashstair · D4C19940"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 🇺🇸 美国 (United States) 86 - xiaohe"
+      - "[ss] 2ms 🇺🇸 [303.5ms +/-7ms] 4Mohsen-613ca8bb1e"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 2ms shadowsocks-2179486741"
+      - "[vless] 2ms 29🍀@oneclickvpnkeys"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub` #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #3"
+      - "[vless] 2ms telegram"
+      - "[vless] 2ms telegram #2"
+      - "[vless] 2ms @V2ray1_Ng"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #5"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #5"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 2ms ☕️ CNTCafé¹²⁷ • 🇺🇸 USA"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #8"
+      - "[vless] 2ms @meli_proxyy"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #4"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub` #2"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #5"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #9"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #10"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[vless] 2ms 🇺🇸 美国 (United States) 30 - xiaohe"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 9b2396"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[ss] 2ms US-050 US_901 855KB/s B007-260618 [a05469d95d63]"
+      - "[ss] 2ms shadowsocks-2174909831"
+      - "[ss] 2ms 🇺🇸 [289.1ms +/-2ms] 4Mohsen-79eeb7a5e6"
+      - "[ss] 2ms 🇺🇸"
+      - "[ss] 2ms 🇺🇸 美国 (United States) 88 - xiaohe"
+      - "[ss] 2ms US-003 US_1721 874KB/s B007-260618 [494325c624e2"
+      - "[vmess] 3ms US · VMESS · clashnode · 2E5E6016"
+      - "[vmess] 3ms US · VMESS · radikal · 1320CAE7"
+      - "[trojan] 3ms [🇨🇦]t.me/ConfigsHub`"
+      - "[trojan] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 3ms 🇺🇸"
+      - "[vless] 3ms US-062 美国_1227193555"
+      - "[ss] 3ms US-032 US(AzadNet.t.me)"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 3ms 🇺🇸 United States · Washington · bbcc6940"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 3ms [10568][US][0][SS][None][ext_raw.githubuserconte"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms ☕️ CNTCafé⁶⁹ • 🇺🇸 USA"
+      - "[vless] 3ms @meli_proxyy`"
+      - "[vless] 3ms @Ariston_ch-242ms"
+      - "[ss] 3ms 🇺🇸 美国 (United States) 217 - xiaohe"
+      - "[trojan] 4ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 5ms 🇺🇸 [312.8ms +/-2ms] 4Nika-7a667fd929"
+      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub`"
       - "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 6ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vmess] 7ms telegram 🍀 DailyV2ry"
-      - "[vless] 7ms ZZ · VLESS · au1rxx-v2ray · 1091F2F8"
-      - "[trojan] 7ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[ss] 6ms [✅]"
+      - "[ss] 6ms 🇺🇸 美国 (United States) 80 - xiaohe"
+      - "[vmess] 7ms US · VMESS · clashnode · 7486DBF7"
+      - "[vmess] 7ms US · VMESS · radikal · 2FAF8A4D"
+      - "[vmess] 7ms US · VMESS · radikal · 12783911"
+      - "[vmess] 7ms US · VMESS · clashnode · DAB53C3A"
       - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
       - "[vless] 7ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram`"
+      - "[ss] 7ms 🇺🇸 [294.1ms +/-8ms] shadowsocks-2178649205"
+      - "[ss] 7ms US-215 US_893 1.1MB/s A004-260618 [25e65a9b6acf]"
+      - "[ss] 7ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
       - "[vless] 7ms [🇺🇸]t.me/ConfigsHub`"
-      - "[vless] 7ms telegram"
-      - "[vless] 7ms telegram #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #3"
-      - "[vless] 7ms [🏁]t.me/ConfigsHub`"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #4"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #5"
-      - "[vless] 7ms @meli_proxyy"
-      - "[vless] 7ms @meli_proxyy`"
       - "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 7ms [🏁]t.me/ConfigsHub` #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #6"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5"
-      - "[ss] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[ss] 7ms @Hope_Net-join-us-on-Telegram"
-      - "[ss] 7ms 29🍀@oneclickvpnkeys"
-      - "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram` #2"
-      - "[trojan] 9ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[ss] 9ms 🇺🇸 [324.8ms +/-12ms] 🇺🇸"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram #3"
-      - "[ss] 10ms 🇺🇸 [259.7ms +/-6ms] 4FreeIran-fe9738dc53"
-      - "[ss] 11ms 🇺🇸 US 173"
-      - "[vless] 11ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 11ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[ss] 11ms 🇺🇸"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub` #3"
-      - "[vless] 12ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 12ms shadowsocks-2179486783"
-      - "[ss] 13ms shadowsocks-2179486734"
-      - "[ss] 14ms shadowsocks-2178649076"
-      - "[ss] 14ms shadowsocks-2174909826"
-      - "[ss] 14ms 🌀 CYBERPORTAL | White Keys #912 t.me/rjsxrd"
-      - "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 04A11D52"
-      - "[ss] 14ms shadowsocks-2174909848"
-      - "[ss] 14ms 🇺🇸 [267.2ms +/-2ms] shadowsocks-2178648945"
-      - "[ss] 14ms SHADOWSOCKS | @PulseConfigs | 5d4096"
-      - "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 13BC2B17"
-      - "[ss] 14ms 🇺🇸 [287.4ms +/-12ms] 4FreeIran-91e4f59c52"
-      - "[vless] 14ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 14ms [🇺🇸]t.me/ConfigsHub`"
-      - "[ss] 15ms 🇺🇸 [277.3ms +/-2ms] Telegram"
-      - "[ss] 15ms SHADOWSOCKS | @PulseConfigs | 28dfd6"
-      - "[vmess] 15ms US · VMESS · clashmeta · 03C0F6E1"
-      - "[ss] 15ms 🇺🇸 [334.1ms +/-2ms] shadowsocks-2175252715"
-      - "[ss] 15ms 🇺🇸 [267.4ms +/-1ms] 4Sarina-22cf75049f"
-      - "[ss] 15ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 15ms 🇺🇸 [322.5ms +/-1ms] shadowsocks-2200069459"
-      - "[ss] 15ms 🇺🇸"
-      - "[ss] 16ms shadowsocks-2174909849"
-      - "[vless] 16ms [🇨🇦]t.me/ConfigsHub`"
-      - "[ss] 16ms 🇺🇸"
-      - "[ss] 16ms 🔒Pr0xySh4rk🦈[SS][38][🇺🇸][503.4Mbps][102ms]"
-      - "[ss] 16ms 🇺🇸 [269.0ms +/-0ms] 4Jadi-81054f93b9"
-      - "[vmess] 17ms ZZ · VMESS · au1rxx-v2ray · 563964B5"
-      - "[trojan] 17ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
-      - "[vmess] 17ms US · VMESS · clashmeta · 0905400F"
-      - "[vless] 17ms telegram"
-      - "[ss] 17ms 🇺🇸 [275.0ms +/-1ms] shadowsocks-2205943002"
-      - "[ss] 17ms 🇺🇸 @CAA_V2ray | TS"
-      - "[ss] 17ms [✅]"
-      - "[vmess] 18ms US · VMESS · ts-sf-v2ray · 3BADC996"
-      - "[ss] 18ms [11542][US][0][SS][None][ext_raw.githubuserconte"
-      - "[ss] 18ms 🇺🇸"
-      - "[vmess] 19ms 🇺🇸 SkyBit-160_2026-12-24_10-28-59"
-      - "[vless] 19ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 19ms [🇺🇸]t.me/ConfigsHub`"
-      - "[ss] 19ms 🇺🇸 @CAA_V2ray | TS"
-      - "[vless] 20ms [🇨🇦]t.me/ConfigsHub`"
-      - "[ss] 21ms 🇺🇸 Rose | 🇺🇸 US | SS | 1204"
-      - "[ss] 21ms 🇺🇸 US 181"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 04741E07"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 2230CB87"
-      - "[ss] 22ms 🇺🇸"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 0FF5B2B5"
-      - "[ss] 22ms shadowsocks-2174909850"
-      - "[ss] 22ms [✅]"
-      - "[ss] 22ms 🇺🇸 [261.8ms +/-10ms] US"
-      - "[ss] 22ms 🇺🇸 [260.1ms +/-4ms] 4FreeIran-11cc088c09"
-      - "[vless] 23ms CA · VLESS · clashmeta · 02780C14"
-      - "[ss] 23ms 🇺🇸 SkyBit-47_2026-12-25_13-15-14"
-      - "[ss] 23ms US-199 US_1038 1.2MB/s A004-260618 [a56523986231"
-      - "[vless] 23ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 23ms 🌀 CYBERPORTAL | White Keys #895 t.me/rjsxrd"
-      - "[vmess] 23ms US · VMESS · ts-sf-v2ray · 44A9A411"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 06CF3B6C"
-      - "[vmess] 23ms US · VMESS · freeclashnode · DC1EB4AD"
-      - "[ss] 23ms SHADOWSOCKS | @PulseConfigs | 70dedc"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 10B8A724"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 117CD5B1"
-      - "[ss] 23ms 🇺🇸 [254.6ms +/-0ms] 4Sarina-865d789652"
-      - "[ss] 23ms shadowsocks-2181825003"
-      - "[ss] 23ms 🇺🇸 [348.1ms +/-1ms] shadowsocks-2174909844"
-      - "[ss] 23ms shadowsocks-2181825018"
-      - "[vmess] 24ms US · VMESS · freeclashnode · 2E5E6016"
-      - "[vmess] 24ms US · VMESS · clashmeta · B02FCC94"
-      - "[ss] 24ms 🇺🇸 US 289"
-      - "[ss] 24ms SHADOWSOCKS | @PulseConfigs | e37f21"
-      - "[ss] 24ms 🇺🇸"
-      - "[ss] 24ms shadowsocks-2172650402"
-      - "[ss] 24ms shadowsocks-2169787311"
-      - "[ss] 24ms US-003 US_1721 874KB/s B007-260618 [494325c624e2"
-      - "[vless] 25ms 🇺🇸 USA-Vless-[@BS1388] #159"
-      - "[vmess] 25ms 🇺🇸 United States-5117"
-      - "[vmess] 25ms US 🇺🇸 | @Raydikalx | 4B6512"
-      - "[ss] 25ms shadowsocks-2174909815"
-      - "[ss] 25ms 🇺🇸 US 161"
-      - "[ss] 25ms US-231 US_754 1.2MB/s F003-260618 [bec973194cc6]"
-      - "[ss] 25ms 🇺🇸 US 147"
-      - "[vmess] 25ms ZZ · VMESS · ts-sf-v2ray · 3AEAC36C"
-      - "[ss] 26ms US-213 US_307 1.1MB/s M003-260806 [1b6991f9bd6c]"
-      - "[vless] 26ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 26ms 🇺🇸 USA-Vless-[@BS1388] #181"
-      - "[vless] 26ms 🇺🇸 [386.7ms +/-7ms] vless-2208147672"
-      - "[ss] 27ms SHADOWSOCKS | @PulseConfigs | 55169c"
-      - "[ss] 27ms 🇺🇸 US 144"
-      - "[ss] 27ms 🇺🇸 @CAA_V2ray | TS"
-      - "[vmess] 27ms US · VMESS · clashmeta · 01C70FF0"
-      - "[vless] 27ms 🇺🇸 [417.8ms +/-2ms] vless-2169260287"
-      - "[ss] 27ms US-058 US_630 1.2MB/s A004-260618 [fbd42f8d4d7e]"
-      - "[ss] 27ms US-252 US_1291 1.1MB/s A004-260618 [5490771b87e4"
-      - "[vmess] 28ms US 🇺🇸 | @Raydikalx | 2763E1"
-      - "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 4a4e6c"
-      - "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
-      - "[ss] 28ms shadowsocks-2176858595"
-      - "[vless] 28ms ☕️ CNTCafé⁶⁹ • 🇺🇸 USA"
-      - "[ss] 28ms [✅]"
-      - "[vmess] 28ms ☕️ CNTCafé¹³⁶ • 🇺🇸 USA"
-      - "[vless] 28ms 🇺🇸"
-      - "[vless] 28ms 🇺🇸 #2"
-      - "[ss] 29ms [✅]"
-      - "[ss] 29ms US-243 US_1797 1.2MB/s A004-260618 [f5f8ff3db20b"
-      - "[ss] 29ms shadowsocks-2178649029"
-      - "[ss] 29ms shadowsocks-2172055602"
-      - "[vless] 30ms 🇺🇸 [296.2ms +/-1ms] vless-2169490182"
-      - "[vless] 30ms US · VLESS · clashmeta · 005F1F2C"
-      - "[ss] 30ms shadowsocks-2178648826"
-      - "[ss] 30ms SHADOWSOCKS | @PulseConfigs | daaeed"
-      - "[ss] 30ms 🇺🇸US_1653|1.1MB/s|A004-260618"
-      - "[ss] 31ms US-147 US_4 1.1MB/s B006-260618 [dab5aaba0964]"
-      - "[ss] 31ms 🇺🇸 [244.4ms +/-2ms] US"
-      - "[ss] 31ms SHADOWSOCKS | @PulseConfigs | 1070d0"
-      - "[ss] 31ms US"
-      - "[vmess] 32ms 🇺🇸 United States · Ashburn · 4a74ca33"
-      - "[vmess] 32ms US · VMESS · freeclashnode · D55FC9C3"
-      - "[vmess] 32ms US 🇺🇸 | @jojo_config | 46DAE9"
+      - "[ss] 7ms 🇺🇸 [298.4ms +/-1ms] 4Kian-9dd21c5cb9"
+      - "[vmess] 7ms ☕️ CNTCafé¹³⁶ • 🇺🇸 USA"
+      - "[vmess] 7ms US 🇺🇸 | @Raydikalx | 2763E1"
+      - "[ss] 7ms shadowsocks-2178648826"
+      - "[ss] 7ms 🇺🇸US_1653|1.1MB/s|A004-260618"
+      - "[ss] 7ms 🇺🇸 @CAA_V2ray | TS"
+      - "[ss] 7ms shadowsocks-2178649029"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 226 - xiaohe"
+      - "[ss] 7ms 🇺🇸"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 81 - xiaohe"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 69 - xiaohe"
+      - "[ss] 7ms 🇺🇸 Rose | 🇺🇸 US | SS | 394"
+      - "[ss] 7ms 🇺🇸US_1517|795KB/s|M003-260806 [1b9755b3a2d6]"
+      - "[ss] 7ms 🇺🇸 United States · New York · 874dffe6"
+      - "[ss] 7ms US-205 US_1543 1.2MB/s A004-260618 [5f2a6ed33883"
+      - "[ss] 7ms shadowsocks-2174909774"
+      - "[ss] 7ms 🌀 CYBERPORTAL | White Keys #1366 t.me/rjsxrd"
+      - "[vmess] 8ms US · VMESS · clashnode · EE3BC135"
+      - "[vmess] 8ms US · VMESS · radikal · 2EAC57B4"
+      - "[vless] 8ms @meli_proxyy"
+      - "[ss] 8ms shadowsocks-2179486727"
+      - "[ss] 8ms [source-claimed] [socket:passed] [🇺🇸 US] SS | sr"
+      - "[vless] 8ms telegram"
+      - "[vless] 8ms US · VLESS · clashnode · 04AFD912"
+      - "[ss] 8ms ☕️ CNTCafé¹¹⁵ • 🇺🇸 USA"
+      - "[ss] 8ms [11368][US][0][SS][None][ext_raw.githubuserconte"
+      - "[ss] 8ms shadowsocks-2176858595"
+      - "[vmess] 9ms 🇺🇸 United States-5117"
+      - "[vmess] 9ms ProxyRift 137"
+      - "[vmess] 9ms US 🇺🇸 | @Raydikalx | 1E1808"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 9ms US · VMESS · ts-sf-v2ray · 53D40C66"
+      - "[vmess] 9ms US · VMESS · radikal · 0C170CC3"
+      - "[vless] 10ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 11ms 🇺🇸US_634|1.0MB/s|F003-260618 [58405279a875]"
+      - "[vmess] 12ms US · VMESS · clashnode · D55FC9C3"
+      - "[ss] 12ms SHADOWSOCKS | @PulseConfigs | 91cb08"
+      - "[ss] 13ms shadowsocks-2172055610"
+      - "[vmess] 13ms US 🇺🇸 | @jojo_config | 46DAE9"
+      - "[ss] 13ms 🇺🇸 [315.3ms +/-1ms] 4Sarina-6f6286a61b"
+      - "[ss] 14ms 🇺🇸 [316.6ms +/-5ms] 4Sarina-ce60a8a2de"
+      - "[ss] 15ms ☕️ CNTCafé¹²⁴ • 🇨🇦 Canada"
+      - "[ss] 16ms shadowsocks-2178649085"
+      - "[vless] 17ms CA · VLESS · clashnode · 02780C14"
+      - "[ss] 17ms SHADOWSOCKS | @PulseConfigs | 24da24"
+      - "[ss] 18ms 🇺🇸 [237.9ms +/-2ms] 4Kian-afd1156ace"
+      - "[ss] 18ms shadowsocks-2174909778"
+      - "[vmess] 19ms US · VMESS · radikal · 10862BD1"
+      - "[vmess] 19ms US · VMESS · radikal · 30577626"
+      - "[vmess] 19ms US · VMESS · radikal · 128D14E6"
+      - "[vmess] 19ms US · VMESS · radikal · 2A1DC8FB"
+      - "[vmess] 19ms US · VMESS · radikal · 05BE8E08"
+      - "[vmess] 19ms US · VMESS · clashnode · DC1EB4AD"
+      - "[vmess] 19ms US · VMESS · radikal · 2F13FE9D"
+      - "[ss] 19ms 🇺🇸 [340.6ms +/-2ms] 4FreeIran-a36d16ba33"
+      - "[ss] 19ms shadowsocks-2179486783"
+      - "[ss] 19ms 🇺🇸 [268.6ms +/-5ms] 4Mohsen-f368a4a327"
+      - "[ss] 19ms 🇺🇸 [297.0ms +/-1ms] 4FreeIran-5a33216c94"
+      - "[ss] 19ms 🇺🇸 [257.4ms +/-2ms] 4Nika-2d2db9dd65"
+      - "[ss] 19ms 🇺🇸 [270.0ms +/-31ms] 4Mohsen-f82e2b7f2a"
+      - "[ss] 19ms Rose | SS | 129"
+      - "[ss] 19ms shadowsocks-2174909869"
+      - "[ss] 19ms Rose | SS | 76"
+      - "[ss] 19ms 🇺🇸 US 161"
+      - "[ss] 19ms 🇺🇸 [303.6ms +/-6ms] shadowsocks-1957196928"
+      - "[ss] 19ms shadowsocks-2179486670"
+      - "[ss] 19ms 🇺🇸 [237.5ms +/-0ms] 4Kian-d98651045e"
+      - "[ss] 19ms 🇺🇸 US 289"
+      - "[ss] 19ms 🇺🇸 [252.0ms +/-10ms] 4Mohsen-13674f4d4e"
+      - "[ss] 19ms [source-claimed] [socket:passed] [🇺🇸 US] SS | sr"
+      - "[vless] 19ms @Ariston_ch-267ms"
+      - "[ss] 19ms shadowsocks-2174909743"
+      - "[vless] 20ms 🇺🇸"
+      - "[ss] 20ms shadowsocks-2178648819"
       - "[hysteria2] UDP未测 ⚡"
       - "[hysteria2] UDP未测 ⚡ #2"
       - "[hysteria2] UDP未测 ⚡ #3"
@@ -2343,186 +2360,186 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "[vmess] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[trojan] 6ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 6ms 29🍀@oneclickvpnkeys"
-      - "[vless] 6ms [🇺🇸]t.me/ConfigsHub`"
-      - "[vless] 6ms @V2ray1_Ng"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[ss] 1ms US-113 US_1735 1.3MB/s M003-260806 [b68d4fffdcc4"
+      - "[vless] 1ms @Hope_Net-join-us-on-Telegram"
+      - "[ss] 1ms 29🍀@oneclickvpnkeys"
+      - "[vmess] 2ms US · VMESS · radikal · 29940C8D"
+      - "[vless] 2ms US · VLESS · clashnode · 005F1F2C"
+      - "[vmess] 2ms US · VMESS · radikal · 2E3234C9"
+      - "[vmess] 2ms telegram 🍀 DailyV2ry"
+      - "[vmess] 2ms US-047 US_2006 1.1MB/s B007-260618 [ea614aea86ba"
+      - "[vmess] 2ms US · VMESS · radikal · 239C0193"
+      - "[vmess] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vmess] 2ms US · VMESS · radikal · 25DDBD63"
+      - "[vless] 2ms ZZ · VLESS · au1rxx-v2ray · 048FF4D9"
+      - "[trojan] 2ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[ss] 2ms 🇺🇸 美国 (United States) 212 - xiaohe"
+      - "[vmess] 2ms ZZ · VMESS · clashstair · D4C19940"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 🇺🇸 美国 (United States) 86 - xiaohe"
+      - "[ss] 2ms 🇺🇸 [303.5ms +/-7ms] 4Mohsen-613ca8bb1e"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 2ms shadowsocks-2179486741"
+      - "[vless] 2ms 29🍀@oneclickvpnkeys"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub` #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #3"
+      - "[vless] 2ms telegram"
+      - "[vless] 2ms telegram #2"
+      - "[vless] 2ms @V2ray1_Ng"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #5"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #5"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 2ms ☕️ CNTCafé¹²⁷ • 🇺🇸 USA"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #8"
+      - "[vless] 2ms @meli_proxyy"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #4"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub` #2"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #5"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #9"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #10"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[vless] 2ms 🇺🇸 美国 (United States) 30 - xiaohe"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 9b2396"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[ss] 2ms US-050 US_901 855KB/s B007-260618 [a05469d95d63]"
+      - "[ss] 2ms shadowsocks-2174909831"
+      - "[ss] 2ms 🇺🇸 [289.1ms +/-2ms] 4Mohsen-79eeb7a5e6"
+      - "[ss] 2ms 🇺🇸"
+      - "[ss] 2ms 🇺🇸 美国 (United States) 88 - xiaohe"
+      - "[ss] 2ms US-003 US_1721 874KB/s B007-260618 [494325c624e2"
+      - "[vmess] 3ms US · VMESS · clashnode · 2E5E6016"
+      - "[vmess] 3ms US · VMESS · radikal · 1320CAE7"
+      - "[trojan] 3ms [🇨🇦]t.me/ConfigsHub`"
+      - "[trojan] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 3ms 🇺🇸"
+      - "[vless] 3ms US-062 美国_1227193555"
+      - "[ss] 3ms US-032 US(AzadNet.t.me)"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 3ms 🇺🇸 United States · Washington · bbcc6940"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 3ms [10568][US][0][SS][None][ext_raw.githubuserconte"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms ☕️ CNTCafé⁶⁹ • 🇺🇸 USA"
+      - "[vless] 3ms @meli_proxyy`"
+      - "[vless] 3ms @Ariston_ch-242ms"
+      - "[ss] 3ms 🇺🇸 美国 (United States) 217 - xiaohe"
+      - "[trojan] 4ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 5ms 🇺🇸 [312.8ms +/-2ms] 4Nika-7a667fd929"
+      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub`"
       - "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 6ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vmess] 7ms telegram 🍀 DailyV2ry"
-      - "[vless] 7ms ZZ · VLESS · au1rxx-v2ray · 1091F2F8"
-      - "[trojan] 7ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[ss] 6ms [✅]"
+      - "[ss] 6ms 🇺🇸 美国 (United States) 80 - xiaohe"
+      - "[vmess] 7ms US · VMESS · clashnode · 7486DBF7"
+      - "[vmess] 7ms US · VMESS · radikal · 2FAF8A4D"
+      - "[vmess] 7ms US · VMESS · radikal · 12783911"
+      - "[vmess] 7ms US · VMESS · clashnode · DAB53C3A"
       - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
       - "[vless] 7ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram`"
+      - "[ss] 7ms 🇺🇸 [294.1ms +/-8ms] shadowsocks-2178649205"
+      - "[ss] 7ms US-215 US_893 1.1MB/s A004-260618 [25e65a9b6acf]"
+      - "[ss] 7ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
       - "[vless] 7ms [🇺🇸]t.me/ConfigsHub`"
-      - "[vless] 7ms telegram"
-      - "[vless] 7ms telegram #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #3"
-      - "[vless] 7ms [🏁]t.me/ConfigsHub`"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #4"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #5"
-      - "[vless] 7ms @meli_proxyy"
-      - "[vless] 7ms @meli_proxyy`"
       - "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 7ms [🏁]t.me/ConfigsHub` #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #6"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5"
-      - "[ss] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[ss] 7ms @Hope_Net-join-us-on-Telegram"
-      - "[ss] 7ms 29🍀@oneclickvpnkeys"
-      - "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram` #2"
-      - "[trojan] 9ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[ss] 9ms 🇺🇸 [324.8ms +/-12ms] 🇺🇸"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram #3"
-      - "[ss] 10ms 🇺🇸 [259.7ms +/-6ms] 4FreeIran-fe9738dc53"
-      - "[ss] 11ms 🇺🇸 US 173"
-      - "[vless] 11ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 11ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[ss] 11ms 🇺🇸"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub` #3"
-      - "[vless] 12ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 12ms shadowsocks-2179486783"
-      - "[ss] 13ms shadowsocks-2179486734"
-      - "[ss] 14ms shadowsocks-2178649076"
-      - "[ss] 14ms shadowsocks-2174909826"
-      - "[ss] 14ms 🌀 CYBERPORTAL | White Keys #912 t.me/rjsxrd"
-      - "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 04A11D52"
-      - "[ss] 14ms shadowsocks-2174909848"
-      - "[ss] 14ms 🇺🇸 [267.2ms +/-2ms] shadowsocks-2178648945"
-      - "[ss] 14ms SHADOWSOCKS | @PulseConfigs | 5d4096"
-      - "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 13BC2B17"
-      - "[ss] 14ms 🇺🇸 [287.4ms +/-12ms] 4FreeIran-91e4f59c52"
-      - "[vless] 14ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 14ms [🇺🇸]t.me/ConfigsHub`"
-      - "[ss] 15ms 🇺🇸 [277.3ms +/-2ms] Telegram"
-      - "[ss] 15ms SHADOWSOCKS | @PulseConfigs | 28dfd6"
-      - "[vmess] 15ms US · VMESS · clashmeta · 03C0F6E1"
-      - "[ss] 15ms 🇺🇸 [334.1ms +/-2ms] shadowsocks-2175252715"
-      - "[ss] 15ms 🇺🇸 [267.4ms +/-1ms] 4Sarina-22cf75049f"
-      - "[ss] 15ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 15ms 🇺🇸 [322.5ms +/-1ms] shadowsocks-2200069459"
-      - "[ss] 15ms 🇺🇸"
-      - "[ss] 16ms shadowsocks-2174909849"
-      - "[vless] 16ms [🇨🇦]t.me/ConfigsHub`"
-      - "[ss] 16ms 🇺🇸"
-      - "[ss] 16ms 🔒Pr0xySh4rk🦈[SS][38][🇺🇸][503.4Mbps][102ms]"
-      - "[ss] 16ms 🇺🇸 [269.0ms +/-0ms] 4Jadi-81054f93b9"
-      - "[vmess] 17ms ZZ · VMESS · au1rxx-v2ray · 563964B5"
-      - "[trojan] 17ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
-      - "[vmess] 17ms US · VMESS · clashmeta · 0905400F"
-      - "[vless] 17ms telegram"
-      - "[ss] 17ms 🇺🇸 [275.0ms +/-1ms] shadowsocks-2205943002"
-      - "[ss] 17ms 🇺🇸 @CAA_V2ray | TS"
-      - "[ss] 17ms [✅]"
-      - "[vmess] 18ms US · VMESS · ts-sf-v2ray · 3BADC996"
-      - "[ss] 18ms [11542][US][0][SS][None][ext_raw.githubuserconte"
-      - "[ss] 18ms 🇺🇸"
-      - "[vmess] 19ms 🇺🇸 SkyBit-160_2026-12-24_10-28-59"
-      - "[vless] 19ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 19ms [🇺🇸]t.me/ConfigsHub`"
-      - "[ss] 19ms 🇺🇸 @CAA_V2ray | TS"
-      - "[vless] 20ms [🇨🇦]t.me/ConfigsHub`"
-      - "[ss] 21ms 🇺🇸 Rose | 🇺🇸 US | SS | 1204"
-      - "[ss] 21ms 🇺🇸 US 181"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 04741E07"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 2230CB87"
-      - "[ss] 22ms 🇺🇸"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 0FF5B2B5"
-      - "[ss] 22ms shadowsocks-2174909850"
-      - "[ss] 22ms [✅]"
-      - "[ss] 22ms 🇺🇸 [261.8ms +/-10ms] US"
-      - "[ss] 22ms 🇺🇸 [260.1ms +/-4ms] 4FreeIran-11cc088c09"
-      - "[vless] 23ms CA · VLESS · clashmeta · 02780C14"
-      - "[ss] 23ms 🇺🇸 SkyBit-47_2026-12-25_13-15-14"
-      - "[ss] 23ms US-199 US_1038 1.2MB/s A004-260618 [a56523986231"
-      - "[vless] 23ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 23ms 🌀 CYBERPORTAL | White Keys #895 t.me/rjsxrd"
-      - "[vmess] 23ms US · VMESS · ts-sf-v2ray · 44A9A411"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 06CF3B6C"
-      - "[vmess] 23ms US · VMESS · freeclashnode · DC1EB4AD"
-      - "[ss] 23ms SHADOWSOCKS | @PulseConfigs | 70dedc"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 10B8A724"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 117CD5B1"
-      - "[ss] 23ms 🇺🇸 [254.6ms +/-0ms] 4Sarina-865d789652"
-      - "[ss] 23ms shadowsocks-2181825003"
-      - "[ss] 23ms 🇺🇸 [348.1ms +/-1ms] shadowsocks-2174909844"
-      - "[ss] 23ms shadowsocks-2181825018"
-      - "[vmess] 24ms US · VMESS · freeclashnode · 2E5E6016"
-      - "[vmess] 24ms US · VMESS · clashmeta · B02FCC94"
-      - "[ss] 24ms 🇺🇸 US 289"
-      - "[ss] 24ms SHADOWSOCKS | @PulseConfigs | e37f21"
-      - "[ss] 24ms 🇺🇸"
-      - "[ss] 24ms shadowsocks-2172650402"
-      - "[ss] 24ms shadowsocks-2169787311"
-      - "[ss] 24ms US-003 US_1721 874KB/s B007-260618 [494325c624e2"
-      - "[vless] 25ms 🇺🇸 USA-Vless-[@BS1388] #159"
-      - "[vmess] 25ms 🇺🇸 United States-5117"
-      - "[vmess] 25ms US 🇺🇸 | @Raydikalx | 4B6512"
-      - "[ss] 25ms shadowsocks-2174909815"
-      - "[ss] 25ms 🇺🇸 US 161"
-      - "[ss] 25ms US-231 US_754 1.2MB/s F003-260618 [bec973194cc6]"
-      - "[ss] 25ms 🇺🇸 US 147"
-      - "[vmess] 25ms ZZ · VMESS · ts-sf-v2ray · 3AEAC36C"
-      - "[ss] 26ms US-213 US_307 1.1MB/s M003-260806 [1b6991f9bd6c]"
-      - "[vless] 26ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 26ms 🇺🇸 USA-Vless-[@BS1388] #181"
-      - "[vless] 26ms 🇺🇸 [386.7ms +/-7ms] vless-2208147672"
-      - "[ss] 27ms SHADOWSOCKS | @PulseConfigs | 55169c"
-      - "[ss] 27ms 🇺🇸 US 144"
-      - "[ss] 27ms 🇺🇸 @CAA_V2ray | TS"
-      - "[vmess] 27ms US · VMESS · clashmeta · 01C70FF0"
-      - "[vless] 27ms 🇺🇸 [417.8ms +/-2ms] vless-2169260287"
-      - "[ss] 27ms US-058 US_630 1.2MB/s A004-260618 [fbd42f8d4d7e]"
-      - "[ss] 27ms US-252 US_1291 1.1MB/s A004-260618 [5490771b87e4"
-      - "[vmess] 28ms US 🇺🇸 | @Raydikalx | 2763E1"
-      - "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 4a4e6c"
-      - "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
-      - "[ss] 28ms shadowsocks-2176858595"
-      - "[vless] 28ms ☕️ CNTCafé⁶⁹ • 🇺🇸 USA"
-      - "[ss] 28ms [✅]"
-      - "[vmess] 28ms ☕️ CNTCafé¹³⁶ • 🇺🇸 USA"
-      - "[vless] 28ms 🇺🇸"
-      - "[vless] 28ms 🇺🇸 #2"
-      - "[ss] 29ms [✅]"
-      - "[ss] 29ms US-243 US_1797 1.2MB/s A004-260618 [f5f8ff3db20b"
-      - "[ss] 29ms shadowsocks-2178649029"
-      - "[ss] 29ms shadowsocks-2172055602"
-      - "[vless] 30ms 🇺🇸 [296.2ms +/-1ms] vless-2169490182"
-      - "[vless] 30ms US · VLESS · clashmeta · 005F1F2C"
-      - "[ss] 30ms shadowsocks-2178648826"
-      - "[ss] 30ms SHADOWSOCKS | @PulseConfigs | daaeed"
-      - "[ss] 30ms 🇺🇸US_1653|1.1MB/s|A004-260618"
-      - "[ss] 31ms US-147 US_4 1.1MB/s B006-260618 [dab5aaba0964]"
-      - "[ss] 31ms 🇺🇸 [244.4ms +/-2ms] US"
-      - "[ss] 31ms SHADOWSOCKS | @PulseConfigs | 1070d0"
-      - "[ss] 31ms US"
-      - "[vmess] 32ms 🇺🇸 United States · Ashburn · 4a74ca33"
-      - "[vmess] 32ms US · VMESS · freeclashnode · D55FC9C3"
-      - "[vmess] 32ms US 🇺🇸 | @jojo_config | 46DAE9"
+      - "[ss] 7ms 🇺🇸 [298.4ms +/-1ms] 4Kian-9dd21c5cb9"
+      - "[vmess] 7ms ☕️ CNTCafé¹³⁶ • 🇺🇸 USA"
+      - "[vmess] 7ms US 🇺🇸 | @Raydikalx | 2763E1"
+      - "[ss] 7ms shadowsocks-2178648826"
+      - "[ss] 7ms 🇺🇸US_1653|1.1MB/s|A004-260618"
+      - "[ss] 7ms 🇺🇸 @CAA_V2ray | TS"
+      - "[ss] 7ms shadowsocks-2178649029"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 226 - xiaohe"
+      - "[ss] 7ms 🇺🇸"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 81 - xiaohe"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 69 - xiaohe"
+      - "[ss] 7ms 🇺🇸 Rose | 🇺🇸 US | SS | 394"
+      - "[ss] 7ms 🇺🇸US_1517|795KB/s|M003-260806 [1b9755b3a2d6]"
+      - "[ss] 7ms 🇺🇸 United States · New York · 874dffe6"
+      - "[ss] 7ms US-205 US_1543 1.2MB/s A004-260618 [5f2a6ed33883"
+      - "[ss] 7ms shadowsocks-2174909774"
+      - "[ss] 7ms 🌀 CYBERPORTAL | White Keys #1366 t.me/rjsxrd"
+      - "[vmess] 8ms US · VMESS · clashnode · EE3BC135"
+      - "[vmess] 8ms US · VMESS · radikal · 2EAC57B4"
+      - "[vless] 8ms @meli_proxyy"
+      - "[ss] 8ms shadowsocks-2179486727"
+      - "[ss] 8ms [source-claimed] [socket:passed] [🇺🇸 US] SS | sr"
+      - "[vless] 8ms telegram"
+      - "[vless] 8ms US · VLESS · clashnode · 04AFD912"
+      - "[ss] 8ms ☕️ CNTCafé¹¹⁵ • 🇺🇸 USA"
+      - "[ss] 8ms [11368][US][0][SS][None][ext_raw.githubuserconte"
+      - "[ss] 8ms shadowsocks-2176858595"
+      - "[vmess] 9ms 🇺🇸 United States-5117"
+      - "[vmess] 9ms ProxyRift 137"
+      - "[vmess] 9ms US 🇺🇸 | @Raydikalx | 1E1808"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 9ms US · VMESS · ts-sf-v2ray · 53D40C66"
+      - "[vmess] 9ms US · VMESS · radikal · 0C170CC3"
+      - "[vless] 10ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 11ms 🇺🇸US_634|1.0MB/s|F003-260618 [58405279a875]"
+      - "[vmess] 12ms US · VMESS · clashnode · D55FC9C3"
+      - "[ss] 12ms SHADOWSOCKS | @PulseConfigs | 91cb08"
+      - "[ss] 13ms shadowsocks-2172055610"
+      - "[vmess] 13ms US 🇺🇸 | @jojo_config | 46DAE9"
+      - "[ss] 13ms 🇺🇸 [315.3ms +/-1ms] 4Sarina-6f6286a61b"
+      - "[ss] 14ms 🇺🇸 [316.6ms +/-5ms] 4Sarina-ce60a8a2de"
+      - "[ss] 15ms ☕️ CNTCafé¹²⁴ • 🇨🇦 Canada"
+      - "[ss] 16ms shadowsocks-2178649085"
+      - "[vless] 17ms CA · VLESS · clashnode · 02780C14"
+      - "[ss] 17ms SHADOWSOCKS | @PulseConfigs | 24da24"
+      - "[ss] 18ms 🇺🇸 [237.9ms +/-2ms] 4Kian-afd1156ace"
+      - "[ss] 18ms shadowsocks-2174909778"
+      - "[vmess] 19ms US · VMESS · radikal · 10862BD1"
+      - "[vmess] 19ms US · VMESS · radikal · 30577626"
+      - "[vmess] 19ms US · VMESS · radikal · 128D14E6"
+      - "[vmess] 19ms US · VMESS · radikal · 2A1DC8FB"
+      - "[vmess] 19ms US · VMESS · radikal · 05BE8E08"
+      - "[vmess] 19ms US · VMESS · clashnode · DC1EB4AD"
+      - "[vmess] 19ms US · VMESS · radikal · 2F13FE9D"
+      - "[ss] 19ms 🇺🇸 [340.6ms +/-2ms] 4FreeIran-a36d16ba33"
+      - "[ss] 19ms shadowsocks-2179486783"
+      - "[ss] 19ms 🇺🇸 [268.6ms +/-5ms] 4Mohsen-f368a4a327"
+      - "[ss] 19ms 🇺🇸 [297.0ms +/-1ms] 4FreeIran-5a33216c94"
+      - "[ss] 19ms 🇺🇸 [257.4ms +/-2ms] 4Nika-2d2db9dd65"
+      - "[ss] 19ms 🇺🇸 [270.0ms +/-31ms] 4Mohsen-f82e2b7f2a"
+      - "[ss] 19ms Rose | SS | 129"
+      - "[ss] 19ms shadowsocks-2174909869"
+      - "[ss] 19ms Rose | SS | 76"
+      - "[ss] 19ms 🇺🇸 US 161"
+      - "[ss] 19ms 🇺🇸 [303.6ms +/-6ms] shadowsocks-1957196928"
+      - "[ss] 19ms shadowsocks-2179486670"
+      - "[ss] 19ms 🇺🇸 [237.5ms +/-0ms] 4Kian-d98651045e"
+      - "[ss] 19ms 🇺🇸 US 289"
+      - "[ss] 19ms 🇺🇸 [252.0ms +/-10ms] 4Mohsen-13674f4d4e"
+      - "[ss] 19ms [source-claimed] [socket:passed] [🇺🇸 US] SS | sr"
+      - "[vless] 19ms @Ariston_ch-267ms"
+      - "[ss] 19ms shadowsocks-2174909743"
+      - "[vless] 20ms 🇺🇸"
+      - "[ss] 20ms shadowsocks-2178648819"
       - "[hysteria2] UDP未测 ⚡"
       - "[hysteria2] UDP未测 ⚡ #2"
       - "[hysteria2] UDP未测 ⚡ #3"
@@ -2549,186 +2566,186 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "[vmess] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[trojan] 6ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 6ms 29🍀@oneclickvpnkeys"
-      - "[vless] 6ms [🇺🇸]t.me/ConfigsHub`"
-      - "[vless] 6ms @V2ray1_Ng"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[ss] 1ms US-113 US_1735 1.3MB/s M003-260806 [b68d4fffdcc4"
+      - "[vless] 1ms @Hope_Net-join-us-on-Telegram"
+      - "[ss] 1ms 29🍀@oneclickvpnkeys"
+      - "[vmess] 2ms US · VMESS · radikal · 29940C8D"
+      - "[vless] 2ms US · VLESS · clashnode · 005F1F2C"
+      - "[vmess] 2ms US · VMESS · radikal · 2E3234C9"
+      - "[vmess] 2ms telegram 🍀 DailyV2ry"
+      - "[vmess] 2ms US-047 US_2006 1.1MB/s B007-260618 [ea614aea86ba"
+      - "[vmess] 2ms US · VMESS · radikal · 239C0193"
+      - "[vmess] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vmess] 2ms US · VMESS · radikal · 25DDBD63"
+      - "[vless] 2ms ZZ · VLESS · au1rxx-v2ray · 048FF4D9"
+      - "[trojan] 2ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇧🇷®️Brazil©️Casa"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[ss] 2ms 🇺🇸 美国 (United States) 212 - xiaohe"
+      - "[vmess] 2ms ZZ · VMESS · clashstair · D4C19940"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 🇺🇸 美国 (United States) 86 - xiaohe"
+      - "[ss] 2ms 🇺🇸 [303.5ms +/-7ms] 4Mohsen-613ca8bb1e"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram`"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #2"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub`"
+      - "[ss] 2ms shadowsocks-2179486741"
+      - "[vless] 2ms 29🍀@oneclickvpnkeys"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub` #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #2"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #3"
+      - "[vless] 2ms telegram"
+      - "[vless] 2ms telegram #2"
+      - "[vless] 2ms @V2ray1_Ng"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #4"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #5"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #5"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 2ms ☕️ CNTCafé¹²⁷ • 🇺🇸 USA"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub`"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #7"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #8"
+      - "[vless] 2ms @meli_proxyy"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #4"
+      - "[vless] 2ms [🏁]t.me/ConfigsHub` #2"
+      - "[vless] 2ms [🇨🇦]t.me/ConfigsHub` #5"
+      - "[vless] 2ms [🇺🇸]t.me/ConfigsHub` #3"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #9"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram` #6"
+      - "[vless] 2ms @Hope_Net-join-us-on-Telegram #10"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[vless] 2ms 🇺🇸 美国 (United States) 30 - xiaohe"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
+      - "[ss] 2ms SHADOWSOCKS | @PulseConfigs | 9b2396"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
+      - "[vless] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
+      - "[ss] 2ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 2ms @Hope_Net-join-us-on-Telegram"
+      - "[ss] 2ms US-050 US_901 855KB/s B007-260618 [a05469d95d63]"
+      - "[ss] 2ms shadowsocks-2174909831"
+      - "[ss] 2ms 🇺🇸 [289.1ms +/-2ms] 4Mohsen-79eeb7a5e6"
+      - "[ss] 2ms 🇺🇸"
+      - "[ss] 2ms 🇺🇸 美国 (United States) 88 - xiaohe"
+      - "[ss] 2ms US-003 US_1721 874KB/s B007-260618 [494325c624e2"
+      - "[vmess] 3ms US · VMESS · clashnode · 2E5E6016"
+      - "[vmess] 3ms US · VMESS · radikal · 1320CAE7"
+      - "[trojan] 3ms [🇨🇦]t.me/ConfigsHub`"
+      - "[trojan] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 3ms 🇺🇸"
+      - "[vless] 3ms US-062 美国_1227193555"
+      - "[ss] 3ms US-032 US(AzadNet.t.me)"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 3ms 🇺🇸 United States · Washington · bbcc6940"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
+      - "[vless] 3ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
+      - "[ss] 3ms [10568][US][0][SS][None][ext_raw.githubuserconte"
+      - "[vless] 3ms @Hope_Net-join-us-on-Telegram"
+      - "[vless] 3ms ☕️ CNTCafé⁶⁹ • 🇺🇸 USA"
+      - "[vless] 3ms @meli_proxyy`"
+      - "[vless] 3ms @Ariston_ch-242ms"
+      - "[ss] 3ms 🇺🇸 美国 (United States) 217 - xiaohe"
+      - "[trojan] 4ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 4ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 5ms 🇺🇸 [312.8ms +/-2ms] 4Nika-7a667fd929"
+      - "[vless] 5ms [🇨🇦]t.me/ConfigsHub`"
       - "[vless] 6ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 6ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[vless] 6ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 6ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vmess] 7ms telegram 🍀 DailyV2ry"
-      - "[vless] 7ms ZZ · VLESS · au1rxx-v2ray · 1091F2F8"
-      - "[trojan] 7ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇫🇷®️France©️Paris🅿️ping:8."
+      - "[ss] 6ms [✅]"
+      - "[ss] 6ms 🇺🇸 美国 (United States) 80 - xiaohe"
+      - "[vmess] 7ms US · VMESS · clashnode · 7486DBF7"
+      - "[vmess] 7ms US · VMESS · radikal · 2FAF8A4D"
+      - "[vmess] 7ms US · VMESS · radikal · 12783911"
+      - "[vmess] 7ms US · VMESS · clashnode · DAB53C3A"
       - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
       - "[vless] 7ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram`"
+      - "[ss] 7ms 🇺🇸 [294.1ms +/-8ms] shadowsocks-2178649205"
+      - "[ss] 7ms US-215 US_893 1.1MB/s A004-260618 [25e65a9b6acf]"
+      - "[ss] 7ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
       - "[vless] 7ms [🇺🇸]t.me/ConfigsHub`"
-      - "[vless] 7ms telegram"
-      - "[vless] 7ms telegram #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #3"
-      - "[vless] 7ms [🏁]t.me/ConfigsHub`"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #4"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #5"
-      - "[vless] 7ms @meli_proxyy"
-      - "[vless] 7ms @meli_proxyy`"
       - "[vless] 7ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 7ms [🏁]t.me/ConfigsHub` #2"
-      - "[vless] 7ms @Hope_Net-join-us-on-Telegram #6"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #3"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #4"
-      - "[vless] 7ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #5"
-      - "[ss] 7ms 👉🆔@v2ray_configs_pool📡🇷🇺®️Russia©️Novosibirsk🅿️p"
-      - "[ss] 7ms @Hope_Net-join-us-on-Telegram"
-      - "[ss] 7ms 29🍀@oneclickvpnkeys"
-      - "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 8ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping: #2"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 8ms @Hope_Net-join-us-on-Telegram` #2"
-      - "[trojan] 9ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[ss] 9ms 🇺🇸 [324.8ms +/-12ms] 🇺🇸"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram #2"
-      - "[vless] 9ms @Hope_Net-join-us-on-Telegram #3"
-      - "[ss] 10ms 🇺🇸 [259.7ms +/-6ms] 4FreeIran-fe9738dc53"
-      - "[ss] 11ms 🇺🇸 US 173"
-      - "[vless] 11ms @Hope_Net-join-us-on-Telegram"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 11ms @Hope_Net-join-us-on-Telegram`"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub` #2"
-      - "[ss] 11ms 🇺🇸"
-      - "[vless] 11ms [🇨🇦]t.me/ConfigsHub` #3"
-      - "[vless] 12ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 12ms shadowsocks-2179486783"
-      - "[ss] 13ms shadowsocks-2179486734"
-      - "[ss] 14ms shadowsocks-2178649076"
-      - "[ss] 14ms shadowsocks-2174909826"
-      - "[ss] 14ms 🌀 CYBERPORTAL | White Keys #912 t.me/rjsxrd"
-      - "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 04A11D52"
-      - "[ss] 14ms shadowsocks-2174909848"
-      - "[ss] 14ms 🇺🇸 [267.2ms +/-2ms] shadowsocks-2178648945"
-      - "[ss] 14ms SHADOWSOCKS | @PulseConfigs | 5d4096"
-      - "[vmess] 14ms ZZ · VMESS · au1rxx-v2ray · 13BC2B17"
-      - "[ss] 14ms 🇺🇸 [287.4ms +/-12ms] 4FreeIran-91e4f59c52"
-      - "[vless] 14ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 14ms [🇺🇸]t.me/ConfigsHub`"
-      - "[ss] 15ms 🇺🇸 [277.3ms +/-2ms] Telegram"
-      - "[ss] 15ms SHADOWSOCKS | @PulseConfigs | 28dfd6"
-      - "[vmess] 15ms US · VMESS · clashmeta · 03C0F6E1"
-      - "[ss] 15ms 🇺🇸 [334.1ms +/-2ms] shadowsocks-2175252715"
-      - "[ss] 15ms 🇺🇸 [267.4ms +/-1ms] 4Sarina-22cf75049f"
-      - "[ss] 15ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 15ms 🇺🇸 [322.5ms +/-1ms] shadowsocks-2200069459"
-      - "[ss] 15ms 🇺🇸"
-      - "[ss] 16ms shadowsocks-2174909849"
-      - "[vless] 16ms [🇨🇦]t.me/ConfigsHub`"
-      - "[ss] 16ms 🇺🇸"
-      - "[ss] 16ms 🔒Pr0xySh4rk🦈[SS][38][🇺🇸][503.4Mbps][102ms]"
-      - "[ss] 16ms 🇺🇸 [269.0ms +/-0ms] 4Jadi-81054f93b9"
-      - "[vmess] 17ms ZZ · VMESS · au1rxx-v2ray · 563964B5"
-      - "[trojan] 17ms 👉🆔@v2ray_configs_pool📡🇬🇧®️United"
-      - "[vmess] 17ms US · VMESS · clashmeta · 0905400F"
-      - "[vless] 17ms telegram"
-      - "[ss] 17ms 🇺🇸 [275.0ms +/-1ms] shadowsocks-2205943002"
-      - "[ss] 17ms 🇺🇸 @CAA_V2ray | TS"
-      - "[ss] 17ms [✅]"
-      - "[vmess] 18ms US · VMESS · ts-sf-v2ray · 3BADC996"
-      - "[ss] 18ms [11542][US][0][SS][None][ext_raw.githubuserconte"
-      - "[ss] 18ms 🇺🇸"
-      - "[vmess] 19ms 🇺🇸 SkyBit-160_2026-12-24_10-28-59"
-      - "[vless] 19ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
-      - "[vless] 19ms [🇺🇸]t.me/ConfigsHub`"
-      - "[ss] 19ms 🇺🇸 @CAA_V2ray | TS"
-      - "[vless] 20ms [🇨🇦]t.me/ConfigsHub`"
-      - "[ss] 21ms 🇺🇸 Rose | 🇺🇸 US | SS | 1204"
-      - "[ss] 21ms 🇺🇸 US 181"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 04741E07"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 2230CB87"
-      - "[ss] 22ms 🇺🇸"
-      - "[vmess] 22ms ZZ · VMESS · au1rxx-v2ray · 0FF5B2B5"
-      - "[ss] 22ms shadowsocks-2174909850"
-      - "[ss] 22ms [✅]"
-      - "[ss] 22ms 🇺🇸 [261.8ms +/-10ms] US"
-      - "[ss] 22ms 🇺🇸 [260.1ms +/-4ms] 4FreeIran-11cc088c09"
-      - "[vless] 23ms CA · VLESS · clashmeta · 02780C14"
-      - "[ss] 23ms 🇺🇸 SkyBit-47_2026-12-25_13-15-14"
-      - "[ss] 23ms US-199 US_1038 1.2MB/s A004-260618 [a56523986231"
-      - "[vless] 23ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Montreal🅿️ping"
-      - "[ss] 23ms 🌀 CYBERPORTAL | White Keys #895 t.me/rjsxrd"
-      - "[vmess] 23ms US · VMESS · ts-sf-v2ray · 44A9A411"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 06CF3B6C"
-      - "[vmess] 23ms US · VMESS · freeclashnode · DC1EB4AD"
-      - "[ss] 23ms SHADOWSOCKS | @PulseConfigs | 70dedc"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 10B8A724"
-      - "[vmess] 23ms ZZ · VMESS · au1rxx-v2ray · 117CD5B1"
-      - "[ss] 23ms 🇺🇸 [254.6ms +/-0ms] 4Sarina-865d789652"
-      - "[ss] 23ms shadowsocks-2181825003"
-      - "[ss] 23ms 🇺🇸 [348.1ms +/-1ms] shadowsocks-2174909844"
-      - "[ss] 23ms shadowsocks-2181825018"
-      - "[vmess] 24ms US · VMESS · freeclashnode · 2E5E6016"
-      - "[vmess] 24ms US · VMESS · clashmeta · B02FCC94"
-      - "[ss] 24ms 🇺🇸 US 289"
-      - "[ss] 24ms SHADOWSOCKS | @PulseConfigs | e37f21"
-      - "[ss] 24ms 🇺🇸"
-      - "[ss] 24ms shadowsocks-2172650402"
-      - "[ss] 24ms shadowsocks-2169787311"
-      - "[ss] 24ms US-003 US_1721 874KB/s B007-260618 [494325c624e2"
-      - "[vless] 25ms 🇺🇸 USA-Vless-[@BS1388] #159"
-      - "[vmess] 25ms 🇺🇸 United States-5117"
-      - "[vmess] 25ms US 🇺🇸 | @Raydikalx | 4B6512"
-      - "[ss] 25ms shadowsocks-2174909815"
-      - "[ss] 25ms 🇺🇸 US 161"
-      - "[ss] 25ms US-231 US_754 1.2MB/s F003-260618 [bec973194cc6]"
-      - "[ss] 25ms 🇺🇸 US 147"
-      - "[vmess] 25ms ZZ · VMESS · ts-sf-v2ray · 3AEAC36C"
-      - "[ss] 26ms US-213 US_307 1.1MB/s M003-260806 [1b6991f9bd6c]"
-      - "[vless] 26ms [🇨🇦]t.me/ConfigsHub`"
-      - "[vless] 26ms 🇺🇸 USA-Vless-[@BS1388] #181"
-      - "[vless] 26ms 🇺🇸 [386.7ms +/-7ms] vless-2208147672"
-      - "[ss] 27ms SHADOWSOCKS | @PulseConfigs | 55169c"
-      - "[ss] 27ms 🇺🇸 US 144"
-      - "[ss] 27ms 🇺🇸 @CAA_V2ray | TS"
-      - "[vmess] 27ms US · VMESS · clashmeta · 01C70FF0"
-      - "[vless] 27ms 🇺🇸 [417.8ms +/-2ms] vless-2169260287"
-      - "[ss] 27ms US-058 US_630 1.2MB/s A004-260618 [fbd42f8d4d7e]"
-      - "[ss] 27ms US-252 US_1291 1.1MB/s A004-260618 [5490771b87e4"
-      - "[vmess] 28ms US 🇺🇸 | @Raydikalx | 2763E1"
-      - "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 4a4e6c"
-      - "[ss] 28ms SHADOWSOCKS | @PulseConfigs | 6f2f66"
-      - "[ss] 28ms shadowsocks-2176858595"
-      - "[vless] 28ms ☕️ CNTCafé⁶⁹ • 🇺🇸 USA"
-      - "[ss] 28ms [✅]"
-      - "[vmess] 28ms ☕️ CNTCafé¹³⁶ • 🇺🇸 USA"
-      - "[vless] 28ms 🇺🇸"
-      - "[vless] 28ms 🇺🇸 #2"
-      - "[ss] 29ms [✅]"
-      - "[ss] 29ms US-243 US_1797 1.2MB/s A004-260618 [f5f8ff3db20b"
-      - "[ss] 29ms shadowsocks-2178649029"
-      - "[ss] 29ms shadowsocks-2172055602"
-      - "[vless] 30ms 🇺🇸 [296.2ms +/-1ms] vless-2169490182"
-      - "[vless] 30ms US · VLESS · clashmeta · 005F1F2C"
-      - "[ss] 30ms shadowsocks-2178648826"
-      - "[ss] 30ms SHADOWSOCKS | @PulseConfigs | daaeed"
-      - "[ss] 30ms 🇺🇸US_1653|1.1MB/s|A004-260618"
-      - "[ss] 31ms US-147 US_4 1.1MB/s B006-260618 [dab5aaba0964]"
-      - "[ss] 31ms 🇺🇸 [244.4ms +/-2ms] US"
-      - "[ss] 31ms SHADOWSOCKS | @PulseConfigs | 1070d0"
-      - "[ss] 31ms US"
-      - "[vmess] 32ms 🇺🇸 United States · Ashburn · 4a74ca33"
-      - "[vmess] 32ms US · VMESS · freeclashnode · D55FC9C3"
-      - "[vmess] 32ms US 🇺🇸 | @jojo_config | 46DAE9"
+      - "[ss] 7ms 🇺🇸 [298.4ms +/-1ms] 4Kian-9dd21c5cb9"
+      - "[vmess] 7ms ☕️ CNTCafé¹³⁶ • 🇺🇸 USA"
+      - "[vmess] 7ms US 🇺🇸 | @Raydikalx | 2763E1"
+      - "[ss] 7ms shadowsocks-2178648826"
+      - "[ss] 7ms 🇺🇸US_1653|1.1MB/s|A004-260618"
+      - "[ss] 7ms 🇺🇸 @CAA_V2ray | TS"
+      - "[ss] 7ms shadowsocks-2178649029"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 226 - xiaohe"
+      - "[ss] 7ms 🇺🇸"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 81 - xiaohe"
+      - "[ss] 7ms 🇺🇸 美国 (United States) 69 - xiaohe"
+      - "[ss] 7ms 🇺🇸 Rose | 🇺🇸 US | SS | 394"
+      - "[ss] 7ms 🇺🇸US_1517|795KB/s|M003-260806 [1b9755b3a2d6]"
+      - "[ss] 7ms 🇺🇸 United States · New York · 874dffe6"
+      - "[ss] 7ms US-205 US_1543 1.2MB/s A004-260618 [5f2a6ed33883"
+      - "[ss] 7ms shadowsocks-2174909774"
+      - "[ss] 7ms 🌀 CYBERPORTAL | White Keys #1366 t.me/rjsxrd"
+      - "[vmess] 8ms US · VMESS · clashnode · EE3BC135"
+      - "[vmess] 8ms US · VMESS · radikal · 2EAC57B4"
+      - "[vless] 8ms @meli_proxyy"
+      - "[ss] 8ms shadowsocks-2179486727"
+      - "[ss] 8ms [source-claimed] [socket:passed] [🇺🇸 US] SS | sr"
+      - "[vless] 8ms telegram"
+      - "[vless] 8ms US · VLESS · clashnode · 04AFD912"
+      - "[ss] 8ms ☕️ CNTCafé¹¹⁵ • 🇺🇸 USA"
+      - "[ss] 8ms [11368][US][0][SS][None][ext_raw.githubuserconte"
+      - "[ss] 8ms shadowsocks-2176858595"
+      - "[vmess] 9ms 🇺🇸 United States-5117"
+      - "[vmess] 9ms ProxyRift 137"
+      - "[vmess] 9ms US 🇺🇸 | @Raydikalx | 1E1808"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub`"
+      - "[vless] 9ms [🇨🇦]t.me/ConfigsHub` #2"
+      - "[vmess] 9ms US · VMESS · ts-sf-v2ray · 53D40C66"
+      - "[vmess] 9ms US · VMESS · radikal · 0C170CC3"
+      - "[vless] 10ms 👉🆔@v2ray_configs_pool📡🇨🇦®️Canada©️Toronto🅿️ping:"
+      - "[ss] 11ms 🇺🇸US_634|1.0MB/s|F003-260618 [58405279a875]"
+      - "[vmess] 12ms US · VMESS · clashnode · D55FC9C3"
+      - "[ss] 12ms SHADOWSOCKS | @PulseConfigs | 91cb08"
+      - "[ss] 13ms shadowsocks-2172055610"
+      - "[vmess] 13ms US 🇺🇸 | @jojo_config | 46DAE9"
+      - "[ss] 13ms 🇺🇸 [315.3ms +/-1ms] 4Sarina-6f6286a61b"
+      - "[ss] 14ms 🇺🇸 [316.6ms +/-5ms] 4Sarina-ce60a8a2de"
+      - "[ss] 15ms ☕️ CNTCafé¹²⁴ • 🇨🇦 Canada"
+      - "[ss] 16ms shadowsocks-2178649085"
+      - "[vless] 17ms CA · VLESS · clashnode · 02780C14"
+      - "[ss] 17ms SHADOWSOCKS | @PulseConfigs | 24da24"
+      - "[ss] 18ms 🇺🇸 [237.9ms +/-2ms] 4Kian-afd1156ace"
+      - "[ss] 18ms shadowsocks-2174909778"
+      - "[vmess] 19ms US · VMESS · radikal · 10862BD1"
+      - "[vmess] 19ms US · VMESS · radikal · 30577626"
+      - "[vmess] 19ms US · VMESS · radikal · 128D14E6"
+      - "[vmess] 19ms US · VMESS · radikal · 2A1DC8FB"
+      - "[vmess] 19ms US · VMESS · radikal · 05BE8E08"
+      - "[vmess] 19ms US · VMESS · clashnode · DC1EB4AD"
+      - "[vmess] 19ms US · VMESS · radikal · 2F13FE9D"
+      - "[ss] 19ms 🇺🇸 [340.6ms +/-2ms] 4FreeIran-a36d16ba33"
+      - "[ss] 19ms shadowsocks-2179486783"
+      - "[ss] 19ms 🇺🇸 [268.6ms +/-5ms] 4Mohsen-f368a4a327"
+      - "[ss] 19ms 🇺🇸 [297.0ms +/-1ms] 4FreeIran-5a33216c94"
+      - "[ss] 19ms 🇺🇸 [257.4ms +/-2ms] 4Nika-2d2db9dd65"
+      - "[ss] 19ms 🇺🇸 [270.0ms +/-31ms] 4Mohsen-f82e2b7f2a"
+      - "[ss] 19ms Rose | SS | 129"
+      - "[ss] 19ms shadowsocks-2174909869"
+      - "[ss] 19ms Rose | SS | 76"
+      - "[ss] 19ms 🇺🇸 US 161"
+      - "[ss] 19ms 🇺🇸 [303.6ms +/-6ms] shadowsocks-1957196928"
+      - "[ss] 19ms shadowsocks-2179486670"
+      - "[ss] 19ms 🇺🇸 [237.5ms +/-0ms] 4Kian-d98651045e"
+      - "[ss] 19ms 🇺🇸 US 289"
+      - "[ss] 19ms 🇺🇸 [252.0ms +/-10ms] 4Mohsen-13674f4d4e"
+      - "[ss] 19ms [source-claimed] [socket:passed] [🇺🇸 US] SS | sr"
+      - "[vless] 19ms @Ariston_ch-267ms"
+      - "[ss] 19ms shadowsocks-2174909743"
+      - "[vless] 20ms 🇺🇸"
+      - "[ss] 20ms shadowsocks-2178648819"
       - "[hysteria2] UDP未测 ⚡"
       - "[hysteria2] UDP未测 ⚡ #2"
       - "[hysteria2] UDP未测 ⚡ #3"
